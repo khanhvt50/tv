@@ -24,7 +24,7 @@ https://dethich.pw/vtv9/index.m3u8
 #EXTINF:-1 tvg-id="vtv10hd" tvg-name="VTV10" tvg-chno="12" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/579b6e2ebfe599ba454a385a.png" group-title="VN",VTV10
 https://dethich.pw/vtv10/index.m3u8
 #EXTINF:-1 tvg-id="antvhd" tvg-name="ANTV" tvg-chno="13" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/1af1ae1a9e09adaf8999c576.png" group-title="VN",ANTV
-https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/antv/playlist.m3u8
+https://luuchieu.truyenhinhso.vn/media/live/74CE8EB8C9F813053E704DE6/index.m3u8
 #EXTINF:-1 tvg-id="htv1" tvg-name="HTV1" tvg-chno="14" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/666a23136e9d4c9b326d88d1.png" group-title="VN",HTV1
 https://1011154949.vnns.net/CDN-FPT02/HTV1-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="htv2hd" tvg-name="HTV2 - Vie Channel" tvg-chno="15" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/a1c4154066e66617468a8c90.png" group-title="VN",HTV2 - Vie Channel
@@ -81,69 +81,73 @@ https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3
 https://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8
 #EXTINF:-1 tvg-id="laichau" tvg-name="Lai Châu" tvg-chno="41" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/bcbacffa59f8b97cda099dbc.png" group-title="VN",Lai Châu
 https://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8
-#EXTINF:-1 tvg-id="laocai" tvg-name="Lào Cai" tvg-chno="42" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/045a174ec3bab3efbab287dd.png" group-title="VN",Lào Cai
+#EXTINF:-1 tvg-id="langson" tvg-name="Lạng Sơn" tvg-chno="42" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/c3028053e71d5ac83afd7643.png" group-title="VN",Lạng Sơn
+https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+#EXTINF:-1 tvg-id="laocai" tvg-name="Lào Cai" tvg-chno="43" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/045a174ec3bab3efbab287dd.png" group-title="VN",Lào Cai
 https://live.baolaocai.vn/channel2/stream.m3u8
-#EXTINF:-1 tvg-id="ninhbinh" tvg-name="Ninh Bình" tvg-chno="43" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/5668279edf75ac2ceb8ae14b.png" group-title="VN",Ninh Bình
+#EXTINF:-1 tvg-id="ninhbinh" tvg-name="Ninh Bình" tvg-chno="44" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/5668279edf75ac2ceb8ae14b.png" group-title="VN",Ninh Bình
 https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
-#EXTINF:-1 tvg-id="phutho" tvg-name="Phú Thọ" tvg-chno="44" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/21ef95568933da41a1afc176.png" group-title="VN",Phú Thọ
+#EXTINF:-1 tvg-id="phutho" tvg-name="Phú Thọ" tvg-chno="45" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/21ef95568933da41a1afc176.png" group-title="VN",Phú Thọ
 https://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8
-#EXTINF:-1 tvg-id="quangninh1" tvg-name="Quảng Ninh 1" tvg-chno="45" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0088b47e4181ca27993268e3.png" group-title="VN",Quảng Ninh 1
+#EXTINF:-1 tvg-id="quangninh1" tvg-name="Quảng Ninh 1" tvg-chno="46" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0088b47e4181ca27993268e3.png" group-title="VN",Quảng Ninh 1
 https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8
-#EXTINF:-1 tvg-id="quangninh3" tvg-name="Quảng Ninh 3" tvg-chno="46" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/885f7cd84f472595fa83c00e.png" group-title="VN",Quảng Ninh 3
+#EXTINF:-1 tvg-id="quangninh3" tvg-name="Quảng Ninh 3" tvg-chno="47" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/885f7cd84f472595fa83c00e.png" group-title="VN",Quảng Ninh 3
 https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
-#EXTINF:-1 tvg-id="sonla" tvg-name="Sơn La" tvg-chno="47" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/531fd8166f43c2f9e307e60c.png" group-title="VN",Sơn La
+#EXTINF:-1 tvg-id="sonla" tvg-name="Sơn La" tvg-chno="48" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/531fd8166f43c2f9e307e60c.png" group-title="VN",Sơn La
 https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-#EXTINF:-1 tvg-id="thainguyen" tvg-name="Thái Nguyên" tvg-chno="48" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/96bfb8d805185c5df00f0788.png" group-title="VN",Thái Nguyên
+#EXTINF:-1 tvg-id="thainguyen" tvg-name="Thái Nguyên" tvg-chno="49" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/96bfb8d805185c5df00f0788.png" group-title="VN",Thái Nguyên
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
-#EXTINF:-1 tvg-id="tuyenquang" tvg-name="Tuyên Quang" tvg-chno="49" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/996dd1038591cabae06d326e.png" group-title="VN",Tuyên Quang
+#EXTINF:-1 tvg-id="tuyenquang" tvg-name="Tuyên Quang" tvg-chno="50" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/996dd1038591cabae06d326e.png" group-title="VN",Tuyên Quang
 https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="danang1" tvg-name="Đà Nẵng 1" tvg-chno="50" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/06fe1d68ee5ac864e95898f0.png" group-title="VN",Đà Nẵng 1
+#EXTINF:-1 tvg-id="danang1" tvg-name="Đà Nẵng 1" tvg-chno="51" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/06fe1d68ee5ac864e95898f0.png" group-title="VN",Đà Nẵng 1
 https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
-#EXTINF:-1 tvg-id="danang2" tvg-name="Đà Nẵng 2" tvg-chno="51" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ded6ea5ba0ce00b0fced750b.png" group-title="VN",Đà Nẵng 2
+#EXTINF:-1 tvg-id="danang2" tvg-name="Đà Nẵng 2" tvg-chno="52" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ded6ea5ba0ce00b0fced750b.png" group-title="VN",Đà Nẵng 2
 https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
-#EXTINF:-1 tvg-id="daklak" tvg-name="Đắk Lắk" tvg-chno="52" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ab186a9397dfed8e4b589a0f.png" group-title="VN",Đắk Lắk
+#EXTINF:-1 tvg-id="daklak" tvg-name="Đắk Lắk" tvg-chno="53" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ab186a9397dfed8e4b589a0f.png" group-title="VN",Đắk Lắk
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
-#EXTINF:-1 tvg-id="gialai" tvg-name="Gia Lai" tvg-chno="53" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/035f608cc73dc2c196466e90.png" group-title="VN",Gia Lai
+#EXTINF:-1 tvg-id="gialai" tvg-name="Gia Lai" tvg-chno="54" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/035f608cc73dc2c196466e90.png" group-title="VN",Gia Lai
 https://vtvgolive-ott3.vtvdigital.vn/live/binhdinhtv/playlist.m3u8
-#EXTINF:-1 tvg-id="hatinh" tvg-name="Hà Tĩnh" tvg-chno="54" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/495ea9ff5c310f0e19c2ce64.png" group-title="VN",Hà Tĩnh
+#EXTINF:-1 tvg-id="hatinh" tvg-name="Hà Tĩnh" tvg-chno="55" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/495ea9ff5c310f0e19c2ce64.png" group-title="VN",Hà Tĩnh
 https://vtvgolive-ott3.vtvdigital.vn/live/hatinhtv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="hue" tvg-name="Huế" tvg-chno="55" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/1049f7ce0948943a9bbf1d1e.png" group-title="VN",Huế
+#EXTINF:-1 tvg-id="hue" tvg-name="Huế" tvg-chno="56" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/1049f7ce0948943a9bbf1d1e.png" group-title="VN",Huế
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/huetv/playlist.m3u8
-#EXTINF:-1 tvg-id="khanhhoa" tvg-name="Khánh Hoà" tvg-chno="56" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/fa9ba658d5cd578a914aaedc.png" group-title="VN",Khánh Hoà
+#EXTINF:-1 tvg-id="khanhhoa" tvg-name="Khánh Hoà" tvg-chno="57" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/fa9ba658d5cd578a914aaedc.png" group-title="VN",Khánh Hoà
 https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8
-#EXTINF:-1 tvg-id="khanhhoa1" tvg-name="Khánh Hoà 1" tvg-chno="57" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/b03269438fa09a04872ad513.png" group-title="VN",Khánh Hoà 1
+#EXTINF:-1 tvg-id="khanhhoa1" tvg-name="Khánh Hoà 1" tvg-chno="58" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/b03269438fa09a04872ad513.png" group-title="VN",Khánh Hoà 1
 https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8
-#EXTINF:-1 tvg-id="lamdong2" tvg-name="Lâm Đồng 2" tvg-chno="58" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/68e91cf936e8c69a2c8fbce4.png" group-title="VN",Lâm Đồng 2
+#EXTINF:-1 tvg-id="lamdong2" tvg-name="Lâm Đồng 2" tvg-chno="59" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/68e91cf936e8c69a2c8fbce4.png" group-title="VN",Lâm Đồng 2
 https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
-#EXTINF:-1 tvg-id="nghean" tvg-name="Nghệ An" tvg-chno="59" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/f90496d8045253e0ee3f021e.png" group-title="VN",Nghệ An
+#EXTINF:-1 tvg-id="nghean" tvg-name="Nghệ An" tvg-chno="60" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/f90496d8045253e0ee3f021e.png" group-title="VN",Nghệ An
 https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
-#EXTINF:-1 tvg-id="quangngai" tvg-name="Quảng Ngãi 1" tvg-chno="60" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/c77d5856be4fa3be8f80bbbd.png" group-title="VN",Quảng Ngãi 1
+#EXTINF:-1 tvg-id="quangngai" tvg-name="Quảng Ngãi 1" tvg-chno="61" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/c77d5856be4fa3be8f80bbbd.png" group-title="VN",Quảng Ngãi 1
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
-#EXTINF:-1 tvg-id="quangngai2" tvg-name="Quảng Ngãi 2" tvg-chno="61" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0e30339b82172bb3de57bade.png" group-title="VN",Quảng Ngãi 2
+#EXTINF:-1 tvg-id="quangngai2" tvg-name="Quảng Ngãi 2" tvg-chno="62" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0e30339b82172bb3de57bade.png" group-title="VN",Quảng Ngãi 2
 https://vtvgolive-ott3.vtvdigital.vn/live/bentretv/playlist.m3u8
-#EXTINF:-1 tvg-id="angiang1" tvg-name="An Giang 1" tvg-chno="62" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/40036faebb040d7d1c7d70a9.png" group-title="VN",An Giang 1
+#EXTINF:-1 tvg-id="angiang1" tvg-name="An Giang 1" tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/40036faebb040d7d1c7d70a9.png" group-title="VN",An Giang 1
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
-#EXTINF:-1 tvg-id="camau" tvg-name="Cà Mau" tvg-chno="63" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/197e2dad97d489f52ed48da2.png" group-title="VN",Cà Mau
+#EXTINF:-1 tvg-id="camau" tvg-name="Cà Mau" tvg-chno="64" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/197e2dad97d489f52ed48da2.png" group-title="VN",Cà Mau
 https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/camau-720p.m3u8
-#EXTINF:-1 tvg-id="cantho1" tvg-name="Cần Thơ 1" tvg-chno="64" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/37041c7f9e5389c4d02d8345.png" group-title="VN",Cần Thơ 1
+#EXTINF:-1 tvg-id="cantho1" tvg-name="Cần Thơ 1" tvg-chno="65" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/37041c7f9e5389c4d02d8345.png" group-title="VN",Cần Thơ 1
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/cantho1tv/playlist.m3u8
-#EXTINF:-1 tvg-id="cantho3" tvg-name="Cần Thơ 3" tvg-chno="65" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/40817298571b71a3da94f920.png" group-title="VN",Cần Thơ 3
-https://1011154949.vnns.net/CDN-FPT02/SOCTRANG-SD-720p/playlist.m3u8
-#EXTINF:-1 tvg-id="dongnai1" tvg-name="Đồng Nai 1" tvg-chno="66" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/67670e9419882b12171c5c69.png" group-title="VN",Đồng Nai 1
+#EXTINF:-1 tvg-id="cantho2" tvg-name="Cần Thơ 2" tvg-chno="66" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/55d006266528efe6b9aba129.png" group-title="VN",Cần Thơ 2
+https://live.canthotv.vn/cs2/live.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="cantho3" tvg-name="Cần Thơ 3" tvg-chno="67" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/40817298571b71a3da94f920.png" group-title="VN",Cần Thơ 3
+https://live.canthotv.vn/cs3/tv/chunklist.m3u8
+#EXTINF:-1 tvg-id="dongnai1" tvg-name="Đồng Nai 1" tvg-chno="68" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/67670e9419882b12171c5c69.png" group-title="VN",Đồng Nai 1
 https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
-#EXTINF:-1 tvg-id="dongnai2" tvg-name="Đồng Nai 2" tvg-chno="67" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/b64b5d962354c63e4d3c8df2.png" group-title="VN",Đồng Nai 2
+#EXTINF:-1 tvg-id="dongnai2" tvg-name="Đồng Nai 2" tvg-chno="69" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/b64b5d962354c63e4d3c8df2.png" group-title="VN",Đồng Nai 2
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
-#EXTINF:-1 tvg-id="dongthap1" tvg-name="Đồng Tháp 1" tvg-chno="68" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/2b619f0d3b37a089dfddd75f.png" group-title="VN",Đồng Tháp 1
+#EXTINF:-1 tvg-id="dongthap1" tvg-name="Đồng Tháp 1" tvg-chno="70" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/2b619f0d3b37a089dfddd75f.png" group-title="VN",Đồng Tháp 1
 https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
-#EXTINF:-1 tvg-id="dongthap2" tvg-name="Đồng Tháp 2 - Miền Tây" tvg-chno="69" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0d2f0c96351c15016fc412a0.png" group-title="VN",Đồng Tháp 2 - Miền Tây
+#EXTINF:-1 tvg-id="dongthap2" tvg-name="Đồng Tháp 2 - Miền Tây" tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/0d2f0c96351c15016fc412a0.png" group-title="VN",Đồng Tháp 2 - Miền Tây
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
-#EXTINF:-1 tvg-id="tayninh1" tvg-name="Tây Ninh" tvg-chno="70" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/8d9a2f2d1ec5ef058266270f.png" group-title="VN",Tây Ninh
+#EXTINF:-1 tvg-id="tayninh1" tvg-name="Tây Ninh" tvg-chno="72" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/8d9a2f2d1ec5ef058266270f.png" group-title="VN",Tây Ninh
 https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
-#EXTINF:-1 tvg-id="teatvvn" tvg-name="Tea TV" tvg-chno="71" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/429fa1cc3988d100dd9cf861.png" group-title="VN",Tea TV
+#EXTINF:-1 tvg-id="teatvvn" tvg-name="Tea TV" tvg-chno="73" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/429fa1cc3988d100dd9cf861.png" group-title="VN",Tea TV
 https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="uniquelythaivn" tvg-name="Uniquely Thai" tvg-chno="72" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ee3d445568ad6f2f2fa05209.png" group-title="VN",Uniquely Thai
+#EXTINF:-1 tvg-id="uniquelythaivn" tvg-name="Uniquely Thai" tvg-chno="74" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/ee3d445568ad6f2f2fa05209.png" group-title="VN",Uniquely Thai
 https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="dongnaitv3vn" tvg-name="Dong Nai TV 3" tvg-chno="73" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/f95407ad60332499bcaca29c.png" group-title="VN",Dong Nai TV 3
+#EXTINF:-1 tvg-id="dongnaitv3vn" tvg-name="Dong Nai TV 3" tvg-chno="75" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/f95407ad60332499bcaca29c.png" group-title="VN",Dong Nai TV 3
 https://dethich.pw/dongnai3/index.m3u8
 #EXTINF:-1 tvg-id="48Hours.us@US" tvg-name="48 Hours" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/1ec4f428eee843068d7a7e42.png" group-title="QT",48 Hours [CC EN]
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8

@@ -164,6 +164,10 @@
     <display-name lang="vi">Lai Châu</display-name>
     <icon src="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/bcbacffa59f8b97cda099dbc.png" />
   </channel>
+  <channel id="langson">
+    <display-name lang="vi">Lạng Sơn</display-name>
+    <icon src="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/c3028053e71d5ac83afd7643.png" />
+  </channel>
   <channel id="laocai">
     <display-name lang="vi">Lào Cai</display-name>
     <icon src="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/045a174ec3bab3efbab287dd.png" />
@@ -255,6 +259,10 @@
   <channel id="cantho1">
     <display-name lang="vi">Cần Thơ 1</display-name>
     <icon src="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/37041c7f9e5389c4d02d8345.png" />
+  </channel>
+  <channel id="cantho2">
+    <display-name lang="vi">Cần Thơ 2</display-name>
+    <icon src="https://raw.githubusercontent.com/khanhvt50/tv/main/logos/55d006266528efe6b9aba129.png" />
   </channel>
   <channel id="cantho3">
     <display-name lang="vi">Cần Thơ 3</display-name>
@@ -16795,6 +16803,408 @@
   <programme start="20270101225000 +0700" stop="20270102000000 +0700" channel="laichau">
     <title lang="vi">Dự báo thời tiết</title>
   </programme>
+  <programme start="20261230060000 +0700" stop="20261230060300 +0700" channel="langson">
+    <title lang="vi">Chào cờ</title>
+  </programme>
+  <programme start="20261230060300 +0700" stop="20261230061000 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn ngày mới</title>
+  </programme>
+  <programme start="20261230061000 +0700" stop="20261230061500 +0700" channel="langson">
+    <title lang="vi">Bản tin trong nước</title>
+  </programme>
+  <programme start="20261230061500 +0700" stop="20261230062100 +0700" channel="langson">
+    <title lang="vi">Quốc tế sáng</title>
+  </programme>
+  <programme start="20261230062100 +0700" stop="20261230062300 +0700" channel="langson">
+    <title lang="vi">Dự báo thời tiết</title>
+  </programme>
+  <programme start="20261230062300 +0700" stop="20261230062900 +0700" channel="langson">
+    <title lang="vi">Văn bản mới</title>
+  </programme>
+  <programme start="20261230062900 +0700" stop="20261230064200 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261230064200 +0700" stop="20261230064900 +0700" channel="langson">
+    <title lang="vi">Đảng trong cuộc sống hôm nay</title>
+  </programme>
+  <programme start="20261230064900 +0700" stop="20261230065500 +0700" channel="langson">
+    <title lang="vi">Trả lời bạn xem truyền hình</title>
+  </programme>
+  <programme start="20261230065500 +0700" stop="20261230070800 +0700" channel="langson">
+    <title lang="vi">Phim tài liệu : Di sản văn hóa thế giới - Tập 1</title>
+  </programme>
+  <programme start="20261230070800 +0700" stop="20261230072100 +0700" channel="langson">
+    <title lang="vi">Phim hoạt hình : Lion và những người bạn - Tập 08</title>
+  </programme>
+  <programme start="20261230072100 +0700" stop="20261230073000 +0700" channel="langson">
+    <title lang="vi">Công ty Điện lực Lạng Sơn - Thắp sáng niềm tin</title>
+  </programme>
+  <programme start="20261230073000 +0700" stop="20261230073600 +0700" channel="langson">
+    <title lang="vi">Dân số và phát triển</title>
+  </programme>
+  <programme start="20261230073600 +0700" stop="20261230074700 +0700" channel="langson">
+    <title lang="vi">Vui khỏe mỗi ngày</title>
+  </programme>
+  <programme start="20261230074700 +0700" stop="20261230081800 +0700" channel="langson">
+    <title lang="vi">Phim tài liệu : Đại tướng Võ Nguyên Giáp - Tập 1</title>
+  </programme>
+  <programme start="20261230081800 +0700" stop="20261230082400 +0700" channel="langson">
+    <title lang="vi">Phóng sự : 500 ngày đêm - Báo chí Xứ Lạng lan tỏa hành trình tri ân liệt sĩ</title>
+  </programme>
+  <programme start="20261230082400 +0700" stop="20261230083900 +0700" channel="langson">
+    <title lang="vi">Phóng sự : Dấu ấn công tác tuyên giáo 2026 - Vững trận địa tư tưởng - Tạo động lực phát triển</title>
+  </programme>
+  <programme start="20261230083900 +0700" stop="20261230085900 +0700" channel="langson">
+    <title lang="vi">Nhạc Việt</title>
+  </programme>
+  <programme start="20261230085900 +0700" stop="20261230090800 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn ngày mới</title>
+  </programme>
+  <programme start="20261230090800 +0700" stop="20261230091300 +0700" channel="langson">
+    <title lang="vi">Quốc tế sáng</title>
+  </programme>
+  <programme start="20261230091300 +0700" stop="20261230091700 +0700" channel="langson">
+    <title lang="vi">Đưa Nghị quyết vào cuộc sống</title>
+  </programme>
+  <programme start="20261230091700 +0700" stop="20261230094700 +0700" channel="langson">
+    <title lang="vi">Tiếng Tày</title>
+  </programme>
+  <programme start="20261230094700 +0700" stop="20261230095200 +0700" channel="langson">
+    <title lang="vi">Vấn đề hôm nay</title>
+  </programme>
+  <programme start="20261230095200 +0700" stop="20261230100000 +0700" channel="langson">
+    <title lang="vi">Người cao tuổi</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230103000 +0700" channel="langson">
+    <title lang="vi">Thời sự tổng hợp</title>
+  </programme>
+  <programme start="20261230103000 +0700" stop="20261230104200 +0700" channel="langson">
+    <title lang="vi">Thông tin thị trường vùng cao</title>
+  </programme>
+  <programme start="20261230104200 +0700" stop="20261230105300 +0700" channel="langson">
+    <title lang="vi">An toàn sống</title>
+  </programme>
+  <programme start="20261230105300 +0700" stop="20261230110100 +0700" channel="langson">
+    <title lang="vi">Chống buôn lậu và gian lận thương mại</title>
+  </programme>
+  <programme start="20261230110100 +0700" stop="20261230114300 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Osin của em - Tập 9</title>
+  </programme>
+  <programme start="20261230114300 +0700" stop="20261230114400 +0700" channel="langson">
+    <title lang="vi">Trailer giới thiệu</title>
+  </programme>
+  <programme start="20261230114400 +0700" stop="20261230120000 +0700" channel="langson">
+    <title lang="vi">Bản tin trưa</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230150000 +0700" channel="langson">
+    <title lang="vi">Tiếp sóng VTV1</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230151500 +0700" channel="langson">
+    <title lang="vi">Bản tin chiều</title>
+  </programme>
+  <programme start="20261230151500 +0700" stop="20261230155600 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Điệp vụ sinh tử - Tập 17</title>
+  </programme>
+  <programme start="20261230155600 +0700" stop="20261230161100 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn 360°</title>
+  </programme>
+  <programme start="20261230161100 +0700" stop="20261230161700 +0700" channel="langson">
+    <title lang="vi">Văn bản mới</title>
+  </programme>
+  <programme start="20261230161700 +0700" stop="20261230163000 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261230163000 +0700" stop="20261230163800 +0700" channel="langson">
+    <title lang="vi">Truyền hình nhân đạo</title>
+  </programme>
+  <programme start="20261230163800 +0700" stop="20261230171000 +0700" channel="langson">
+    <title lang="vi">Tiếng Dao</title>
+  </programme>
+  <programme start="20261230171000 +0700" stop="20261230171800 +0700" channel="langson">
+    <title lang="vi">Nông dân Xứ Lạng</title>
+  </programme>
+  <programme start="20261230171800 +0700" stop="20261230172000 +0700" channel="langson">
+    <title lang="vi">Trailer giới thiệu</title>
+  </programme>
+  <programme start="20261230172000 +0700" stop="20261230173300 +0700" channel="langson">
+    <title lang="vi">Phim tài liệu : Di sản văn hóa thế giới - Tập 1</title>
+  </programme>
+  <programme start="20261230173300 +0700" stop="20261230174600 +0700" channel="langson">
+    <title lang="vi">Phim hoạt hình : Lion và những người bạn - Tập 09</title>
+  </programme>
+  <programme start="20261230174600 +0700" stop="20261230174700 +0700" channel="langson">
+    <title lang="vi">Giới thiệu chương trình</title>
+  </programme>
+  <programme start="20261230174700 +0700" stop="20261230183000 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Điệp vụ sinh tử - Tập 18</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230183700 +0700" channel="langson">
+    <title lang="vi">An toàn giao thông</title>
+  </programme>
+  <programme start="20261230183700 +0700" stop="20261230185200 +0700" channel="langson">
+    <title lang="vi">Phóng sự : Ban chỉ đạo 389 tỉnh Lạng Sơn - Một năm nhìn lại</title>
+  </programme>
+  <programme start="20261230185200 +0700" stop="20261230185900 +0700" channel="langson">
+    <title lang="vi">Phóng sự : Đổi mới truyền thông trên đa nền tảng đưa nghị quyết 57 vào cuộc sống</title>
+  </programme>
+  <programme start="20261230185900 +0700" stop="20261230194900 +0700" channel="langson">
+    <title lang="vi">Tiếp sóng VTV1</title>
+  </programme>
+  <programme start="20261230194900 +0700" stop="20261230201900 +0700" channel="langson">
+    <title lang="vi">Thời sự tổng hợp</title>
+  </programme>
+  <programme start="20261230201900 +0700" stop="20261230202400 +0700" channel="langson">
+    <title lang="vi">Quảng cáo</title>
+  </programme>
+  <programme start="20261230202400 +0700" stop="20261230202600 +0700" channel="langson">
+    <title lang="vi">Dự báo thời tiết</title>
+  </programme>
+  <programme start="20261230202600 +0700" stop="20261230203100 +0700" channel="langson">
+    <title lang="vi">Bản tin trong nước</title>
+  </programme>
+  <programme start="20261230203100 +0700" stop="20261230203600 +0700" channel="langson">
+    <title lang="vi">Bản tin quốc tế</title>
+  </programme>
+  <programme start="20261230203600 +0700" stop="20261230204100 +0700" channel="langson">
+    <title lang="vi">Đưa Nghị quyết vào cuộc sống</title>
+  </programme>
+  <programme start="20261230204100 +0700" stop="20261230205100 +0700" channel="langson">
+    <title lang="vi">Đại biểu dân cử với cử tri</title>
+  </programme>
+  <programme start="20261230205100 +0700" stop="20261230210600 +0700" channel="langson">
+    <title lang="vi">Tiêu điểm thời sự</title>
+  </programme>
+  <programme start="20261230210600 +0700" stop="20261230212100 +0700" channel="langson">
+    <title lang="vi">Chuyển đổi số</title>
+  </programme>
+  <programme start="20261230212100 +0700" stop="20261230213100 +0700" channel="langson">
+    <title lang="vi">Vì chủ quyền an ninh biên giới</title>
+  </programme>
+  <programme start="20261230213100 +0700" stop="20261230221400 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Osin của em - Tập 10</title>
+  </programme>
+  <programme start="20261230221400 +0700" stop="20261230222100 +0700" channel="langson">
+    <title lang="vi">Tuổi trẻ Xứ Lạng</title>
+  </programme>
+  <programme start="20261230222100 +0700" stop="20261230222600 +0700" channel="langson">
+    <title lang="vi">Thi đua yêu nước</title>
+  </programme>
+  <programme start="20261230222600 +0700" stop="20261230225600 +0700" channel="langson">
+    <title lang="vi">Phim tài liệu : Đại tướng Võ Nguyên Giáp - Tập 1</title>
+  </programme>
+  <programme start="20261230225600 +0700" stop="20261230231200 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261230231200 +0700" stop="20261230231800 +0700" channel="langson">
+    <title lang="vi">Văn bản mới</title>
+  </programme>
+  <programme start="20261230231800 +0700" stop="20261230233100 +0700" channel="langson">
+    <title lang="vi">Phim tài liệu : Di sản văn hóa thế giới - Tập 1</title>
+  </programme>
+  <programme start="20261230233100 +0700" stop="20261231060000 +0700" channel="langson">
+    <title lang="vi">Nhạc Việt</title>
+  </programme>
+  <programme start="20261231060000 +0700" stop="20261231060200 +0700" channel="langson">
+    <title lang="vi">Chào cờ</title>
+  </programme>
+  <programme start="20261231060200 +0700" stop="20261231061100 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn ngày mới</title>
+  </programme>
+  <programme start="20261231061100 +0700" stop="20261231061700 +0700" channel="langson">
+    <title lang="vi">Bản tin trong nước</title>
+  </programme>
+  <programme start="20261231061700 +0700" stop="20261231062200 +0700" channel="langson">
+    <title lang="vi">Quốc tế sáng</title>
+  </programme>
+  <programme start="20261231062200 +0700" stop="20261231062400 +0700" channel="langson">
+    <title lang="vi">Dự báo thời tiết</title>
+  </programme>
+  <programme start="20261231062400 +0700" stop="20261231063100 +0700" channel="langson">
+    <title lang="vi">Văn bản mới</title>
+  </programme>
+  <programme start="20261231063100 +0700" stop="20261231064200 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261231064200 +0700" stop="20261231065700 +0700" channel="langson">
+    <title lang="vi">Chuyển đổi số</title>
+  </programme>
+  <programme start="20261231065700 +0700" stop="20261231070900 +0700" channel="langson">
+    <title lang="vi">Vì chủ quyền an ninh biên giới</title>
+  </programme>
+  <programme start="20261231070900 +0700" stop="20261231072400 +0700" channel="langson">
+    <title lang="vi">Ký sự : Nghĩa trang tuổi đôi mươi</title>
+  </programme>
+  <programme start="20261231072400 +0700" stop="20261231073400 +0700" channel="langson">
+    <title lang="vi">Phim hoạt hình : Gấu Hehe và Gà Luta - Tập 47</title>
+  </programme>
+  <programme start="20261231073400 +0700" stop="20261231074100 +0700" channel="langson">
+    <title lang="vi">Đảng trong cuộc sống hôm nay</title>
+  </programme>
+  <programme start="20261231074100 +0700" stop="20261231074800 +0700" channel="langson">
+    <title lang="vi">Trả lời bạn xem truyền hình</title>
+  </programme>
+  <programme start="20261231074800 +0700" stop="20261231075500 +0700" channel="langson">
+    <title lang="vi">Truyền hình nhân đạo</title>
+  </programme>
+  <programme start="20261231075500 +0700" stop="20261231080500 +0700" channel="langson">
+    <title lang="vi">Vui khỏe mỗi ngày</title>
+  </programme>
+  <programme start="20261231080500 +0700" stop="20261231081900 +0700" channel="langson">
+    <title lang="vi">Phim khoa giáo : Mẹ thiên nhiên nổi giận - Tập 19</title>
+  </programme>
+  <programme start="20261231081900 +0700" stop="20261231083900 +0700" channel="langson">
+    <title lang="vi">Phóng sự : Đánh thức tiềm năng đồi bãi - Lối đi chung ở thôn Thái Bình</title>
+  </programme>
+  <programme start="20261231083900 +0700" stop="20261231090000 +0700" channel="langson">
+    <title lang="vi">Ca nhạc</title>
+  </programme>
+  <programme start="20261231090000 +0700" stop="20261231090900 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn ngày mới : Ngày 17/12/2026</title>
+  </programme>
+  <programme start="20261231090900 +0700" stop="20261231091400 +0700" channel="langson">
+    <title lang="vi">Quốc tế sáng</title>
+  </programme>
+  <programme start="20261231091400 +0700" stop="20261231091800 +0700" channel="langson">
+    <title lang="vi">Đưa Nghị quyết vào cuộc sống</title>
+  </programme>
+  <programme start="20261231091800 +0700" stop="20261231094800 +0700" channel="langson">
+    <title lang="vi">Tiếng Dao</title>
+  </programme>
+  <programme start="20261231094800 +0700" stop="20261231095800 +0700" channel="langson">
+    <title lang="vi">Đại biểu dân cử với cử tri</title>
+  </programme>
+  <programme start="20261231095800 +0700" stop="20261231100000 +0700" channel="langson">
+    <title lang="vi">Trailer giới thiệu</title>
+  </programme>
+  <programme start="20261231100000 +0700" stop="20261231104400 +0700" channel="langson">
+    <title lang="vi">Thời sự tổng hợp : Ngày 16/12/2026</title>
+  </programme>
+  <programme start="20261231104400 +0700" stop="20261231105700 +0700" channel="langson">
+    <title lang="vi">Thông tin thị trường vùng cao</title>
+  </programme>
+  <programme start="20261231105700 +0700" stop="20261231114400 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Nhân tình của tổng tài - Tập 36</title>
+  </programme>
+  <programme start="20261231114400 +0700" stop="20261231114500 +0700" channel="langson">
+    <title lang="vi">Trailer giới thiệu</title>
+  </programme>
+  <programme start="20261231114500 +0700" stop="20261231120000 +0700" channel="langson">
+    <title lang="vi">Bản tin trưa</title>
+  </programme>
+  <programme start="20261231120000 +0700" stop="20261231150000 +0700" channel="langson">
+    <title lang="vi">Tiếp sóng VTV1</title>
+  </programme>
+  <programme start="20261231150000 +0700" stop="20261231151500 +0700" channel="langson">
+    <title lang="vi">Bản tin chiều</title>
+  </programme>
+  <programme start="20261231151500 +0700" stop="20261231155600 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Điệp vụ sinh tử - Tập 4/31</title>
+  </programme>
+  <programme start="20261231155600 +0700" stop="20261231161200 +0700" channel="langson">
+    <title lang="vi">Tiêu điểm thời sự</title>
+  </programme>
+  <programme start="20261231161200 +0700" stop="20261231162300 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261231162300 +0700" stop="20261231163100 +0700" channel="langson">
+    <title lang="vi">Tuổi trẻ Xứ Lạng</title>
+  </programme>
+  <programme start="20261231163100 +0700" stop="20261231163600 +0700" channel="langson">
+    <title lang="vi">Thi đua yêu nước</title>
+  </programme>
+  <programme start="20261231163600 +0700" stop="20261231170600 +0700" channel="langson">
+    <title lang="vi">Tiếng Tày</title>
+  </programme>
+  <programme start="20261231170600 +0700" stop="20261231172100 +0700" channel="langson">
+    <title lang="vi">Cuộc sống quanh ta</title>
+  </programme>
+  <programme start="20261231172100 +0700" stop="20261231172200 +0700" channel="langson">
+    <title lang="vi">Trailer giới thiệu</title>
+  </programme>
+  <programme start="20261231172200 +0700" stop="20261231173600 +0700" channel="langson">
+    <title lang="vi">Phim khoa giáo : Mẹ thiên nhiên nổi giận - Tập 19</title>
+  </programme>
+  <programme start="20261231173600 +0700" stop="20261231174700 +0700" channel="langson">
+    <title lang="vi">Phim hoạt hình : Gấu Hehe và Gà Luta - Tập 48</title>
+  </programme>
+  <programme start="20261231174700 +0700" stop="20261231174800 +0700" channel="langson">
+    <title lang="vi">Giới thiệu chương trình : Bảng chữ giới thiệu chương trình tiếp theo</title>
+  </programme>
+  <programme start="20261231174800 +0700" stop="20261231183100 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Điệp vụ sinh tử - Tập 5</title>
+  </programme>
+  <programme start="20261231183100 +0700" stop="20261231183900 +0700" channel="langson">
+    <title lang="vi">An toàn giao thông</title>
+  </programme>
+  <programme start="20261231183900 +0700" stop="20261231185900 +0700" channel="langson">
+    <title lang="vi">Phóng sự : Bám địa bàn, giữ sạch nương rẫy từ sớm, từ xa</title>
+  </programme>
+  <programme start="20261231185900 +0700" stop="20261231190000 +0700" channel="langson">
+    <title lang="vi">Clips mời các bạn</title>
+  </programme>
+  <programme start="20261231190000 +0700" stop="20261231195000 +0700" channel="langson">
+    <title lang="vi">Tiếp sóng VTV1</title>
+  </programme>
+  <programme start="20261231195000 +0700" stop="20261231202300 +0700" channel="langson">
+    <title lang="vi">Thời sự tổng hợp : Ngày 17/12/2026</title>
+  </programme>
+  <programme start="20261231202300 +0700" stop="20261231202800 +0700" channel="langson">
+    <title lang="vi">Quảng cáo</title>
+  </programme>
+  <programme start="20261231202800 +0700" stop="20261231202900 +0700" channel="langson">
+    <title lang="vi">Dự báo thời tiết</title>
+  </programme>
+  <programme start="20261231202900 +0700" stop="20261231203400 +0700" channel="langson">
+    <title lang="vi">Bản tin trong nước</title>
+  </programme>
+  <programme start="20261231203400 +0700" stop="20261231203900 +0700" channel="langson">
+    <title lang="vi">Bản tin quốc tế</title>
+  </programme>
+  <programme start="20261231203900 +0700" stop="20261231204400 +0700" channel="langson">
+    <title lang="vi">Đưa Nghị quyết vào cuộc sống</title>
+  </programme>
+  <programme start="20261231204400 +0700" stop="20261231205100 +0700" channel="langson">
+    <title lang="vi">Đại đoàn kết toàn dân</title>
+  </programme>
+  <programme start="20261231205100 +0700" stop="20261231205800 +0700" channel="langson">
+    <title lang="vi">Hỗ trợ pháp lý cho doanh nghiệp</title>
+  </programme>
+  <programme start="20261231205800 +0700" stop="20261231214600 +0700" channel="langson">
+    <title lang="vi">Phim truyện : Nhân tình của tổng tài - Tập 37/40</title>
+  </programme>
+  <programme start="20261231214600 +0700" stop="20261231215300 +0700" channel="langson">
+    <title lang="vi">Bảo hiểm xã hội với Cuộc sống</title>
+  </programme>
+  <programme start="20261231215300 +0700" stop="20261231220000 +0700" channel="langson">
+    <title lang="vi">Phụ nữ Xứ Lạng hôm nay</title>
+  </programme>
+  <programme start="20261231220000 +0700" stop="20261231221000 +0700" channel="langson">
+    <title lang="vi">Văn hoá dân tộc</title>
+  </programme>
+  <programme start="20261231221000 +0700" stop="20261231222300 +0700" channel="langson">
+    <title lang="vi">Lạng Sơn 360°</title>
+  </programme>
+  <programme start="20261231222300 +0700" stop="20261231223800 +0700" channel="langson">
+    <title lang="vi">Chuyển đổi số</title>
+  </programme>
+  <programme start="20261231223800 +0700" stop="20261231225000 +0700" channel="langson">
+    <title lang="vi">Vì chủ quyền an ninh biên giới</title>
+  </programme>
+  <programme start="20261231225000 +0700" stop="20261231230500 +0700" channel="langson">
+    <title lang="vi">Phim khoa giáo : Mẹ thiên nhiên nổi giận - Tập 19</title>
+  </programme>
+  <programme start="20261231230500 +0700" stop="20261231231200 +0700" channel="langson">
+    <title lang="vi">Văn bản mới</title>
+  </programme>
+  <programme start="20261231231200 +0700" stop="20261231232200 +0700" channel="langson">
+    <title lang="vi">Sitcom</title>
+  </programme>
+  <programme start="20261231232200 +0700" stop="20261231233600 +0700" channel="langson">
+    <title lang="vi">Ký sự : Nghĩa trang tuổi đôi mươi</title>
+  </programme>
+  <programme start="20261231233600 +0700" stop="20261231235800 +0700" channel="langson">
+    <title lang="vi">Ca nhạc</title>
+  </programme>
   <programme start="20261229234500 +0700" stop="20261230052700 +0700" channel="laocai">
     <title lang="vi">Kết đoàn (tiếng Dao)</title>
   </programme>
@@ -26717,6 +27127,351 @@
   </programme>
   <programme start="20270101233000 +0700" stop="20270102000000 +0700" channel="cantho1">
     <title lang="vi">Phim truyện Thái Lan</title>
+  </programme>
+  <programme start="20261230050000 +0700" stop="20261230050500 +0700" channel="cantho2">
+    <title lang="vi">Giới thiệu chương trình trong ngày</title>
+  </programme>
+  <programme start="20261230050500 +0700" stop="20261230053000 +0700" channel="cantho2">
+    <title lang="vi">Thương ca quê nhà</title>
+  </programme>
+  <programme start="20261230053000 +0700" stop="20261230054000 +0700" channel="cantho2">
+    <title lang="vi">Thời tiết nông vụ</title>
+  </programme>
+  <programme start="20261230054000 +0700" stop="20261230055500 +0700" channel="cantho2">
+    <title lang="vi">Nông nghiệp sinh thái</title>
+  </programme>
+  <programme start="20261230055500 +0700" stop="20261230063000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp sống ngày mới</title>
+  </programme>
+  <programme start="20261230063000 +0700" stop="20261230064500 +0700" channel="cantho2">
+    <title lang="vi">Chái bếp quê nhà</title>
+  </programme>
+  <programme start="20261230064500 +0700" stop="20261230070000 +0700" channel="cantho2">
+    <title lang="vi">Hành trình văn hóa thứ 7/CS3</title>
+  </programme>
+  <programme start="20261230070000 +0700" stop="20261230074500 +0700" channel="cantho2">
+    <title lang="vi">Phim truyện: Phù Dao hoàng hậu - Tập 31</title>
+  </programme>
+  <programme start="20261230074500 +0700" stop="20261230080000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp sống cơ sở</title>
+  </programme>
+  <programme start="20261230080000 +0700" stop="20261230081500 +0700" channel="cantho2">
+    <title lang="vi">Phim sitcom: Mộng ước tương lai - Tập 2</title>
+  </programme>
+  <programme start="20261230081500 +0700" stop="20261230083000 +0700" channel="cantho2">
+    <title lang="vi">Qua miền Hậu Giang - Tập 38</title>
+  </programme>
+  <programme start="20261230083000 +0700" stop="20261230100000 +0700" channel="cantho2">
+    <title lang="vi">Phim truyện: Ngoại ô</title>
+  </programme>
+  <programme start="20261230100000 +0700" stop="20261230101000 +0700" channel="cantho2">
+    <title lang="vi">Ký sự: Sê San - Ánh sáng nơi hoang dã - Tập 7</title>
+  </programme>
+  <programme start="20261230101000 +0700" stop="20261230104000 +0700" channel="cantho2">
+    <title lang="vi">Phim tài liệu: Những người con của nhân dân - Mai Chí Thọ - Tập 3</title>
+  </programme>
+  <programme start="20261230104000 +0700" stop="20261230110000 +0700" channel="cantho2">
+    <title lang="vi">Ký sự: Mekong ký sự - Tập 4</title>
+  </programme>
+  <programme start="20261230110000 +0700" stop="20261230112000 +0700" channel="cantho2">
+    <title lang="vi">Chuyện tình tôi kể</title>
+  </programme>
+  <programme start="20261230112000 +0700" stop="20261230113000 +0700" channel="cantho2">
+    <title lang="vi">Tạp chí an ninh</title>
+  </programme>
+  <programme start="20261230113000 +0700" stop="20261230120000 +0700" channel="cantho2">
+    <title lang="vi">Chuyển động Đông Tây</title>
+  </programme>
+  <programme start="20261230120000 +0700" stop="20261230133000 +0700" channel="cantho2">
+    <title lang="vi">Phim truyện: Hậu Giang thương nhớ - Tập 19, 20</title>
+  </programme>
+  <programme start="20261230133000 +0700" stop="20261230140000 +0700" channel="cantho2">
+    <title lang="vi">Talkshow Chuyện đời chuyện nghề</title>
+  </programme>
+  <programme start="20261230140000 +0700" stop="20261230141500 +0700" channel="cantho2">
+    <title lang="vi">Thương ca quê nhà</title>
+  </programme>
+  <programme start="20261230141500 +0700" stop="20261230143000 +0700" channel="cantho2">
+    <title lang="vi">Chái bếp quê nhà</title>
+  </programme>
+  <programme start="20261230143000 +0700" stop="20261230144500 +0700" channel="cantho2">
+    <title lang="vi">Phim tài liệu: Địa chí nghe nhìn tỉnh Hậu Giang - Tập 38</title>
+  </programme>
+  <programme start="20261230144500 +0700" stop="20261230150000 +0700" channel="cantho2">
+    <title lang="vi">Hành trình văn hóa</title>
+  </programme>
+  <programme start="20261230150000 +0700" stop="20261230151500 +0700" channel="cantho2">
+    <title lang="vi">Bản tin 15h</title>
+  </programme>
+  <programme start="20261230151500 +0700" stop="20261230154500 +0700" channel="cantho2">
+    <title lang="vi">Thương ca quê nhà</title>
+  </programme>
+  <programme start="20261230154500 +0700" stop="20261230161500 +0700" channel="cantho2">
+    <title lang="vi">Chuyển động Đông Tây</title>
+  </programme>
+  <programme start="20261230161500 +0700" stop="20261230170000 +0700" channel="cantho2">
+    <title lang="vi">Phát lại: Chương trình nghệ thuật đặc biệt chào mừng Tuần Văn hóa Đại đoàn kết Dân tộc tỉnh Ninh Bình năm 2026 - Văn hóa Việt Nam - Mạch nguồn hội tụ - Phần 1</title>
+  </programme>
+  <programme start="20261230170000 +0700" stop="20261230175000 +0700" channel="cantho2">
+    <title lang="vi">Phim truyện: Hậu Giang thương nhớ - Tập 14</title>
+  </programme>
+  <programme start="20261230175000 +0700" stop="20261230180000 +0700" channel="cantho2">
+    <title lang="vi">Tạp chí an ninh</title>
+  </programme>
+  <programme start="20261230180000 +0700" stop="20261230181500 +0700" channel="cantho2">
+    <title lang="vi">Clip tổng kết xã Thạnh Xuân</title>
+  </programme>
+  <programme start="20261230181500 +0700" stop="20261230183000 +0700" channel="cantho2">
+    <title lang="vi">Nghe tiếng quê mình: Ăn lấy thảo</title>
+  </programme>
+  <programme start="20261230183000 +0700" stop="20261230190000 +0700" channel="cantho2">
+    <title lang="vi">Tin tức Mekong</title>
+  </programme>
+  <programme start="20261230190000 +0700" stop="20261230193000 +0700" channel="cantho2">
+    <title lang="vi">Thời sự Cần Thơ</title>
+  </programme>
+  <programme start="20261230193000 +0700" stop="20261230210000 +0700" channel="cantho2">
+    <title lang="vi">Khai mạc Lễ hội Văn hóa Sông nước lần thứ II năm 2026: Cần Thơ - Khúc giao hòa sông nước</title>
+  </programme>
+  <programme start="20261230210000 +0700" stop="20261230211500 +0700" channel="cantho2">
+    <title lang="vi">Nhịp sống cơ sở</title>
+  </programme>
+  <programme start="20261230211500 +0700" stop="20261230214000 +0700" channel="cantho2">
+    <title lang="vi">Clip tổng kết phường Long Mỹ</title>
+  </programme>
+  <programme start="20261230214000 +0700" stop="20261230221500 +0700" channel="cantho2">
+    <title lang="vi">Tin tức Mekong</title>
+  </programme>
+  <programme start="20261230221500 +0700" stop="20261230230000 +0700" channel="cantho2">
+    <title lang="vi">Phát lại: Chương trình nghệ thuật đặc biệt chào mừng Tuần Văn hóa Đại đoàn kết Dân tộc tỉnh Ninh Bình năm 2026 - Văn hóa Việt Nam - Mạch nguồn hội tụ - Phần 1</title>
+  </programme>
+  <programme start="20261230230000 +0700" stop="20261231050000 +0700" channel="cantho2">
+    <title lang="vi">Chuyện đời chuyện nghề</title>
+  </programme>
+  <programme start="20261231050000 +0700" stop="20261231050500 +0700" channel="cantho2">
+    <title lang="vi">Giới Thiệu Chương Trình Trong Ngày</title>
+  </programme>
+  <programme start="20261231050500 +0700" stop="20261231053000 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20261231053000 +0700" stop="20261231054000 +0700" channel="cantho2">
+    <title lang="vi">Thời Tiết Nông Vụ</title>
+  </programme>
+  <programme start="20261231054000 +0700" stop="20261231055500 +0700" channel="cantho2">
+    <title lang="vi">Nông Nghiệp Sinh Thái</title>
+  </programme>
+  <programme start="20261231055500 +0700" stop="20261231063000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp Sống Ngày Mới</title>
+  </programme>
+  <programme start="20261231063000 +0700" stop="20261231064500 +0700" channel="cantho2">
+    <title lang="vi">Nghe Tiếng Quê Mình</title>
+  </programme>
+  <programme start="20261231064500 +0700" stop="20261231070000 +0700" channel="cantho2">
+    <title lang="vi">Diễn Đàn Văn Hóa Nghệ Thuật</title>
+  </programme>
+  <programme start="20261231070000 +0700" stop="20261231074500 +0700" channel="cantho2">
+    <title lang="vi">Phim Trung Quốc</title>
+  </programme>
+  <programme start="20261231074500 +0700" stop="20261231080000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp Sống Cơ Sở</title>
+  </programme>
+  <programme start="20261231080000 +0700" stop="20261231081500 +0700" channel="cantho2">
+    <title lang="vi">Phim Sitcom</title>
+  </programme>
+  <programme start="20261231081500 +0700" stop="20261231083000 +0700" channel="cantho2">
+    <title lang="vi">Qua Miền Hậu Giang</title>
+  </programme>
+  <programme start="20261231083000 +0700" stop="20261231100000 +0700" channel="cantho2">
+    <title lang="vi">Tiếp Sóng</title>
+  </programme>
+  <programme start="20261231100000 +0700" stop="20261231101000 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20261231101000 +0700" stop="20261231104500 +0700" channel="cantho2">
+    <title lang="vi">Phim Tài Liệu</title>
+  </programme>
+  <programme start="20261231104500 +0700" stop="20261231110000 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20261231110000 +0700" stop="20261231113000 +0700" channel="cantho2">
+    <title lang="vi">Chuyện Tình Tôi Kể</title>
+  </programme>
+  <programme start="20261231113000 +0700" stop="20261231120000 +0700" channel="cantho2">
+    <title lang="vi">Chuyển Động Đông Tây</title>
+  </programme>
+  <programme start="20261231120000 +0700" stop="20261231133000 +0700" channel="cantho2">
+    <title lang="vi">Hậu Giang Thương Nhớ</title>
+  </programme>
+  <programme start="20261231133000 +0700" stop="20261231134500 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20261231134500 +0700" stop="20261231141500 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20261231141500 +0700" stop="20261231143000 +0700" channel="cantho2">
+    <title lang="vi">Nghe Tiếng Quê Mình</title>
+  </programme>
+  <programme start="20261231143000 +0700" stop="20261231144500 +0700" channel="cantho2">
+    <title lang="vi">Phim Tài Liệu</title>
+  </programme>
+  <programme start="20261231144500 +0700" stop="20261231150000 +0700" channel="cantho2">
+    <title lang="vi">Diễn Đàn Văn Hóa Nghệ Thuật</title>
+  </programme>
+  <programme start="20261231150000 +0700" stop="20261231151500 +0700" channel="cantho2">
+    <title lang="vi">Bản Tin 15H</title>
+  </programme>
+  <programme start="20261231151500 +0700" stop="20261231154500 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20261231154500 +0700" stop="20261231161500 +0700" channel="cantho2">
+    <title lang="vi">Chuyển Động Đông Tây</title>
+  </programme>
+  <programme start="20261231161500 +0700" stop="20261231170000 +0700" channel="cantho2">
+    <title lang="vi">Phát Lại</title>
+  </programme>
+  <programme start="20261231170000 +0700" stop="20261231174500 +0700" channel="cantho2">
+    <title lang="vi">Phim Truyện</title>
+  </programme>
+  <programme start="20261231174500 +0700" stop="20261231180000 +0700" channel="cantho2">
+    <title lang="vi">Thời Tiết Nông Vụ</title>
+  </programme>
+  <programme start="20261231180000 +0700" stop="20261231181500 +0700" channel="cantho2">
+    <title lang="vi">Chuyên Đề Corteva</title>
+  </programme>
+  <programme start="20261231181500 +0700" stop="20261231183000 +0700" channel="cantho2">
+    <title lang="vi">Âm Điệu Ký Ức</title>
+  </programme>
+  <programme start="20261231183000 +0700" stop="20261231190000 +0700" channel="cantho2">
+    <title lang="vi">Tin Tức Mekong</title>
+  </programme>
+  <programme start="20261231190000 +0700" stop="20261231194000 +0700" channel="cantho2">
+    <title lang="vi">Phim Trung Quốc</title>
+  </programme>
+  <programme start="20261231194000 +0700" stop="20261231201000 +0700" channel="cantho2">
+    <title lang="vi">Thời Sự Cần Thơ</title>
+  </programme>
+  <programme start="20261231201000 +0700" stop="20261231214000 +0700" channel="cantho2">
+    <title lang="vi">Tiếp Sóng</title>
+  </programme>
+  <programme start="20261231214000 +0700" stop="20261231221500 +0700" channel="cantho2">
+    <title lang="vi">Tin Tức Mekong</title>
+  </programme>
+  <programme start="20261231221500 +0700" stop="20261231230000 +0700" channel="cantho2">
+    <title lang="vi">Phim Truyện</title>
+  </programme>
+  <programme start="20270101050000 +0700" stop="20270101050500 +0700" channel="cantho2">
+    <title lang="vi">Giới Thiệu Chương Trình Trong Ngày</title>
+  </programme>
+  <programme start="20270101050500 +0700" stop="20270101053000 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20270101053000 +0700" stop="20270101054000 +0700" channel="cantho2">
+    <title lang="vi">Thời Tiết Nông Vụ</title>
+  </programme>
+  <programme start="20270101054000 +0700" stop="20270101055500 +0700" channel="cantho2">
+    <title lang="vi">Nông Nghiệp Sinh Thái</title>
+  </programme>
+  <programme start="20270101055500 +0700" stop="20270101063000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp Sống Ngày Mới</title>
+  </programme>
+  <programme start="20270101063000 +0700" stop="20270101064500 +0700" channel="cantho2">
+    <title lang="vi">Nghe Tiếng Quê Mình</title>
+  </programme>
+  <programme start="20270101064500 +0700" stop="20270101070000 +0700" channel="cantho2">
+    <title lang="vi">Diễn Đàn Văn Hóa Nghệ Thuật</title>
+  </programme>
+  <programme start="20270101070000 +0700" stop="20270101074500 +0700" channel="cantho2">
+    <title lang="vi">Phim Trung Quốc</title>
+  </programme>
+  <programme start="20270101074500 +0700" stop="20270101080000 +0700" channel="cantho2">
+    <title lang="vi">Nhịp Sống Cơ Sở</title>
+  </programme>
+  <programme start="20270101080000 +0700" stop="20270101081500 +0700" channel="cantho2">
+    <title lang="vi">Phim Sitcom</title>
+  </programme>
+  <programme start="20270101081500 +0700" stop="20270101083000 +0700" channel="cantho2">
+    <title lang="vi">Qua Miền Hậu Giang</title>
+  </programme>
+  <programme start="20270101083000 +0700" stop="20270101100000 +0700" channel="cantho2">
+    <title lang="vi">Tiếp Sóng</title>
+  </programme>
+  <programme start="20270101100000 +0700" stop="20270101101000 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20270101101000 +0700" stop="20270101104500 +0700" channel="cantho2">
+    <title lang="vi">Phim Tài Liệu</title>
+  </programme>
+  <programme start="20270101104500 +0700" stop="20270101110000 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20270101110000 +0700" stop="20270101113000 +0700" channel="cantho2">
+    <title lang="vi">Chuyện Tình Tôi Kể</title>
+  </programme>
+  <programme start="20270101113000 +0700" stop="20270101120000 +0700" channel="cantho2">
+    <title lang="vi">Chuyển Động Đông Tây</title>
+  </programme>
+  <programme start="20270101120000 +0700" stop="20270101133000 +0700" channel="cantho2">
+    <title lang="vi">Hậu Giang Thương Nhớ</title>
+  </programme>
+  <programme start="20270101133000 +0700" stop="20270101134500 +0700" channel="cantho2">
+    <title lang="vi">Ký Sự</title>
+  </programme>
+  <programme start="20270101134500 +0700" stop="20270101141500 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20270101141500 +0700" stop="20270101143000 +0700" channel="cantho2">
+    <title lang="vi">Nghe Tiếng Quê Mình</title>
+  </programme>
+  <programme start="20270101143000 +0700" stop="20270101144500 +0700" channel="cantho2">
+    <title lang="vi">Phim Tài Liệu</title>
+  </programme>
+  <programme start="20270101144500 +0700" stop="20270101150000 +0700" channel="cantho2">
+    <title lang="vi">Diễn Đàn Văn Hóa Nghệ Thuật</title>
+  </programme>
+  <programme start="20270101150000 +0700" stop="20270101151500 +0700" channel="cantho2">
+    <title lang="vi">Bản Tin 15H</title>
+  </programme>
+  <programme start="20270101151500 +0700" stop="20270101154500 +0700" channel="cantho2">
+    <title lang="vi">Thương Ca Quê Nhà</title>
+  </programme>
+  <programme start="20270101154500 +0700" stop="20270101161500 +0700" channel="cantho2">
+    <title lang="vi">Chuyển Động Đông Tây</title>
+  </programme>
+  <programme start="20270101161500 +0700" stop="20270101170000 +0700" channel="cantho2">
+    <title lang="vi">Phát Lại</title>
+  </programme>
+  <programme start="20270101170000 +0700" stop="20270101174500 +0700" channel="cantho2">
+    <title lang="vi">Phim Truyện</title>
+  </programme>
+  <programme start="20270101174500 +0700" stop="20270101180000 +0700" channel="cantho2">
+    <title lang="vi">Thời Tiết Nông Vụ</title>
+  </programme>
+  <programme start="20270101180000 +0700" stop="20270101181500 +0700" channel="cantho2">
+    <title lang="vi">Chuyên Đề Corteva</title>
+  </programme>
+  <programme start="20270101181500 +0700" stop="20270101183000 +0700" channel="cantho2">
+    <title lang="vi">Âm Điệu Ký Ức</title>
+  </programme>
+  <programme start="20270101183000 +0700" stop="20270101190000 +0700" channel="cantho2">
+    <title lang="vi">Tin Tức Mekong</title>
+  </programme>
+  <programme start="20270101190000 +0700" stop="20270101194000 +0700" channel="cantho2">
+    <title lang="vi">Phim Trung Quốc</title>
+  </programme>
+  <programme start="20270101194000 +0700" stop="20270101201000 +0700" channel="cantho2">
+    <title lang="vi">Thời Sự Cần Thơ</title>
+  </programme>
+  <programme start="20270101201000 +0700" stop="20270101214000 +0700" channel="cantho2">
+    <title lang="vi">Tiếp Sóng</title>
+  </programme>
+  <programme start="20270101214000 +0700" stop="20270101221500 +0700" channel="cantho2">
+    <title lang="vi">Tin Tức Mekong</title>
+  </programme>
+  <programme start="20270101221500 +0700" stop="20270101230000 +0700" channel="cantho2">
+    <title lang="vi">Phim Truyện</title>
+  </programme>
+  <programme start="20270101230000 +0700" stop="20270102000000 +0700" channel="cantho2">
+    <title lang="vi">Alo Bác Sĩ Ơi</title>
   </programme>
   <programme start="20261230050000 +0700" stop="20261230050500 +0700" channel="cantho3">
     <title lang="vi">Trống Đồng - Quốc Ca</title>
