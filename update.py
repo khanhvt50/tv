@@ -61,9 +61,9 @@ def read_hls(url, sample=False):
                '--max-time','12', '--fail', '--max-filesize', '12000000' if sample else '524288']
         if sample:
             # Close the pipe early when the origin ignores a range request.
-            with subprocess.Popen([*cmd, '-r', '0-98303', url], stdout=subprocess.PIPE,
+            with subprocess.Popen([*cmd, '-r', '0-196607', url], stdout=subprocess.PIPE,
                                   stderr=subprocess.DEVNULL) as proc:
-                data = proc.stdout.read(98304)
+                data = proc.stdout.read(196608)
                 proc.stdout.close()
                 proc.wait(timeout=14)
             if not valid_video(data):
@@ -215,17 +215,27 @@ def rank(result, incumbent):
 
 def select(key, old_url, prev, more):
     options = list(dict.fromkeys(([old_url] if old_url else []) + CONFIG[key]['urls'] + more))
+    denied = False
     players = []
     for url in options[:9]:
         try:
             result = inspect_stream(url, prev.get('marker','') if old_url == url else '')
             if result:
                 players.append((url,result))
+        except subprocess.CalledProcessError as error:
+            if url==old_url and any(code in (error.stderr or b'') for code in [b'403',b'451',b'429']):
+                denied = True
         except (ValueError, OSError, subprocess.SubprocessError):
             pass
+    # A location restriction on the runner is not proof of a dead channel.
+    if denied and old_url and prev.get('height',0)>0:
+        if all(r['height']<prev['height'] for u,r in players):
+            return old_url, dict(prev, failures=0, restricted=True)
     if players:
         return max(players, key=lambda x:rank(x[1],x[0]==old_url))
-    # Ignore one short-lived outage. A disabled channel is tried again at every run.
+    if old_url and denied:
+        return old_url, dict(prev, failures=0, restricted=True)
+    # Ignore a short-lived outage. A disabled channel is tried again at every run.
     failures = min(prev.get('failures',0) + 1, 3)
     return (old_url if failures < 3 else ''), dict(prev, failures=failures)
 
@@ -237,7 +247,8 @@ def refresh_streams(old, state, discovered):
         results = dict(zip(CONFIG, pool.map(one, CONFIG)))
     current = {k:v[0] for k,v in results.items() if v[0]}
     status = {k:v[1] for k,v in results.items()}
-    ok = sum(not s['failures'] for s in status.values())
+    ok = sum(not s['failures'] and not s.get('restricted') for s in status.values())
+    print('Hạn chế theo mạng', sum(bool(s.get('restricted')) for s in status.values()))
     # Never shrink the playlist during a widespread outage or a runner location change.
     if old and ok < len(old)*0.65:
         print('::warning::Nhiều nguồn lỗi cùng lúc. Giữ các kênh cũ, vẫn cập nhật lịch.')
@@ -335,10 +346,72 @@ def has_gap(rows, now, until):
     return end < until
 
 
+SHARE = 'https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz'
+MYTV = 'https://apigw.mytv.vn/api/v1/channel'
+OTHER_SHARE = {'arirang':'Arirang.vn', 'dw':'DW-HD.vn', 'cna':'Channel.News.Asia.HD.vn'}
+
+
+def share_guide(data, wanted, today):
+    # This export labels Vietnamese local wall times with the export server's offset.
+    # Guard the conversion against a change of source format using VTV1's news slot.
+    root = ET.fromstring(data)
+    news = [p.get('start','') for p in root.findall('programme[@channel="VTV1.HD.vn"]')
+            if (p.findtext('title') or '').strip().casefold().startswith('thời sự')]
+    wall_time = any(t[8:14]=='190000' for t in news)
+    if not wall_time and not any(stamp(t).hour==19 and stamp(t).minute==0 for t in news):
+        raise ValueError('Không xác nhận được múi giờ EPGShare')
+    ids = {CONFIG.get(k,{}).get('share',OTHER_SHARE.get(k)):k for k in wanted}
+    doc = ET.Element('tv')
+    for node in root:
+        attr = 'id' if node.tag=='channel' else 'channel'
+        key = ids.get(node.get(attr,''))
+        if not key:
+            continue
+        node.set(attr,key)
+        if node.tag=='programme' and wall_time:
+            for f in ['start','stop']:
+                node.set(f,node.get(f,'')[:14]+' +0700')
+        doc.append(node)
+    return parse_guide(ET.tostring(doc,encoding='utf-8'),wanted,today)
+
+
+def mytv_day(key, day):
+    number = CONFIG.get(key,{}).get('mytv')
+    if not number:
+        return []
+    try:
+        data = json.loads(download(f'{MYTV}/{number}/schedule?date={day.date()}',1000000,15))
+        times = {}
+        for rec in data['data']['schedule']:
+            h,m = map(int,rec['time'].split(':')[:2])
+            t = day.replace(hour=h,minute=m)
+            title = (rec.get('title') or '').strip()
+            if title:
+                times[t] = title
+        ordered = sorted(times)
+        result = []
+        for a,b in zip(ordered,ordered[1:]+[day+timedelta(days=1)]):
+            if b-a>timedelta(hours=6):
+                continue
+            node = ET.Element('programme',channel=key)
+            ET.SubElement(node,'title',lang='vi').text = times[a]
+            result.append((a,b,node))
+        return result
+    except (ValueError, TypeError, OSError, KeyError, subprocess.SubprocessError):
+        return []
+
+
 def get_programmes(wanted, now):
     today = now.replace(hour=0,minute=0,second=0,microsecond=0)
     old = HERE/'epg.xml'
-    previous, saved = parse_guide(old.read_bytes(), wanted, today) if old.exists() else ({},{})
+    previous,saved = {},{}
+    if old.exists():
+        doc = ET.parse(old)
+        for node in doc.getroot():
+            attr = 'id' if node.tag=='channel' else 'channel'
+            if node.get(attr) in EXTRA_IDS:
+                node.set(attr,EXTRA_IDS[node.get(attr)])
+        previous,saved = parse_guide(ET.tostring(doc.getroot(),encoding='utf-8'), wanted, today)
     meta = previous.copy()
     feeds = []
     for site in GUIDES:
@@ -355,12 +428,37 @@ def get_programmes(wanted, now):
                 break
         except (ValueError, ET.ParseError, OSError, subprocess.SubprocessError) as error:
             print('Không đọc được EPG',urlsplit(site).hostname,type(error).__name__)
-    merged = {key:merge_shows(*(f.get(key,[]) for f in feeds)) for key in wanted}
-    gaps = [k for k in wanted if has_gap(merged[k],now,now+timedelta(hours=6))]
-    # The JSON endpoint can have a more recent update than the bulk exports.
-    with ThreadPoolExecutor(4) as pool:
-        for k,extra in zip(gaps,pool.map(lambda k:extra_guide(k,today),gaps)):
-            merged[k] = merge_shows(merged[k], extra)
+    has_vnepg = bool(feeds)
+    if has_vnepg:
+        print('VNEPG • lịch mới',len(feeds[0]))
+    if not has_vnepg or any(not any(b>now for a,b,p in feeds[0].get(k,[])) for k in wanted):
+        try:
+            names,rows = share_guide(download(SHARE),wanted,today)
+            for k,(name,logo) in names.items():
+                original,icon = meta.get(k,('',''))
+                meta[k] = (original or CONFIG.get(k,{}).get('name') or name,icon or logo)
+            print('EPGShare • có chương trình sắp phát',sum(any(b>now for a,b,p in events) for events in rows.values()))
+            feeds.append(rows)
+        except (ValueError, ET.ParseError, OSError, subprocess.SubprocessError) as error:
+            print('Không đọc được EPGShare',type(error).__name__)
+    merged = {k:merge_shows(*(f.get(k,[]) for f in feeds)) for k in wanted}
+    gaps = [k for k in wanted if has_gap(merged[k],now,now+timedelta(hours=5))]
+    if has_vnepg:
+        with ThreadPoolExecutor(4) as pool:
+            for k,extra in zip(gaps,pool.map(lambda k:extra_guide(k,today),gaps)):
+                merged[k] = merge_shows(merged[k], extra)
+    missing = [(k,d) for k in wanted if CONFIG.get(k,{}).get('mytv')
+               for d in [today,today+timedelta(days=1)]
+               if d<now+timedelta(hours=9) and not any(d<=a<d+timedelta(days=1) and b>now
+                       for a,b,p in merged[k])]
+    if missing:
+        fetched = 0
+        with ThreadPoolExecutor(4) as pool:
+            for (k,d),extra in zip(missing,pool.map(lambda args:mytv_day(*args),missing)):
+                if extra:
+                    merged[k] = merge_shows(merged[k], extra)
+                    fetched += 1
+        print('MyTV • bổ sung lịch', fetched)
     for k in wanted:
         merged[k] = merge_shows(merged[k], saved.get(k,[]))
     if not feeds:
@@ -371,7 +469,7 @@ def get_programmes(wanted, now):
 
 
 def output_guide(keys, meta, listings):
-    root = ET.Element('tv',{'generator-info-name':'TV Việt','source-info-url':'https://epg.io.vn/'})
+    root = ET.Element('tv',{'generator-info-name':'TV Việt','source-info-name':'VNEPG, EPGShare, MyTV'})
     for key in keys:
         name,logo = meta[key]
         ch = ET.SubElement(root,'channel',id=key)

@@ -7,7 +7,9 @@
       "https://1011154949.vnns.net/CDN-FPT02/VTV1-HD-1080p/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv1/free/master.m3u8"
-    ]
+    ],
+    "mytv": 210,
+    "share": "VTV1.HD.vn"
   },
   "vtv2hd": {
     "name": "VTV2",
@@ -16,7 +18,9 @@
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/VTV2-HD-1080p/playlist.m3u8",
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv2/free/master.m3u8"
-    ]
+    ],
+    "mytv": 377,
+    "share": "VTV2.HD.vn"
   },
   "vtv3hd": {
     "name": "VTV3",
@@ -25,7 +29,9 @@
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/VTV3-HD-1080p/playlist.m3u8",
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv3/free/master.m3u8"
-    ]
+    ],
+    "mytv": 211,
+    "share": "VTV3.HD.vn"
   },
   "vtv4hd": {
     "name": "VTV4",
@@ -33,7 +39,9 @@
     "iptv": "VTV4",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv4/free/master.m3u8"
-    ]
+    ],
+    "mytv": 378,
+    "share": "VTV4.HD.vn"
   },
   "vtv5hd": {
     "name": "VTV5",
@@ -41,7 +49,9 @@
     "iptv": "VTV5",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5/free/master.m3u8"
-    ]
+    ],
+    "mytv": 379,
+    "share": "VTV5.HD.vn"
   },
   "vtv5hdtnb": {
     "name": "VTV5 Tây Nam Bộ",
@@ -49,7 +59,9 @@
     "iptv": "VTV5TayNamBo",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5tnb/free/master.m3u8"
-    ]
+    ],
+    "mytv": 615,
+    "share": "VTV5.Tây.Nam.Bộ.(HD).vn"
   },
   "vtv5hdtn": {
     "name": "VTV5 Tây Nguyên",
@@ -57,7 +69,9 @@
     "iptv": "VTV5TayNguyen",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5tn/free/master.m3u8"
-    ]
+    ],
+    "mytv": 642,
+    "share": "VTV5.Tây.Nguyên.(HD).vn"
   },
   "vtv6hd": {
     "name": "VTV6",
@@ -65,7 +79,8 @@
     "iptv": "VTV6",
     "urls": [
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws/vtv6_free/playlist.m3u8"
-    ]
+    ],
+    "mytv": 6
   },
   "vtv7hd": {
     "name": "VTV7",
@@ -73,7 +88,9 @@
     "iptv": "VTV7",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv7/free/master.m3u8"
-    ]
+    ],
+    "mytv": 459,
+    "share": "VTV7.HD.vn"
   },
   "vtv8hd": {
     "name": "VTV8",
@@ -81,7 +98,9 @@
     "iptv": "VTV8",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv8/free/master.m3u8"
-    ]
+    ],
+    "mytv": 380,
+    "share": "VTV8.HD.vn"
   },
   "vtv9hd": {
     "name": "VTV9",
@@ -89,7 +108,9 @@
     "iptv": "VTV9",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9/free/master.m3u8"
-    ]
+    ],
+    "mytv": 381,
+    "share": "VTV9.HD.vn"
   },
   "vtv10hd": {
     "name": "VTV10",
@@ -97,7 +118,9 @@
     "iptv": "VTV10",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv10/free/master.m3u8"
-    ]
+    ],
+    "mytv": 212,
+    "share": "VTV10.(HD).vn"
   },
   "vietnamtoday": {
     "name": "Vietnam Today",
@@ -105,7 +128,9 @@
     "iptv": "VietnamToday",
     "urls": [
       "https://live.tvon.vn/s8/hls/vntoday/index.m3u8"
-    ]
+    ],
+    "mytv": 857,
+    "share": "Vietnam.Today.vn"
   },
   "antvhd": {
     "name": "ANTV",
@@ -115,7 +140,9 @@
       "https://1011154949.vnns.net/CDN-FPT02/ANTV-HD-1080p/playlist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/antv/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/74CE8EB8C9F813053E704DE6/index.m3u8"
-    ]
+    ],
+    "mytv": 35,
+    "share": "ANTV.vn"
   },
   "qpvnhd": {
     "name": "QPVN",
@@ -123,7 +150,9 @@
     "iptv": "QPVN",
     "urls": [
       "https://qpvn.vn/live/qpvn/master.m3u8"
-    ]
+    ],
+    "mytv": 227,
+    "share": "QPVN.(HD).vn"
   },
   "htv1": {
     "name": "HTV1",
@@ -131,7 +160,9 @@
     "iptv": "HTV1",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV1-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 7,
+    "share": "HTV1.HD.vn"
   },
   "htv2hd": {
     "name": "HTV2 - Vie Channel",
@@ -139,7 +170,9 @@
     "iptv": "HTV2",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV2-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 127,
+    "share": "HTV2.HD.vn"
   },
   "htv3": {
     "name": "HTV3",
@@ -147,7 +180,9 @@
     "iptv": "HTV3",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV3-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 110,
+    "share": "HTV3.HD.vn"
   },
   "htv4": {
     "name": "HTV4",
@@ -155,7 +190,9 @@
     "iptv": "HTV4",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8"
-    ]
+    ],
+    "mytv": 9,
+    "share": "HTV.Key.(HD).vn"
   },
   "htv5": {
     "name": "HTV5",
@@ -163,7 +200,9 @@
     "iptv": "HTV5",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/playlist.m3u8"
-    ]
+    ],
+    "mytv": 479,
+    "share": "HTV5.vn"
   },
   "htv7hd": {
     "name": "HTV7",
@@ -171,7 +210,9 @@
     "iptv": "HTV7",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 128,
+    "share": "HTV7.HD.vn"
   },
   "htv9hd": {
     "name": "HTV9",
@@ -180,7 +221,9 @@
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV9-HD-1080p/playlist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 190,
+    "share": "HTV9.HD.vn"
   },
   "htvthethaohd": {
     "name": "HTV Thể Thao",
@@ -188,7 +231,9 @@
     "iptv": "HTVSports",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTV-THETHAO-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 18,
+    "share": "HTV.Thể.thao.vn"
   },
   "htvcphimhd": {
     "name": "HTVC Phim",
@@ -196,7 +241,9 @@
     "iptv": "HTVCMovies",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-PHIM-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 302,
+    "share": "HTVC.Phim.HD.vn"
   },
   "htvcgiadinhhd": {
     "name": "HTVC Gia Đình",
@@ -204,7 +251,9 @@
     "iptv": "HTVCFamily",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-GIADINH-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 14,
+    "share": "HTVC.Gia.Đình.(HD).vn"
   },
   "htvcphunuhd": {
     "name": "HTVC Phụ Nữ",
@@ -212,7 +261,9 @@
     "iptv": "HTVCWomen",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-PHUNU-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 16,
+    "share": "HTV.Phụ.Nữ.(HD).vn"
   },
   "htvcdulichhd": {
     "name": "HTVC Du Lịch & Cuộc Sống",
@@ -220,7 +271,9 @@
     "iptv": "HTVCTravel",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-DULICH-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 13,
+    "share": "HTVC.Du.Lịch.Cuộc.Sống.(HD).vn"
   },
   "htvcthuanviet": {
     "name": "HTVC Thuần Việt",
@@ -228,7 +281,9 @@
     "iptv": "HTVCThuanViet",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-THUANVIET-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 300,
+    "share": "HTV.Thuần.Việt.HD.vn"
   },
   "htvcplushd": {
     "name": "HTVC Plus",
@@ -236,7 +291,9 @@
     "iptv": "HTVCPlus",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/HTVC-PLUS-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 384,
+    "share": "HTVC.Plus.HD.vn"
   },
   "vinhlong1hd": {
     "name": "Vĩnh Long 1",
@@ -244,7 +301,9 @@
     "iptv": "VinhLongTV1",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/THVL1-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 421,
+    "share": "Vĩnh.Long.1.HD.vn"
   },
   "vinhlong2hd": {
     "name": "Vĩnh Long 2",
@@ -252,25 +311,33 @@
     "iptv": "VinhLongTV2",
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 423,
+    "share": "Vĩnh.Long.2.HD.vn"
   },
   "vinhlong3hd": {
     "name": "Vĩnh Long 3",
     "group": "Vĩnh Long",
     "iptv": "VinhLongTV3",
-    "urls": []
+    "urls": [],
+    "mytv": 425,
+    "share": "Vĩnh.Long.3.HD.vn"
   },
   "vinhlong4hd": {
     "name": "Vĩnh Long 4",
     "group": "Vĩnh Long",
     "iptv": "VinhLongTV4",
-    "urls": []
+    "urls": [],
+    "mytv": 429,
+    "share": "Vĩnh.Long.4.HD.vn"
   },
   "vinhlong5hd": {
     "name": "Vĩnh Long 5",
     "group": "Vĩnh Long",
     "iptv": "VinhLongTV5",
-    "urls": []
+    "urls": [],
+    "mytv": 175,
+    "share": "Vĩnh.Long.5.vn"
   },
   "hanoi1": {
     "name": "Hà Nội 1",
@@ -279,7 +346,9 @@
     "urls": [
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hanoi1tv/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8"
-    ]
+    ],
+    "mytv": 400,
+    "share": "Hà.Nội.1 .HD.vn"
   },
   "hanoi2": {
     "name": "Hà Nội 2",
@@ -288,7 +357,9 @@
     "urls": [
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hanoi2tv/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8"
-    ]
+    ],
+    "mytv": 401,
+    "share": "Hà.Nội.2.HD.vn"
   },
   "haiphong": {
     "name": "Hải Phòng",
@@ -297,7 +368,9 @@
     "urls": [
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/haiphongtv/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8"
-    ]
+    ],
+    "mytv": 407,
+    "share": "Hải.Phòng.TV.HD.vn"
   },
   "haiphong3": {
     "name": "Hải Phòng 3",
@@ -305,7 +378,9 @@
     "iptv": "HaiPhongTV3",
     "urls": [
       "https://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8"
-    ]
+    ],
+    "mytv": 616,
+    "share": "THP3.vn"
   },
   "bacninh": {
     "name": "Bắc Ninh",
@@ -314,7 +389,9 @@
     "urls": [
       "https://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/bacgiangtv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 183,
+    "share": "Bắc.Ninh.vn"
   },
   "caobang": {
     "name": "Cao Bằng",
@@ -324,7 +401,9 @@
       "https://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8",
       "https://vtvgolive-ott4.vtvdigital.vn/live/caobangtv/chunklist_2.m3u8",
       "https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8"
-    ]
+    ],
+    "mytv": 141,
+    "share": "Cao.Bằng.TV.vn"
   },
   "dienbien": {
     "name": "Điện Biên",
@@ -332,7 +411,9 @@
     "iptv": "DienBienTV",
     "urls": [
       "https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8"
-    ]
+    ],
+    "mytv": 158,
+    "share": "Điện.Biên.TV.vn"
   },
   "hungyen": {
     "name": "Hưng Yên",
@@ -342,7 +423,9 @@
       "https://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hungyentv/playlist.m3u8",
       "https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 408,
+    "share": "Hưng.Yên.TV.HD.vn"
   },
   "laichau": {
     "name": "Lai Châu",
@@ -351,7 +434,9 @@
     "urls": [
       "https://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8",
       "https://vtvgolive-ott4.vtvdigital.vn/live/laichautv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 156,
+    "share": "Lai.Châu.TV.vn"
   },
   "langson": {
     "name": "Lạng Sơn",
@@ -359,7 +444,9 @@
     "iptv": "LangSonTV",
     "urls": [
       "https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8"
-    ]
+    ],
+    "mytv": 193,
+    "share": "Lạng.Sơn.TV.HD.vn"
   },
   "laocai": {
     "name": "Lào Cai",
@@ -368,7 +455,9 @@
     "urls": [
       "https://live.baolaocai.vn/channel2/stream.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/42297BC521EC911B8934699E/index.m3u8"
-    ]
+    ],
+    "mytv": 116,
+    "share": "Lào.Cai.TV.vn"
   },
   "ninhbinh": {
     "name": "Ninh Bình",
@@ -377,7 +466,9 @@
     "urls": [
       "https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/ninhbinhtv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 160,
+    "share": "Ninh.Bình.TV.vn"
   },
   "phutho": {
     "name": "Phú Thọ",
@@ -386,7 +477,9 @@
     "urls": [
       "https://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/phuthotv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 410,
+    "share": "Phú.Thọ.TV.(HD).vn"
   },
   "quangninh1": {
     "name": "Quảng Ninh 1",
@@ -394,7 +487,9 @@
     "iptv": "QuangNinhTV1",
     "urls": [
       "https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8"
-    ]
+    ],
+    "mytv": 455,
+    "share": "Quảng.Ninh1.(QTV1).HD.vn"
   },
   "quangninh3": {
     "name": "Quảng Ninh 3",
@@ -402,7 +497,9 @@
     "iptv": "QuangNinhTV3",
     "urls": [
       "https://live.baoquangninh.vn/qtvlive/tv3live.m3u8"
-    ]
+    ],
+    "mytv": 457,
+    "share": "Quảng.Ninh3.(QTV3).HD.vn"
   },
   "sonla": {
     "name": "Sơn La",
@@ -410,7 +507,9 @@
     "iptv": "SonLaTV",
     "urls": [
       "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8"
-    ]
+    ],
+    "mytv": 157,
+    "share": "Sơn.La.TV.vn"
   },
   "thainguyen": {
     "name": "Thái Nguyên",
@@ -419,7 +518,9 @@
     "urls": [
       "https://streaming.thainguyentv.vn/hls/livestream.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/thainguyentv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 406,
+    "share": "Thái.Nguyên.vn"
   },
   "tuyenquang": {
     "name": "Tuyên Quang",
@@ -428,7 +529,9 @@
     "urls": [
       "https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8",
       "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
-    ]
+    ],
+    "mytv": 154,
+    "share": "Tuyên.Quang.TV.vn"
   },
   "danang1": {
     "name": "Đà Nẵng 1",
@@ -439,7 +542,9 @@
       "https://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/danangtv/playlist.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/DANANG1-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 90,
+    "share": "Đà.Nẵng.1.vn"
   },
   "danang2": {
     "name": "Đà Nẵng 2",
@@ -448,7 +553,9 @@
     "urls": [
       "https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8",
       "https://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8"
-    ]
+    ],
+    "mytv": 60,
+    "share": "Đà.Nẵng.2.vn"
   },
   "daklak": {
     "name": "Đắk Lắk",
@@ -457,7 +564,9 @@
     "urls": [
       "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/DAKLAK-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 162,
+    "share": "DakLak.TV.vn"
   },
   "gialai": {
     "name": "Gia Lai",
@@ -467,7 +576,9 @@
       "https://vtvgolive-ott3.vtvdigital.vn/live/binhdinhtv/playlist.m3u8",
       "https://tv.gialaitv.vn/tv.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/gialaitv/live/gialaitv_480p/chunks.m3u8"
-    ]
+    ],
+    "mytv": 172,
+    "share": "Gia.Lai.TV.vn"
   },
   "hatinh": {
     "name": "Hà Tĩnh",
@@ -476,7 +587,9 @@
     "urls": [
       "https://ott3.nethubtv.vn/live/hatinhtv/chunklist_2.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/hatinhtv/chunklist_2.m3u8"
-    ]
+    ],
+    "mytv": 405,
+    "share": "Hà.Tĩnh.TV.HD.vn"
   },
   "hue": {
     "name": "Huế",
@@ -485,7 +598,9 @@
     "urls": [
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/huetv/playlist.m3u8",
       "https://live.huetv.com.vn/TRT-Online/playlist.m3u8"
-    ]
+    ],
+    "mytv": 168,
+    "share": "Huế.TV.vn"
   },
   "khanhhoa": {
     "name": "Khánh Hoà",
@@ -494,7 +609,9 @@
     "urls": [
       "https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8",
       "https://vtvgolive-ott4.vtvdigital.vn/live/khanhhoatv/chunklist_0.m3u8"
-    ]
+    ],
+    "mytv": 114,
+    "share": "Khánh.Hòa.vn"
   },
   "khanhhoa1": {
     "name": "Khánh Hoà 1",
@@ -502,7 +619,9 @@
     "iptv": "KhanhHoaTV1",
     "urls": [
       "https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8"
-    ]
+    ],
+    "mytv": 176,
+    "share": "Khánh.Hòa.1.vn"
   },
   "lamdong1": {
     "name": "Lâm Đồng 1",
@@ -510,7 +629,9 @@
     "iptv": "LamDongTV1",
     "urls": [
       "https://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8"
-    ]
+    ],
+    "mytv": 164,
+    "share": "Lâm.Đồng.TV1.vn"
   },
   "lamdong2": {
     "name": "Lâm Đồng 2",
@@ -519,7 +640,9 @@
     "urls": [
       "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8"
-    ]
+    ],
+    "mytv": 125,
+    "share": "Lâm.Đồng.TV2.vn"
   },
   "nghean": {
     "name": "Nghệ An",
@@ -528,7 +651,9 @@
     "urls": [
       "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8",
       "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8"
-    ]
+    ],
+    "mytv": 453,
+    "share": "Nghệ.An.(HD).vn"
   },
   "quangngai": {
     "name": "Quảng Ngãi 1",
@@ -537,7 +662,9 @@
     "urls": [
       "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8",
       "https://vtvgolive-ott3.vtvdigital.vn/live/quangngaitv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 409,
+    "share": "QuangNgaiTV1.vn"
   },
   "quangtri": {
     "name": "Quảng Trị",
@@ -545,7 +672,9 @@
     "iptv": "QuangTriTV",
     "urls": [
       "https://luuchieu.truyenhinhso.vn/media/live/07F4162EA25E7311C230CA00/index.m3u8"
-    ]
+    ],
+    "mytv": 121,
+    "share": "Quảng.Trị.HD.vn"
   },
   "thanhhoa": {
     "name": "Thanh Hoá",
@@ -553,7 +682,9 @@
     "iptv": "ThanhHoaTV",
     "urls": [
       "https://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8"
-    ]
+    ],
+    "mytv": 477,
+    "share": "Thanh.Hóa.TV.HD.vn"
   },
   "quangngai2": {
     "name": "Quảng Ngãi 2",
@@ -561,7 +692,9 @@
     "iptv": "QuangNgaiTV2",
     "urls": [
       "https://vtvgolive-ott3.vtvdigital.vn/live/bentretv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 173,
+    "share": "QuangNgaiTV2.vn"
   },
   "angiang1": {
     "name": "An Giang 1",
@@ -571,7 +704,9 @@
       "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8",
       "https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/ANGIANG-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 433,
+    "share": "An.Giang.1.vn"
   },
   "angiang2": {
     "name": "An Giang 2",
@@ -579,7 +714,9 @@
     "iptv": "AnGiangTV2",
     "urls": [
       "https://tv.angiangtv.vn/live/kgtv2/kgtv2.m3u8"
-    ]
+    ],
+    "mytv": 34,
+    "share": "An.Giang.2.vn"
   },
   "angiang3": {
     "name": "An Giang 3",
@@ -597,7 +734,9 @@
       "https://tv.ctvcamau.vn/live/tv/tv.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/camautv/playlist.m3u8",
       "https://kenhdp-vtvgo.vtvdigital.vn/kenhdp/camau-720p.m3u8"
-    ]
+    ],
+    "mytv": 123,
+    "share": "Cà.Mau.vn"
   },
   "cantho1": {
     "name": "Cần Thơ 1",
@@ -606,7 +745,9 @@
     "urls": [
       "https://live.canthotv.vn/live/tv/chunklist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/cantho1tv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 39,
+    "share": "Cần.Thơ.TV1.vn"
   },
   "cantho2": {
     "name": "Cần Thơ 2",
@@ -614,7 +755,9 @@
     "iptv": "CanThoTV2",
     "urls": [
       "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8"
-    ]
+    ],
+    "mytv": 181,
+    "share": "Cần.Thơ.TV2.vn"
   },
   "cantho3": {
     "name": "Cần Thơ 3",
@@ -623,7 +766,9 @@
     "urls": [
       "https://live.canthotv.vn/cs3/tv/chunklist.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/SOCTRANG-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 52,
+    "share": "Cần.Thơ.TV3.vn"
   },
   "dongnai1": {
     "name": "Đồng Nai 1",
@@ -633,7 +778,9 @@
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8"
-    ]
+    ],
+    "mytv": 404,
+    "share": "Đồng.Nai.1.HD.vn"
   },
   "dongnai2": {
     "name": "Đồng Nai 2",
@@ -642,7 +789,9 @@
     "urls": [
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8"
-    ]
+    ],
+    "mytv": 95,
+    "share": "Đồng.Nai.2.vn"
   },
   "dongthap1": {
     "name": "Đồng Tháp 1",
@@ -651,7 +800,9 @@
     "urls": [
       "https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongthaptv/playlist.m3u8"
-    ]
+    ],
+    "mytv": 96,
+    "share": "Đồng.Tháp.TV1.vn"
   },
   "dongthap2": {
     "name": "Đồng Tháp 2 - Miền Tây",
@@ -660,7 +811,9 @@
     "urls": [
       "https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/TIENGIANG-SD-720p/playlist.m3u8"
-    ]
+    ],
+    "mytv": 54,
+    "share": "Đồng.Tháp.TV2.vn"
   },
   "tayninh1": {
     "name": "Tây Ninh",
@@ -669,6 +822,8 @@
     "urls": [
       "https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8",
       "https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8"
-    ]
+    ],
+    "mytv": 47,
+    "share": "Tây.Ninh.TV.vn"
   }
 }

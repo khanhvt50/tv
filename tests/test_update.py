@@ -78,3 +78,18 @@ class RefreshTests(unittest.TestCase):
         raw='\n'.join(x for pair in extras.values() for x in pair)
         self.assertEqual(app.keep_extras(raw),extras)
         self.assertTrue(extras)
+
+    @patch('update.inspect_stream',side_effect=app.subprocess.CalledProcessError(22,['curl'],stderr=b'error: 403'))
+    def test_restriction_is_not_removal(self,check):
+        src=app.CONFIG['vtv2hd']['urls'][0]
+        state=dict(failures=2,height=1080)
+        picked,state=app.select('vtv2hd',src,state,[])
+        self.assertEqual(picked,src)
+        self.assertTrue(state['restricted'])
+
+    def test_vietnam_wall_time_on_share_export(self):
+        data = """<tv><channel id="VTV1.HD.vn"><display-name>VTV1</display-name></channel>
+        <programme channel="VTV1.HD.vn" start="20261231190000 -0600" stop="20261231194000 -0600">
+        <title>Thời sự</title></programme></tv>"""
+        _,rows=app.share_guide(data.encode(),['vtv1hd'],datetime(2026,12,31,tzinfo=app.TZ))
+        self.assertEqual(rows['vtv1hd'][0][0].strftime('%H%M %z'),'1900 +0700')
