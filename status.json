@@ -1,1526 +1,2969 @@
 {
   "channels": {
     "vtv1hd": {
-      "marker": "a0e5a1a00b715f1f",
-      "height": 1080,
+      "marker": "f58565c2eb8564bc",
+      "height": 720,
       "cc": [],
-      "ms": 5381,
+      "ms": 3149,
       "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "0ed705d9ad3fb7a0",
+      "streak": 1
     },
     "vtv2hd": {
       "marker": "092340e97bd42657",
-      "height": 1080,
-      "cc": [],
-      "ms": 5638,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "59fc08401de3bbc2",
+      "failures": 1
     },
     "vtv3hd": {
       "marker": "196fc9febc2313a6",
-      "height": 1080,
-      "cc": [],
-      "ms": 5066,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "cc0e06e46050efc6",
+      "failures": 1
     },
     "vtv4hd": {
-      "failures": 3
+      "failures": 4
     },
     "vtv5hd": {
-      "failures": 3
+      "failures": 4
     },
     "vtv5hdtnb": {
-      "failures": 3
+      "failures": 4
     },
     "vtv5hdtn": {
-      "failures": 3
+      "failures": 4
     },
     "vtv6hd": {
-      "marker": "f8322c08dea71f6e",
+      "marker": "c5aa6c893731b577",
       "height": 720,
       "cc": [],
-      "ms": 1867,
-      "failures": 1,
-      "streak": 1
+      "ms": 1179,
+      "failures": 0,
+      "source": "f14863d9e9312f6d",
+      "streak": 2
     },
     "vtv7hd": {
-      "failures": 3
+      "failures": 4
     },
     "vtv8hd": {
-      "failures": 3
+      "failures": 4
     },
     "vtv9hd": {
-      "failures": 3
+      "failures": 4
     },
     "vtv10hd": {
-      "failures": 3
+      "failures": 4
     },
     "vietnamtoday": {
-      "failures": 3
+      "failures": 4
     },
     "antvhd": {
-      "marker": "12c091d6a94eea60",
-      "height": 1080,
+      "marker": "46f6adc19cc650ab",
+      "height": 720,
       "cc": [],
-      "ms": 6539,
+      "ms": 855,
       "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "7378b8fc133610a8",
+      "streak": 1
     },
     "qpvnhd": {
-      "failures": 3
+      "failures": 4
     },
     "htv1": {
       "marker": "9cc525a3025f7e9a",
-      "height": 720,
-      "cc": [],
-      "ms": 5480,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "9dc42205b240319f",
+      "failures": 1
     },
     "htv2hd": {
       "marker": "98154edca341351d",
-      "height": 720,
-      "cc": [],
-      "ms": 6163,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "266e9e50e64b7fc7",
+      "failures": 1
     },
     "htv3": {
       "marker": "232eb48e3ca7f400",
-      "height": 720,
-      "cc": [],
-      "ms": 5816,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "ab701468e93ef1df",
+      "failures": 1
     },
     "htv4": {
       "marker": "b5f72996fca9f911",
-      "height": 720,
-      "cc": [],
-      "ms": 7337,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "94d6ebbb83aaf8b3",
+      "failures": 1
     },
     "htv5": {
       "marker": "788ae97071d80f0a",
-      "height": 1080,
-      "cc": [],
-      "ms": 6843,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "5b8c13ca634898bf",
+      "failures": 1
     },
     "htv7hd": {
       "marker": "d2827695d5343e5e",
-      "height": 1080,
-      "cc": [],
-      "ms": 5257,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "f0d5271222200e58",
+      "failures": 1
     },
     "htv9hd": {
-      "marker": "4485156b1b1b1994",
-      "height": 1080,
+      "marker": "0d0094ef063576a5",
+      "height": 720,
       "cc": [],
-      "ms": 5364,
+      "ms": 831,
       "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "14b33c58678e19c6",
+      "streak": 1
     },
     "htvthethaohd": {
       "marker": "1d19f3be2011b842",
-      "height": 1080,
-      "cc": [],
-      "ms": 3596,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "fed5fecc09926081",
+      "failures": 1
     },
     "htvcphimhd": {
       "marker": "45254bb94665a299",
-      "height": 1080,
-      "cc": [],
-      "ms": 4010,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "e47c4a29834b0e9a",
+      "failures": 1
     },
     "htvcgiadinhhd": {
       "marker": "74f46bee5cb07a08",
-      "height": 1080,
-      "cc": [],
-      "ms": 3270,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "47e4d938fc13130c",
+      "failures": 1
     },
     "htvcphunuhd": {
       "marker": "47c7590190b0cafe",
-      "height": 1080,
-      "cc": [],
-      "ms": 3275,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "bf0faedac06e6e65",
+      "failures": 1
     },
     "htvcdulichhd": {
       "marker": "3aaaa6cb3f555e31",
-      "height": 1080,
-      "cc": [],
-      "ms": 2719,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "d1bbaf84e5c98eec",
+      "failures": 1
     },
     "htvcthuanviet": {
       "marker": "201ce237a575c1e4",
-      "height": 1080,
-      "cc": [],
-      "ms": 4861,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "dd2bc7db641d329c",
+      "failures": 1
     },
     "htvcplushd": {
       "marker": "5597f9b846dea29f",
-      "height": 1080,
-      "cc": [],
-      "ms": 4359,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "6fc9ac3ad4c25160",
+      "failures": 1
     },
     "vinhlong1hd": {
       "marker": "6a130e9775d89676",
-      "height": 1080,
-      "cc": [],
-      "ms": 5823,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "17ca147701d25dcf",
+      "failures": 1
     },
     "vinhlong2hd": {
       "marker": "b1e14bd5f8fdd6c1",
-      "height": 1080,
-      "cc": [],
-      "ms": 5240,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "0ec65fd49480b660",
+      "failures": 1
     },
     "vinhlong3hd": {
-      "failures": 3
+      "failures": 4
     },
     "vinhlong4hd": {
-      "failures": 3
+      "failures": 4
     },
     "vinhlong5hd": {
-      "failures": 3
+      "failures": 4
     },
     "hanoi1": {
-      "marker": "7bfcd81eaf13496d",
+      "marker": "fbfebba15334aa08",
       "height": 720,
       "cc": [],
-      "ms": 2916,
+      "ms": 860,
       "failures": 0,
+      "source": "a350bcce99ac200e",
       "streak": 1
     },
     "hanoi2": {
-      "marker": "ac7cc44b6eb84ac4",
+      "marker": "efab493bd504ea9d",
       "height": 720,
       "cc": [],
-      "ms": 2584,
+      "ms": 2520,
       "failures": 0,
-      "streak": 1
+      "source": "7c7f9f97cccf480c",
+      "streak": 2
     },
     "haiphong": {
-      "marker": "83524d8a6dbfba7f",
-      "height": 0,
+      "marker": "43fe5dbc2f359426",
+      "height": 720,
       "cc": [],
-      "ms": 2650,
+      "ms": 857,
       "failures": 0,
-      "streak": 2
+      "source": "f79f928ef975d394",
+      "streak": 1
     },
     "haiphong3": {
-      "marker": "76abcc4d554e7118",
+      "marker": "39e291b4c03c4cba",
       "height": 720,
       "cc": [],
-      "ms": 3302,
+      "ms": 3135,
       "failures": 0,
-      "streak": 2
+      "source": "1e62264b84d90e3a",
+      "streak": 3
     },
     "bacninh": {
-      "marker": "a9f3a6b369707fff",
+      "marker": "7c71cb0b1171ece3",
       "height": 1080,
       "cc": [],
-      "ms": 3298,
+      "ms": 3137,
       "failures": 0,
-      "streak": 2
+      "source": "381045389573a782",
+      "streak": 3
     },
     "caobang": {
-      "marker": "acacb3307c136082",
+      "marker": "f5fe08e2ebc75391",
       "height": 720,
       "cc": [],
-      "ms": 3801,
+      "ms": 2090,
       "failures": 0,
+      "source": "fb369ea5f04c7ac9",
       "streak": 1
     },
     "dienbien": {
-      "marker": "ce39b721cb35a01b",
+      "marker": "55e7e0e89cb4718e",
       "height": 720,
       "cc": [],
-      "ms": 5378,
+      "ms": 5414,
       "failures": 0,
-      "streak": 2
+      "source": "8e160de6deaaceab",
+      "streak": 3
     },
     "hungyen": {
-      "marker": "b9377b2b94d19c60",
+      "marker": "c2d71acdf5272e08",
       "height": 1080,
       "cc": [],
-      "ms": 2925,
+      "ms": 2889,
       "failures": 0,
-      "streak": 2
+      "source": "297deb4595828ff8",
+      "streak": 3
     },
     "laichau": {
-      "marker": "89624416b7a45555",
-      "height": 0,
+      "marker": "f4b7f5975fef5415",
+      "height": 720,
       "cc": [],
-      "ms": 3086,
+      "ms": 2199,
       "failures": 0,
-      "streak": 2
+      "source": "c7a740cd81d8e139",
+      "streak": 3
     },
     "langson": {
-      "marker": "14654e5276fc632c",
+      "marker": "4f8d0ce936d72a9c",
       "height": 1080,
       "cc": [],
-      "ms": 3663,
+      "ms": 5149,
       "failures": 0,
-      "streak": 2
+      "source": "ff471c26f8243621",
+      "streak": 3
     },
     "laocai": {
-      "marker": "e5e9c91285148a39",
+      "marker": "ed38331ac25b2ee1",
       "height": 1080,
       "cc": [],
-      "ms": 2474,
+      "ms": 2429,
       "failures": 0,
-      "streak": 2
+      "source": "acb031d6d3516273",
+      "streak": 3
     },
     "ninhbinh": {
-      "marker": "e6a6637aa6864a81",
+      "marker": "e4921578656d5211",
       "height": 1080,
       "cc": [],
-      "ms": 2619,
+      "ms": 2816,
       "failures": 0,
-      "streak": 2
+      "source": "05d7409d0fd3deab",
+      "streak": 3
     },
     "phutho": {
-      "marker": "100f76ef74eed853",
-      "height": 0,
+      "marker": "372568ab1e3f560f",
+      "height": 720,
       "cc": [],
-      "ms": 2730,
+      "ms": 2744,
       "failures": 0,
-      "streak": 2
+      "source": "4cba9757206223d5",
+      "streak": 3
     },
     "quangninh1": {
-      "marker": "dfe1db3a89cb664c",
+      "marker": "9b89bc76592b03de",
       "height": 1080,
       "cc": [],
-      "ms": 4031,
+      "ms": 2434,
       "failures": 0,
-      "streak": 2
+      "source": "9851f456988cf26d",
+      "streak": 3
     },
     "quangninh3": {
-      "marker": "029be8c7dfa4df55",
+      "marker": "5b7fea2218ebd768",
       "height": 1080,
       "cc": [],
-      "ms": 3164,
+      "ms": 3561,
       "failures": 0,
-      "streak": 2
+      "source": "4a88bafa6dc90071",
+      "streak": 3
     },
     "sonla": {
-      "marker": "baa27fba7d4b935d",
+      "marker": "d02c73e6cc522b8c",
       "height": 1080,
       "cc": [],
-      "ms": 3605,
+      "ms": 2367,
       "failures": 0,
-      "streak": 2
+      "source": "252d874914a1350d",
+      "streak": 3
     },
     "thainguyen": {
-      "marker": "d7aab31bc0f3eb05",
+      "marker": "15213164f47c0738",
       "height": 720,
       "cc": [],
-      "ms": 4019,
+      "ms": 3387,
       "failures": 0,
-      "streak": 2
+      "source": "cf767a3beb8db871",
+      "streak": 3
     },
     "tuyenquang": {
-      "marker": "e6e43e3db357cbd7",
+      "marker": "833c5f660ec2462e",
       "height": 720,
       "cc": [],
-      "ms": 2643,
+      "ms": 2323,
       "failures": 0,
-      "streak": 2
+      "source": "0b040dcf6ff290ad",
+      "streak": 3
     },
     "danang1": {
-      "marker": "14f83e6c9f423e46",
+      "marker": "7fa562f14ebe1948",
       "height": 1080,
       "cc": [],
-      "ms": 886,
+      "ms": 525,
       "failures": 0,
-      "streak": 2
+      "source": "f5e3585a6161d31a",
+      "streak": 3
     },
     "danang2": {
-      "marker": "12f3123168428145",
+      "marker": "9b81ea2caa50fc4c",
       "height": 1080,
       "cc": [],
-      "ms": 578,
+      "ms": 1103,
       "failures": 0,
-      "streak": 2
+      "source": "a075430581a71268",
+      "streak": 3
     },
     "daklak": {
-      "marker": "e0c76155631cddd4",
+      "marker": "6f46e5464ae3364a",
       "height": 1080,
       "cc": [],
-      "ms": 455,
+      "ms": 1768,
       "failures": 0,
-      "streak": 1
-    },
-    "gialai": {
-      "marker": "1e7586677019c0b7",
-      "height": 480,
-      "cc": [],
-      "ms": 3238,
-      "failures": 0,
+      "source": "0774254f8d8a0439",
       "streak": 2
     },
+    "gialai": {
+      "marker": "8e1df123faa2c4f5",
+      "height": 480,
+      "cc": [],
+      "ms": 3257,
+      "failures": 0,
+      "source": "66f6748290caba07",
+      "streak": 3
+    },
     "hatinh": {
-      "marker": "1dee61cb575a6f14",
+      "marker": "dd64ced28fc3883b",
+      "height": 720,
+      "cc": [],
+      "ms": 2250,
+      "failures": 0,
+      "source": "e03937d2c6fc6119",
+      "streak": 3
+    },
+    "hue": {
+      "marker": "944531bffdc5430a",
+      "height": 720,
+      "cc": [],
+      "ms": 840,
+      "failures": 0,
+      "source": "ab04721663c66081",
+      "streak": 3
+    },
+    "khanhhoa": {
+      "marker": "f6e3ba9d7a9c9d11",
+      "height": 720,
+      "cc": [],
+      "ms": 907,
+      "failures": 0,
+      "source": "3a30670d43cf1f23",
+      "streak": 3
+    },
+    "khanhhoa1": {
+      "marker": "201eace6d08e06b4",
+      "height": 720,
+      "cc": [],
+      "ms": 774,
+      "failures": 0,
+      "source": "fc03c300920e3204",
+      "streak": 3
+    },
+    "lamdong1": {
+      "marker": "251af68bc857b511",
+      "source": "f93f6928850bdd71",
+      "failures": 3
+    },
+    "lamdong2": {
+      "marker": "7573a558955ffae3",
+      "height": 720,
+      "cc": [],
+      "ms": 3055,
+      "failures": 0,
+      "source": "33808eaeac92562d",
+      "streak": 1
+    },
+    "nghean": {
+      "marker": "47b79dd26d4249bd",
+      "height": 1080,
+      "cc": [],
+      "ms": 584,
+      "failures": 0,
+      "source": "dc4d1b3583ce43c0",
+      "streak": 3
+    },
+    "quangngai": {
+      "marker": "0a46ab95402cf50d",
+      "height": 1080,
+      "cc": [],
+      "ms": 605,
+      "failures": 0,
+      "source": "d5e510af05ba824f",
+      "streak": 3
+    },
+    "quangtri": {
+      "marker": "d54db3d7135390a2",
+      "source": "2b785ca38a893902",
+      "failures": 3
+    },
+    "thanhhoa": {
+      "failures": 4
+    },
+    "quangngai2": {
+      "marker": "7036c4c11d701ddb",
+      "height": 720,
+      "cc": [],
+      "ms": 3136,
+      "failures": 0,
+      "source": "0004be5ef9490a02",
+      "streak": 3
+    },
+    "angiang1": {
+      "marker": "ee7dbb7a6f258336",
+      "height": 0,
+      "cc": [],
+      "ms": 2504,
+      "failures": 0,
+      "source": "dabb68e65defbb7a",
+      "streak": 1
+    },
+    "angiang2": {
+      "failures": 4
+    },
+    "angiang3": {
+      "failures": 4
+    },
+    "camau": {
+      "marker": "b57611c0bd8913c6",
+      "height": 720,
+      "cc": [],
+      "ms": 898,
+      "failures": 0,
+      "source": "bd36760f78e02b8f",
+      "streak": 1
+    },
+    "cantho1": {
+      "marker": "32620aa7c06a8c01",
+      "height": 720,
+      "cc": [],
+      "ms": 902,
+      "failures": 0,
+      "source": "0bf5f331c4a808a4",
+      "streak": 3
+    },
+    "cantho2": {
+      "marker": "637b3f1bc2b63045",
+      "height": 720,
+      "cc": [],
+      "ms": 2238,
+      "failures": 0,
+      "source": "7e3e9c5a7bd88260",
+      "streak": 3
+    },
+    "cantho3": {
+      "marker": "49cd32a11e946a45",
       "height": 720,
       "cc": [],
       "ms": 2395,
       "failures": 0,
-      "streak": 2
-    },
-    "hue": {
-      "marker": "cd9269ff84e6485f",
-      "height": 720,
-      "cc": [],
-      "ms": 896,
-      "failures": 0,
-      "streak": 2
-    },
-    "khanhhoa": {
-      "marker": "ac321c1065f8f07c",
-      "height": 720,
-      "cc": [],
-      "ms": 653,
-      "failures": 0,
-      "streak": 2
-    },
-    "khanhhoa1": {
-      "marker": "540db08c127ef73d",
-      "height": 720,
-      "cc": [],
-      "ms": 780,
-      "failures": 0,
-      "streak": 2
-    },
-    "lamdong1": {
-      "marker": "251af68bc857b511",
-      "height": 0,
-      "ms": 6166,
-      "failures": 2
-    },
-    "lamdong2": {
-      "marker": "f76bf4b665a2e477",
-      "height": 1080,
-      "cc": [],
-      "ms": 3291,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
-    },
-    "nghean": {
-      "marker": "45c539e15aa56781",
-      "height": 1080,
-      "cc": [],
-      "ms": 639,
-      "failures": 0,
-      "streak": 2
-    },
-    "quangngai": {
-      "marker": "9be9bfdd9558e36c",
-      "height": 1080,
-      "cc": [],
-      "ms": 772,
-      "failures": 0,
-      "streak": 2
-    },
-    "quangtri": {
-      "marker": "d54db3d7135390a2",
-      "height": 0,
-      "ms": 4616,
-      "failures": 2
-    },
-    "thanhhoa": {
-      "failures": 3
-    },
-    "quangngai2": {
-      "marker": "c31800e3b3990c83",
-      "height": 720,
-      "cc": [],
-      "ms": 3123,
-      "failures": 0,
-      "streak": 2
-    },
-    "angiang1": {
-      "marker": "5a03ffc437b29c1e",
-      "height": 1080,
-      "cc": [],
-      "ms": 5327,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
-    },
-    "angiang2": {
-      "failures": 3
-    },
-    "angiang3": {
-      "failures": 3
-    },
-    "camau": {
-      "marker": "111315fef3fd669d",
-      "height": 720,
-      "cc": [],
-      "ms": 2519,
-      "failures": 0,
+      "source": "f964971cda6277ee",
       "streak": 1
     },
-    "cantho1": {
-      "marker": "1855d0ced6b2749b",
-      "height": 720,
-      "cc": [],
-      "ms": 897,
-      "failures": 0,
-      "streak": 2
-    },
-    "cantho2": {
-      "marker": "77c2b60ad08964c4",
-      "height": 720,
-      "cc": [],
-      "ms": 2272,
-      "failures": 0,
-      "streak": 2
-    },
-    "cantho3": {
-      "marker": "02fdc5c30397d21a",
-      "height": 1080,
-      "cc": [],
-      "ms": 5226,
-      "failures": 0,
-      "streak": 1,
-      "restricted": true
-    },
     "dongnai1": {
-      "marker": "3dbd7b2396733286",
+      "marker": "6d6df5a6e6e22085",
       "height": 720,
       "cc": [],
-      "ms": 897,
+      "ms": 859,
       "failures": 0,
-      "streak": 2
+      "source": "fc19679de3d86c11",
+      "streak": 3
     },
     "dongnai2": {
-      "marker": "417595f039a853f8",
+      "marker": "60c7701042070bf7",
       "height": 720,
       "cc": [],
-      "ms": 2073,
+      "ms": 2941,
       "failures": 0,
-      "streak": 2
+      "source": "67f23eff252e129e",
+      "streak": 3
     },
     "dongthap1": {
-      "marker": "5d61099f9d2f83dd",
+      "marker": "7e6028e3a2fb3a6b",
       "height": 720,
       "cc": [],
-      "ms": 3733,
+      "ms": 908,
       "failures": 0,
+      "source": "5f52ac86a6eb342e",
       "streak": 1
     },
     "dongthap2": {
-      "marker": "788f7202a7c3d73b",
-      "height": 1080,
+      "marker": "fc84762000e4062a",
+      "height": 540,
       "cc": [],
-      "ms": 4662,
+      "ms": 2581,
       "failures": 0,
-      "streak": 1,
-      "restricted": true
+      "source": "ee4ff1126514043e",
+      "streak": 1
     },
     "tayninh1": {
-      "marker": "2877034fefd3df9c",
+      "marker": "488d910384498fb1",
       "height": 720,
       "cc": [],
-      "ms": 1088,
+      "ms": 1360,
       "failures": 0,
-      "streak": 1
+      "source": "aa5347387188db14",
+      "streak": 2
     },
     "ABCNews.au@Sydney": {
-      "marker": "ed926adae552bc04",
+      "marker": "f595c3fea8b14900",
       "height": 720,
       "cc": [
         "en"
       ],
-      "ms": 729,
+      "ms": 471,
       "failures": 0,
-      "streak": 2
+      "source": "6250248a9386318e",
+      "streak": 3
     },
     "AccuWeatherNOW.us@SD": {
-      "marker": "8d9c351cac20064e",
+      "marker": "de32f7af46dec92d",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 991,
+      "ms": 832,
       "failures": 0,
-      "streak": 1
+      "source": "d912daa4232146f5",
+      "streak": 2
     },
     "BloombergOriginals.us@SD": {
-      "marker": "4b50ab713144b56e",
+      "marker": "1db1b1121e372be3",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 568,
+      "ms": 609,
       "failures": 0,
-      "streak": 1
+      "source": "9cd350aec082aecb",
+      "streak": 2
     },
     "CBSNewsBaltimore.us@SD": {
-      "marker": "70d47caa14723763",
+      "marker": "b26e46acad026df9",
       "height": 720,
-      "cc": [
-        "en"
-      ],
-      "ms": 544,
-      "failures": 0,
-      "streak": 2
-    },
-    "CBSNewsSacramento.us@SD": {
-      "marker": "b096b58b40eed37b",
-      "height": 720,
-      "cc": [
-        "en"
-      ],
-      "ms": 417,
-      "failures": 0,
-      "streak": 2
-    },
-    "CNNOriginals.us@SD": {
-      "marker": "425eb846d50b583e",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 646,
-      "failures": 0,
-      "streak": 1
-    },
-    "NBCNewsNOW.us@SD": {
-      "marker": "b68330b7cd90c102",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 614,
-      "failures": 0,
-      "streak": 2
-    },
-    "News12NewYork.us@SD": {
-      "marker": "d053889086e25ba3",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 421,
-      "failures": 0,
-      "streak": 2
-    },
-    "ReutersTV.us@SD": {
-      "marker": "a2e215f9b304fc27",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 514,
-      "failures": 0,
-      "streak": 1
-    },
-    "USATODAY.us@SD": {
-      "marker": "c657a668a3264b25",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 588,
-      "failures": 0,
-      "streak": 1
-    },
-    "WeatherSpy.us@SD": {
-      "marker": "6d0c776478233a89",
-      "height": 720,
-      "cc": [
-        "en"
-      ],
-      "ms": 540,
-      "failures": 0,
-      "streak": 2
-    },
-    "YahooFinance.us@SD": {
-      "marker": "d087466e68e6d0e1",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 365,
-      "failures": 0,
-      "streak": 2
-    },
-    "AlJazeera.qa@English": {
-      "marker": "4d729a2fea0d8433",
-      "height": 1080,
-      "cc": [],
-      "ms": 1960,
-      "failures": 0,
-      "streak": 2
-    },
-    "BloombergTV.us@Plus": {
-      "marker": "f04f937201d94462",
-      "height": 2160,
-      "cc": [],
-      "ms": 560,
-      "failures": 0,
-      "streak": 1
-    },
-    "CGTN.cn@SD": {
-      "marker": "6efa2c34de722011",
-      "height": 1080,
-      "cc": [],
-      "ms": 938,
-      "failures": 0,
-      "streak": 2
-    },
-    "CGTNGlobalBiz.cn@SD": {
-      "marker": "df1456dcb03f54a7",
-      "height": 1080,
-      "cc": [],
-      "ms": 730,
-      "failures": 0,
-      "streak": 2
-    },
-    "CNA.sg@SD": {
-      "marker": "99dd107d54c65438",
-      "height": 1080,
-      "cc": [],
-      "ms": 733,
-      "failures": 0,
-      "streak": 2
-    },
-    "DW.de@English": {
-      "marker": "1c82390f0f2f40d1",
-      "height": 1080,
-      "cc": [],
-      "ms": 759,
-      "failures": 0,
-      "streak": 1
-    },
-    "France24.fr@English": {
-      "marker": "76e9265a9dc7f67e",
-      "height": 1080,
-      "cc": [],
-      "ms": 412,
-      "failures": 0,
-      "streak": 2
-    },
-    "NHKWorldJapan.jp@SD": {
-      "marker": "2d17ef51c2ab3b20",
-      "height": 1080,
-      "cc": [],
-      "ms": 3190,
-      "failures": 0,
-      "streak": 2
-    },
-    "TRTWorld.tr@HD": {
-      "marker": "d6f825b05fe4c8be",
-      "height": 1440,
-      "cc": [],
-      "ms": 897,
-      "failures": 0,
-      "streak": 2
-    },
-    "BBCEarth.uk@US": {
-      "marker": "0d48bec2d457ab81",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 1137,
-      "failures": 0,
-      "streak": 1
-    },
-    "BritBoxMysteries.us@SD": {
-      "marker": "a65151b25ab49ed4",
-      "height": 1080,
       "cc": [
         "en"
       ],
       "ms": 587,
       "failures": 0,
-      "streak": 2
+      "source": "d30ffdc71eeeff3e",
+      "streak": 3
     },
-    "CNAOriginals.sg@SD": {
-      "marker": "f724b28e0e7249bf",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 638,
-      "failures": 0,
-      "streak": 2
-    },
-    "CourtTV.us@SD": {
-      "marker": "5e73c96c99f93ea7",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 1000,
-      "failures": 0,
-      "streak": 1
-    },
-    "CuriosityNOW.de@EN": {
-      "marker": "0d484f10b66d1790",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 560,
-      "failures": 0,
-      "streak": 2
-    },
-    "DocumentaryPlus.us@US": {
-      "marker": "5a26837ec61c44c8",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 861,
-      "failures": 0,
-      "streak": 2
-    },
-    "HistoryHit.uk@SD": {
-      "marker": "7fbd42f60df3ae9e",
-      "height": 1080,
+    "CBSNewsSacramento.us@SD": {
+      "marker": "28d3da727c2bbf61",
+      "height": 720,
       "cc": [
         "en"
       ],
       "ms": 402,
       "failures": 0,
-      "streak": 2
+      "source": "aac301bedd092d69",
+      "streak": 3
     },
-    "LoveNature.ca@4K": {
-      "marker": "ff7ad24e7f5d1020",
-      "height": 2160,
-      "cc": [
-        "en"
-      ],
-      "ms": 584,
-      "failures": 0,
-      "streak": 2
-    },
-    "LovePets.ca@US": {
-      "marker": "598f05a82ad35c28",
+    "CNNOriginals.us@SD": {
+      "marker": "383a4781566d4483",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 1282,
+      "ms": 593,
       "failures": 0,
-      "streak": 1
+      "source": "34edf85257dc5522",
+      "streak": 2
     },
-    "PBSAntiquesRoadshow.us@SD": {
-      "marker": "329ec07e5f01b861",
+    "NBCNewsNOW.us@SD": {
+      "marker": "14abe415a29ece06",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 405,
+      "ms": 492,
       "failures": 0,
-      "streak": 2
+      "source": "2ebfdafff8062197",
+      "streak": 3
     },
-    "Wonder.uk@SD": {
-      "marker": "d37732a22a6b01da",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 436,
-      "failures": 0,
-      "streak": 2
-    },
-    "CGTNDocumentary.cn@SD": {
-      "marker": "6c432b97b420012e",
-      "height": 1080,
-      "cc": [],
-      "ms": 796,
-      "failures": 0,
-      "streak": 2
-    },
-    "DocuBayTV.in@SD": {
-      "marker": "1684d2944b90c8c6",
-      "height": 1080,
-      "cc": [],
-      "ms": 3747,
-      "failures": 0,
-      "streak": 2
-    },
-    "InWonder.nl@SD": {
-      "marker": "93c0e95ab14a9e8f",
-      "height": 1080,
-      "cc": [],
-      "ms": 1334,
-      "failures": 0,
-      "streak": 1
-    },
-    "WildEarth.za@SD": {
-      "marker": "0e975f3c9b41d874",
-      "height": 1080,
-      "cc": [],
-      "ms": 512,
-      "failures": 0,
-      "streak": 2
-    },
-    "BratTV.us@SD": {
-      "marker": "441ca20f540fa0b2",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 632,
-      "failures": 0,
-      "streak": 2
-    },
-    "PBSKids.us@SD": {
-      "marker": "ecd6e84314f23bd2",
-      "height": 720,
-      "cc": [
-        "en"
-      ],
-      "ms": 428,
-      "failures": 0,
-      "streak": 2
-    },
-    "RetroCrush.us@SD": {
-      "marker": "940b3f39f4bb5a77",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 621,
-      "failures": 0,
-      "streak": 2
-    },
-    "RyanandFriends.us@SD": {
-      "marker": "b1ba1ee764f8ad97",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 418,
-      "failures": 0,
-      "streak": 2
-    },
-    "TGJunior.us@SD": {
-      "marker": "239b3e13db214a3e",
-      "height": 720,
-      "cc": [],
-      "ms": 592,
-      "failures": 0,
-      "streak": 2
-    },
-    "Teletubbies.uk@SD": {
-      "marker": "a88b7dc971d95cc1",
-      "height": 720,
-      "cc": [],
-      "ms": 710,
-      "failures": 0,
-      "streak": 2
-    },
-    "ToonGoggles.us@SD": {
-      "marker": "379ddfa7114e2948",
-      "height": 720,
-      "cc": [],
-      "ms": 833,
-      "failures": 0,
-      "streak": 2
-    },
-    "YuGiOh.us@SD": {
-      "marker": "1ab200712aaee42d",
-      "height": 1080,
-      "cc": [],
-      "ms": 879,
-      "failures": 0,
-      "streak": 1
-    },
-    "ZooMoo.sg@SD": {
-      "marker": "5c9814ea21b0ce94",
-      "height": 1080,
-      "cc": [],
-      "ms": 781,
-      "failures": 0,
-      "streak": 2
-    },
-    "48Hours.us@US": {
-      "marker": "5914b20f6f9670ff",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 1948,
-      "failures": 0,
-      "streak": 2
-    },
-    "BBCDrama.uk@US": {
-      "marker": "67edc9361fae7bac",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 641,
-      "failures": 0,
-      "streak": 2
-    },
-    "DealorNoDeal.us@SD": {
-      "marker": "4b5b87e31114ee90",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 850,
-      "failures": 0,
-      "streak": 1
-    },
-    "FearFactor.us@US": {
-      "marker": "2e259f0e29cf5d0d",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 913,
-      "failures": 0,
-      "streak": 1
-    },
-    "GravitasMovies.us@SD": {
-      "marker": "d98c1704d9633ecf",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 385,
-      "failures": 0,
-      "streak": 2
-    },
-    "HomeMadeNation.us@SD": {
-      "marker": "4939a4630b7535bb",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 744,
-      "failures": 0,
-      "streak": 2
-    },
-    "MovieSphere.us@US": {
-      "marker": "629798e29ae8001d",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 376,
-      "failures": 0,
-      "streak": 2
-    },
-    "TinyHouseNation.us@SD": {
-      "marker": "86cb3538dcb287a3",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 664,
-      "failures": 0,
-      "streak": 2
-    },
-    "MyTimeMovieNetwork.uk@SD": {
-      "marker": "d9dadfa3cd88eef9",
-      "height": 1080,
-      "cc": [],
-      "ms": 469,
-      "failures": 0,
-      "streak": 2
-    },
-    "TheBobRossChannel.us@SD": {
-      "marker": "6718ddce6e825390",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 530,
-      "failures": 0,
-      "streak": 2
-    },
-    "PGATour.us@SD": {
-      "marker": "a302e8287f57dc19",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 916,
-      "failures": 0,
-      "streak": 2
-    },
-    "Pac12Insider.us@SD": {
-      "marker": "7842c52a1d02a525",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 554,
-      "failures": 0,
-      "streak": 2
-    },
-    "SportsGrid.us@SD": {
-      "marker": "0247148d92a95a8b",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 594,
-      "failures": 0,
-      "streak": 2
-    },
-    "beINSPORTSXTRA.us@SD": {
-      "marker": "fce834bfb0e79516",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 402,
-      "failures": 0,
-      "streak": 2
-    },
-    "MonsterJam.us@SD": {
-      "marker": "a85befe924418b8e",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 523,
-      "failures": 0,
-      "streak": 2
-    },
-    "Stadium.us@SD": {
-      "marker": "c8c716a4dd44ba95",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 596,
-      "failures": 0,
-      "streak": 2
-    },
-    "GustoTV.ca@SD": {
-      "marker": "cfe73c3a16604862",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 582,
-      "failures": 0,
-      "streak": 2
-    },
-    "Tastemade.us@US": {
-      "marker": "959d2b208039fb23",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 955,
-      "failures": 0,
-      "streak": 1
-    },
-    "TheDesignNetwork.us@SD": {
-      "marker": "a84c619d6bb8ff8e",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 458,
-      "failures": 0,
-      "streak": 2
-    },
-    "TheJamieOliverChannel.us@SD": {
-      "marker": "596b37c133daddea",
-      "height": 1080,
-      "cc": [],
-      "ms": 691,
-      "failures": 0,
-      "streak": 2
-    },
-    "AsianCrush.us@SD": {
-      "marker": "7c05b60d53a13b04",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 662,
-      "failures": 0,
-      "streak": 2
-    },
-    "GameShowCentral.us@SD": {
-      "marker": "275ada0e9eb9a4b7",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 509,
-      "failures": 0,
-      "streak": 2
-    },
-    "IONMystery.us@SD": {
-      "marker": "fd31b700287786fb",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 503,
-      "failures": 0,
-      "streak": 2
-    },
-    "SPEEDVISION.us@SD": {
-      "marker": "5ad2683badd006cd",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 562,
-      "failures": 0,
-      "streak": 2
-    },
-    "TheGrahamNortonShow.uk@SD": {
-      "marker": "19b3267872e37cef",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 1367,
-      "failures": 0,
-      "streak": 2
-    },
-    "TopGear.uk@SD": {
-      "marker": "1de1bac3644754fb",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 654,
-      "failures": 0,
-      "streak": 1
-    },
-    "TrueHistory.us@SD": {
-      "marker": "1011c4eb6b7fb858",
-      "height": 720,
-      "cc": [
-        "en"
-      ],
-      "ms": 686,
-      "failures": 0,
-      "streak": 2
-    },
-    "WaypointTV.us@SD": {
-      "marker": "e26de0a4b85b8045",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 543,
-      "failures": 0,
-      "streak": 2
-    },
-    "WomensSportsNetwork.us@SD": {
-      "marker": "c4f901164ca4df12",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 414,
-      "failures": 0,
-      "streak": 2
-    },
-    "Heartland.us@Eastern": {
-      "marker": "24989ebf1cc29da7",
-      "height": 1080,
-      "cc": [],
-      "ms": 650,
-      "failures": 0,
-      "streak": 2
-    },
-    "JustforLaughsGags.us@SD": {
-      "marker": "8d167e1f1341322d",
-      "height": 1080,
-      "cc": [],
-      "ms": 1625,
-      "failures": 0,
-      "streak": 2
-    },
-    "StingrayDJAZZ.ca@SD": {
-      "marker": "7222d654001377b3",
-      "height": 1080,
-      "cc": [],
-      "ms": 500,
-      "failures": 0,
-      "streak": 2
-    },
-    "StingrayKaraoke.ca@SD": {
-      "marker": "7638606964d1e15b",
-      "height": 720,
-      "cc": [],
-      "ms": 439,
-      "failures": 0,
-      "streak": 2
-    },
-    "StingrayNaturescape.ca@SD": {
-      "marker": "bca1d27294829a89",
-      "height": 1080,
-      "cc": [],
-      "ms": 391,
-      "failures": 0,
-      "streak": 2
-    },
-    "ACLCornholeTV.us@SD": {
-      "marker": "7be248bd3d9dd2fc",
-      "height": 1080,
-      "cc": [],
-      "ms": 558,
-      "failures": 0,
-      "streak": 2
-    },
-    "AfroLandTV.us@SD": {
-      "marker": "4f11b6c3d1253168",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 533,
-      "failures": 0,
-      "streak": 2
-    },
-    "CircleCountry.us@SD": {
-      "marker": "ec94ea7153e625bb",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 521,
-      "failures": 0,
-      "streak": 2
-    },
-    "CricketGold.au@SD": {
-      "marker": "c84d2a83cd2187e0",
-      "height": 1080,
-      "cc": [],
-      "ms": 791,
-      "failures": 0,
-      "streak": 2
-    },
-    "DarkMatterTV.us@SD": {
-      "failures": 2
-    },
-    "DesignatedSurvivor.us@SD": {
-      "marker": "dca4c9d45deee76a",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 539,
-      "failures": 0,
-      "streak": 1
-    },
-    "DontTellTheBride.uk@SD": {
-      "marker": "52c4e52ab3e0bfe8",
+    "News12NewYork.us@SD": {
+      "marker": "2bbe9f74b0bb4fbc",
       "height": 1080,
       "cc": [
         "en"
       ],
       "ms": 507,
       "failures": 0,
-      "streak": 1
+      "source": "77aeed7846e8a794",
+      "streak": 3
     },
-    "EbonyTVbyLionsgate.us@SD": {
-      "marker": "b1698365d4a4a48b",
+    "ReutersTV.us@SD": {
+      "marker": "22b48a77955cc8c8",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 692,
+      "ms": 562,
       "failures": 0,
-      "streak": 1
+      "source": "c08cdde3c497556b",
+      "streak": 2
     },
-    "ElectricNow.us@SD": {
-      "marker": "6e631b0137cff0ee",
+    "USATODAY.us@SD": {
+      "marker": "227188a7885f32ed",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 647,
+      "ms": 533,
       "failures": 0,
-      "streak": 1
+      "source": "d3c7181284cd5a91",
+      "streak": 2
     },
-    "F1Channel.ie@US": {
-      "marker": "e3bd3eab588e6bf0",
-      "height": 1080,
-      "cc": [],
-      "ms": 707,
-      "failures": 0,
-      "streak": 1
-    },
-    "FailArmy.us@US": {
-      "failures": 1
-    },
-    "FEVATV.ca@SD": {
-      "marker": "66fbfbb9f8f32122",
-      "height": 1080,
-      "cc": [],
-      "ms": 514,
-      "failures": 0,
-      "streak": 1
-    },
-    "FightNetwork.ca@SD": {
-      "failures": 1
-    },
-    "FuboSportsNetwork.us@SD": {
-      "marker": "5da91e58e396b703",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 519,
-      "failures": 0,
-      "streak": 1
-    },
-    "FUELTV.pt@US": {
-      "marker": "9522a2a09062f8ad",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 1099,
-      "failures": 0,
-      "streak": 1
-    },
-    "GoTraveler.us@SD": {
-      "failures": 1
-    },
-    "GritXtra.us@SD": {
-      "failures": 1
-    },
-    "HardKnocks.ca@SD": {
-      "failures": 1
-    },
-    "HasbroLegends.us@SD": {
-      "marker": "fd51e15042a916e6",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 607,
-      "failures": 0,
-      "streak": 1
-    },
-    "HiYAH.us@SD": {
-      "failures": 1
-    },
-    "ImpossibleQuizShow.us@SD": {
-      "failures": 1
-    },
-    "JohnnyCarsonTV.us@SD": {
-      "marker": "465faae2e1ab271b",
-      "height": 1080,
-      "cc": [
-        "en"
-      ],
-      "ms": 794,
-      "failures": 0,
-      "streak": 1
-    },
-    "Journy.us@SD": {
-      "marker": "a1ff367768bae6f4",
+    "WeatherSpy.us@SD": {
+      "marker": "e2695d95d93d1e77",
       "height": 720,
       "cc": [
         "en"
       ],
-      "ms": 812,
+      "ms": 474,
       "failures": 0,
+      "source": "6fc4c83fe55e2741",
+      "streak": 3
+    },
+    "YahooFinance.us@SD": {
+      "marker": "9ca79f6d6e807eba",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 347,
+      "failures": 0,
+      "source": "5afe7fd843c2cc5c",
+      "streak": 3
+    },
+    "AlJazeera.qa@English": {
+      "marker": "6af6264e5125789c",
+      "height": 1080,
+      "cc": [],
+      "ms": 1028,
+      "failures": 0,
+      "source": "918aa398fd1b9a33",
+      "streak": 3
+    },
+    "BloombergTV.us@Plus": {
+      "marker": "70ef5035da587e1b",
+      "height": 2160,
+      "cc": [],
+      "ms": 647,
+      "failures": 0,
+      "source": "c12d83c367fac20b",
+      "streak": 2
+    },
+    "CGTN.cn@SD": {
+      "marker": "dd17d0c7d71088d3",
+      "height": 1080,
+      "cc": [],
+      "ms": 443,
+      "failures": 0,
+      "source": "13f57d031ec99d33",
+      "streak": 3
+    },
+    "CGTNGlobalBiz.cn@SD": {
+      "marker": "c97786473604fd11",
+      "height": 1080,
+      "cc": [],
+      "ms": 701,
+      "failures": 0,
+      "source": "f3a1a15f4f3d9582",
+      "streak": 3
+    },
+    "CNA.sg@SD": {
+      "marker": "9fbe546749749d5c",
+      "height": 1080,
+      "cc": [],
+      "ms": 477,
+      "failures": 0,
+      "source": "63f07e56279b6ed9",
+      "streak": 3
+    },
+    "DW.de@English": {
+      "marker": "adad2ce42a8fbefc",
+      "height": 1080,
+      "cc": [],
+      "ms": 880,
+      "failures": 0,
+      "source": "3bc634e070cc1658",
+      "streak": 2
+    },
+    "France24.fr@English": {
+      "marker": "54ba55cef64c8f81",
+      "height": 1080,
+      "cc": [],
+      "ms": 334,
+      "failures": 0,
+      "source": "d19862aacde1a868",
+      "streak": 3
+    },
+    "NHKWorldJapan.jp@SD": {
+      "marker": "bdf5ee28b4ac928f",
+      "height": 1080,
+      "cc": [],
+      "ms": 3262,
+      "failures": 0,
+      "source": "245aedf02646503b",
+      "streak": 3
+    },
+    "TRTWorld.tr@HD": {
+      "marker": "a72045cbf07c2680",
+      "height": 1440,
+      "cc": [],
+      "ms": 1477,
+      "failures": 0,
+      "source": "b52b1e2dfa4f9f69",
+      "streak": 3
+    },
+    "BBCEarth.uk@US": {
+      "marker": "c28837d797ef6a26",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 624,
+      "failures": 0,
+      "source": "92cd48bf43b05ffd",
+      "streak": 2
+    },
+    "BritBoxMysteries.us@SD": {
+      "marker": "7cf73cc597a09959",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 416,
+      "failures": 0,
+      "source": "1e7908b499f49b00",
+      "streak": 3
+    },
+    "CNAOriginals.sg@SD": {
+      "marker": "228694bcc5e2a6d6",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 648,
+      "failures": 0,
+      "source": "2c766666d3fa677b",
+      "streak": 3
+    },
+    "CourtTV.us@SD": {
+      "marker": "735ffc2f35ab6585",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 996,
+      "failures": 0,
+      "source": "584ffbd739b6af78",
+      "streak": 2
+    },
+    "CuriosityNOW.de@EN": {
+      "marker": "05d19ad1ca7b402e",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 578,
+      "failures": 0,
+      "source": "0e72a6694da18fa2",
+      "streak": 3
+    },
+    "DocumentaryPlus.us@US": {
+      "marker": "ad6c3aa47690da94",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 697,
+      "failures": 0,
+      "source": "42606728f7c81d1e",
+      "streak": 3
+    },
+    "HistoryHit.uk@SD": {
+      "marker": "930e7d9d53ae6dea",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 309,
+      "failures": 0,
+      "source": "288bb2eaa62e2870",
+      "streak": 3
+    },
+    "LoveNature.ca@4K": {
+      "marker": "e39ef39890336f71",
+      "height": 2160,
+      "cc": [
+        "en"
+      ],
+      "ms": 620,
+      "failures": 0,
+      "source": "807fe9db71f34d29",
+      "streak": 3
+    },
+    "LovePets.ca@US": {
+      "marker": "e4cff400e48f7646",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1123,
+      "failures": 0,
+      "source": "503ea15f8575534a",
+      "streak": 2
+    },
+    "PBSAntiquesRoadshow.us@SD": {
+      "marker": "d5804c7923e0041c",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 391,
+      "failures": 0,
+      "source": "df6aa423a7c827da",
+      "streak": 3
+    },
+    "Wonder.uk@SD": {
+      "marker": "714be366fa741201",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 354,
+      "failures": 0,
+      "source": "794b319e55ad3b79",
+      "streak": 3
+    },
+    "CGTNDocumentary.cn@SD": {
+      "marker": "b0b4b85ef6ef9be2",
+      "height": 1080,
+      "cc": [],
+      "ms": 995,
+      "failures": 0,
+      "source": "4b231e2bfb86a93f",
+      "streak": 3
+    },
+    "DocuBayTV.in@SD": {
+      "marker": "904ad4948e77c0b9",
+      "height": 1080,
+      "cc": [],
+      "ms": 4347,
+      "failures": 0,
+      "source": "7cb000f499565a4f",
+      "streak": 3
+    },
+    "InWonder.nl@SD": {
+      "marker": "ad4859172e9225ab",
+      "height": 1080,
+      "cc": [],
+      "ms": 1335,
+      "failures": 0,
+      "source": "6e263b9dee409ad6",
+      "streak": 2
+    },
+    "WildEarth.za@SD": {
+      "marker": "899be582e97d8737",
+      "height": 1080,
+      "cc": [],
+      "ms": 436,
+      "failures": 0,
+      "source": "11bc59d25f290afd",
+      "streak": 3
+    },
+    "BratTV.us@SD": {
+      "marker": "c9a8f8be81f9e9bf",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 770,
+      "failures": 0,
+      "source": "d349ff182e944388",
+      "streak": 3
+    },
+    "PBSKids.us@SD": {
+      "marker": "e73e6a47ec0caf48",
+      "height": 720,
+      "cc": [
+        "en"
+      ],
+      "ms": 346,
+      "failures": 0,
+      "source": "db02f2efc63d5ac0",
+      "streak": 3
+    },
+    "RetroCrush.us@SD": {
+      "marker": "e5d3535641d06b60",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 388,
+      "failures": 0,
+      "source": "06d751151afacda5",
+      "streak": 3
+    },
+    "RyanandFriends.us@SD": {
+      "marker": "c885f111396e03cc",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 474,
+      "failures": 0,
+      "source": "8ae45f09f0fc2b5a",
+      "streak": 3
+    },
+    "TGJunior.us@SD": {
+      "marker": "67e8a72da6684ed5",
+      "height": 720,
+      "cc": [],
+      "ms": 623,
+      "failures": 0,
+      "source": "a2a751a14308a821",
+      "streak": 3
+    },
+    "Teletubbies.uk@SD": {
+      "marker": "49c764b504ccb0a7",
+      "height": 720,
+      "cc": [],
+      "ms": 701,
+      "failures": 0,
+      "source": "1b02358ea0d6b32e",
+      "streak": 3
+    },
+    "ToonGoggles.us@SD": {
+      "marker": "e2b856eb31cca840",
+      "height": 720,
+      "cc": [],
+      "ms": 770,
+      "failures": 0,
+      "source": "c448e54745a28a6b",
+      "streak": 3
+    },
+    "YuGiOh.us@SD": {
+      "marker": "0da044b247249e43",
+      "height": 1080,
+      "cc": [],
+      "ms": 737,
+      "failures": 0,
+      "source": "b628c28f7b9f7d5e",
+      "streak": 2
+    },
+    "ZooMoo.sg@SD": {
+      "marker": "6cde2d2f8de49d13",
+      "height": 1080,
+      "cc": [],
+      "ms": 490,
+      "failures": 0,
+      "source": "579c0d6bb696c72c",
+      "streak": 3
+    },
+    "48Hours.us@US": {
+      "marker": "cc75d15837dbb8be",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 654,
+      "failures": 0,
+      "source": "653916db2506f37d",
+      "streak": 3
+    },
+    "BBCDrama.uk@US": {
+      "marker": "1b4268fa164e1837",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 405,
+      "failures": 0,
+      "source": "f9dda6d906aa109d",
+      "streak": 3
+    },
+    "DealorNoDeal.us@SD": {
+      "marker": "d1a4b07b34706aaa",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 856,
+      "failures": 0,
+      "source": "b66cbe2549213d46",
+      "streak": 2
+    },
+    "FearFactor.us@US": {
+      "marker": "b780d11449dcf9e4",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 935,
+      "failures": 0,
+      "source": "034ad465b19a7a53",
+      "streak": 2
+    },
+    "GravitasMovies.us@SD": {
+      "marker": "3522b58805741ee5",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 431,
+      "failures": 0,
+      "source": "6a28e59362c2609c",
+      "streak": 3
+    },
+    "HomeMadeNation.us@SD": {
+      "marker": "9bcc5051916fa9aa",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 591,
+      "failures": 0,
+      "source": "7d5a0eaee09f551e",
+      "streak": 3
+    },
+    "MovieSphere.us@US": {
+      "marker": "0e9e01e17be292ac",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 363,
+      "failures": 0,
+      "source": "d6a7a84f19480a71",
+      "streak": 3
+    },
+    "TinyHouseNation.us@SD": {
+      "marker": "b9e414bdd98872dd",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 509,
+      "failures": 0,
+      "source": "9e57fdc50921dad1",
+      "streak": 3
+    },
+    "MyTimeMovieNetwork.uk@SD": {
+      "marker": "6e41b16c070a8836",
+      "height": 1080,
+      "cc": [],
+      "ms": 436,
+      "failures": 0,
+      "source": "4c04859a2f0b5e17",
+      "streak": 3
+    },
+    "TheBobRossChannel.us@SD": {
+      "marker": "54d38edacf17eafc",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 508,
+      "failures": 0,
+      "source": "0eb277a68b837034",
+      "streak": 3
+    },
+    "PGATour.us@SD": {
+      "marker": "caefcb2da4b4b9a6",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 848,
+      "failures": 0,
+      "source": "a51738a555650ee3",
+      "streak": 3
+    },
+    "Pac12Insider.us@SD": {
+      "marker": "e7254df4ed2eac02",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 540,
+      "failures": 0,
+      "source": "126df49ce6d6fdcb",
+      "streak": 3
+    },
+    "SportsGrid.us@SD": {
+      "marker": "a28f81bb6e589e55",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 545,
+      "failures": 0,
+      "source": "fbe57d51aa740741",
+      "streak": 3
+    },
+    "beINSPORTSXTRA.us@SD": {
+      "marker": "c2133a1dda3a97e9",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 383,
+      "failures": 0,
+      "source": "6cbb62ac3ee0eae3",
+      "streak": 3
+    },
+    "MonsterJam.us@SD": {
+      "marker": "7927c46e3b6fb734",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 534,
+      "failures": 0,
+      "source": "e9378b3fd3e1b018",
+      "streak": 3
+    },
+    "Stadium.us@SD": {
+      "marker": "61d615be2126acfa",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 465,
+      "failures": 0,
+      "source": "1f979f12b4799c27",
+      "streak": 3
+    },
+    "GustoTV.ca@SD": {
+      "marker": "bdd850f3eead7fe6",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 515,
+      "failures": 0,
+      "source": "4c62f72b9a6874f2",
+      "streak": 3
+    },
+    "Tastemade.us@US": {
+      "marker": "1f170239bef1a9e5",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 912,
+      "failures": 0,
+      "source": "dda3bf79344ca9bd",
+      "streak": 2
+    },
+    "TheDesignNetwork.us@SD": {
+      "marker": "9151c672bad01799",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 496,
+      "failures": 0,
+      "source": "44a7566b064d656f",
+      "streak": 3
+    },
+    "TheJamieOliverChannel.us@SD": {
+      "marker": "e5e225d51a7473cc",
+      "height": 1080,
+      "cc": [],
+      "ms": 651,
+      "failures": 0,
+      "source": "8adc3c2fc3845014",
+      "streak": 3
+    },
+    "AsianCrush.us@SD": {
+      "marker": "79c0bc570d33ca58",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 850,
+      "failures": 0,
+      "source": "410b1fcf1e64a3b6",
+      "streak": 3
+    },
+    "GameShowCentral.us@SD": {
+      "marker": "bc8a4d996d35ea35",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 416,
+      "failures": 0,
+      "source": "8b276a27e93d9514",
+      "streak": 3
+    },
+    "IONMystery.us@SD": {
+      "marker": "68b6e3e30baa2ca3",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 336,
+      "failures": 0,
+      "source": "b6d1f381baa2c511",
+      "streak": 3
+    },
+    "SPEEDVISION.us@SD": {
+      "marker": "ca5eb6c3f7f6cade",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 410,
+      "failures": 0,
+      "source": "19f44b2049744f5f",
+      "streak": 3
+    },
+    "TheGrahamNortonShow.uk@SD": {
+      "marker": "ce5e0353a44d411c",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1196,
+      "failures": 0,
+      "source": "cae7dbe27946a2af",
+      "streak": 3
+    },
+    "TopGear.uk@SD": {
+      "marker": "02df3e23a9a85aea",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 704,
+      "failures": 0,
+      "source": "4bf7388fa5ca0e10",
+      "streak": 2
+    },
+    "TrueHistory.us@SD": {
+      "marker": "9d19932d729427b4",
+      "height": 720,
+      "cc": [
+        "en"
+      ],
+      "ms": 487,
+      "failures": 0,
+      "source": "cb7a8589cdcdaf1b",
+      "streak": 3
+    },
+    "WaypointTV.us@SD": {
+      "marker": "d30f6685484783f2",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 537,
+      "failures": 0,
+      "source": "fefa0aaa2e1496d5",
+      "streak": 3
+    },
+    "WomensSportsNetwork.us@SD": {
+      "marker": "7b0b138ac2d7ff59",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 452,
+      "failures": 0,
+      "source": "bc93080f574d5c41",
+      "streak": 3
+    },
+    "Heartland.us@Eastern": {
+      "marker": "9780618283e8bd12",
+      "height": 1080,
+      "cc": [],
+      "ms": 531,
+      "failures": 0,
+      "source": "1dc6b6ef3948f9b3",
+      "streak": 3
+    },
+    "JustforLaughsGags.us@SD": {
+      "marker": "036149b633bfb8b9",
+      "height": 1080,
+      "cc": [],
+      "ms": 1513,
+      "failures": 0,
+      "source": "b891243558592f3a",
+      "streak": 3
+    },
+    "StingrayDJAZZ.ca@SD": {
+      "marker": "8f8564a45c42afd0",
+      "height": 1080,
+      "cc": [],
+      "ms": 461,
+      "failures": 0,
+      "source": "658b595ae0d814ae",
+      "streak": 3
+    },
+    "StingrayKaraoke.ca@SD": {
+      "marker": "7bf6b489561045c1",
+      "height": 720,
+      "cc": [],
+      "ms": 379,
+      "failures": 0,
+      "source": "9d7208ae342a9ec9",
+      "streak": 3
+    },
+    "StingrayNaturescape.ca@SD": {
+      "marker": "3847128e6e4087fc",
+      "height": 1080,
+      "cc": [],
+      "ms": 293,
+      "failures": 0,
+      "source": "4904525bca9c30b1",
+      "streak": 3
+    },
+    "EBSEnglish.kr@SD": {
+      "marker": "64a751a5ca678622",
+      "height": 400,
+      "cc": [],
+      "ms": 3574,
+      "failures": 0,
+      "source": "179cde44650d5692",
       "streak": 1
     },
-    "JudgeFaith.us@SD": {
-      "marker": "bc32f1bab42d2767",
+    "RakutenViki.us@SD": {
+      "failures": 1
+    },
+    "ArirangTV.kr@World": {
+      "marker": "646894c45edacc10",
       "height": 1080,
+      "cc": [],
+      "ms": 2253,
+      "failures": 0,
+      "source": "1e5813d132643598",
+      "streak": 1
+    },
+    "ViasatKino.ua@SD": {
+      "failures": 1
+    },
+    "ViafreeMovies.se@NO": {
+      "source": "613ae6ff400cf67f",
+      "failures": 1
+    },
+    "ViasatKino.ua@Balkan": {
+      "failures": 1
+    },
+    "WuTangCollection.us@SD": {
+      "source": "6d31256e5bfc803b",
+      "failures": 1
+    },
+    "00sReplay.us@SD": {
+      "source": "ed71c515c190956c",
+      "failures": 1
+    },
+    "24HourFreeMovies.us@SD": {
+      "marker": "0e7e7053430cb7d5",
+      "height": 720,
+      "cc": [],
+      "ms": 295,
+      "failures": 0,
+      "source": "759a3dd403bac6eb",
+      "streak": 1
+    },
+    "AMC.us@EastHD": {
+      "failures": 1
+    },
+    "AlloCine.cm@SD": {
+      "marker": "04f8193721e60fd7",
+      "height": 1080,
+      "cc": [],
+      "ms": 1123,
+      "failures": 0,
+      "source": "dcd7d0a0d33b650b",
+      "streak": 1
+    },
+    "Charge.us@SD": {
+      "marker": "52598b1977304c33",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 503,
+      "failures": 0,
+      "source": "97229f79ba2162fa",
+      "streak": 1
+    },
+    "CINDIETV.br@HD": {
+      "marker": "5263bec6b0833cbe",
+      "height": 1080,
+      "cc": [],
+      "ms": 966,
+      "failures": 0,
+      "source": "d42157c2d954f701",
+      "streak": 1
+    },
+    "Cinemax.us@West": {
+      "failures": 1
+    },
+    "CinemaxAsia.sg@HD": {
+      "failures": 1
+    },
+    "CinemaxClassics.us@East": {
+      "failures": 1
+    },
+    "CinemaxHits.us@East": {
+      "failures": 1
+    },
+    "Cinevault80s.us@SD": {
+      "source": "773aa40d9ba48080",
+      "failures": 1
+    },
+    "ClassicArtsShowcase.us@SD": {
+      "marker": "16b1626b82cc383f",
+      "height": 720,
+      "cc": [],
+      "ms": 758,
+      "failures": 0,
+      "source": "cf63f9fc20c84ee1",
+      "streak": 1
+    },
+    "ClassicMoviesChannel.us@SD": {
+      "source": "b81272cbbc1bf85e",
+      "failures": 1
+    },
+    "CTBPerthMoviesChannel.au@SD": {
+      "source": "fdbb82c7debfaa44",
+      "failures": 1
+    },
+    "DUST.us@SD": {
+      "marker": "e13cb61025572cf5",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 573,
+      "failures": 0,
+      "source": "070592c22a82f796",
+      "streak": 1
+    },
+    "FILMBOXPlusAction.pl@HD": {
+      "failures": 1
+    },
+    "FILMBOXPlusComedy.pl@Romania": {
+      "failures": 1
+    },
+    "FILMBOXPlusFestival.pl@HD": {
+      "failures": 1
+    },
+    "FILMBOXPlusLoveCrime.pl@Romania": {
+      "failures": 1
+    },
+    "FrightFlix.us@SD": {
+      "source": "73307d2b54312058",
+      "failures": 1
+    },
+    "GREATmovies.uk@UK": {
+      "marker": "f9670e1c415d5cf2",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1344,
+      "failures": 0,
+      "source": "e3e839f2b48a4aeb",
+      "streak": 1
+    },
+    "GREATromance.uk@UK": {
+      "marker": "870834dd2a732638",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1319,
+      "failures": 0,
+      "source": "77e3bcb99c90b7a7",
+      "streak": 1
+    },
+    "GrjngoWesternMovies.de@SD": {
+      "source": "0c93cfb756989560",
+      "failures": 1
+    },
+    "HallmarkMoviesMore.us@SD": {
+      "source": "c7276c526d0adfc8",
+      "failures": 1
+    },
+    "HBOAsia.sg@HD": {
+      "failures": 1
+    },
+    "HBO.us@East": {
+      "failures": 1
+    },
+    "HBOAsia.sg@Taiwan": {
+      "failures": 1
+    },
+    "HBOHits.us@East": {
+      "failures": 1
+    },
+    "HBOHitsAsia.sg@HD": {
+      "failures": 1
+    },
+    "HBOSignatureAsia.sg@HD": {
+      "failures": 1
+    },
+    "IFC.us@East": {
+      "failures": 1
+    },
+    "LifetimeMovies.us@East": {
+      "failures": 1
+    },
+    "MadeInHollywood.us@SD": {
+      "source": "4f36bd9ba4c9ec7b",
+      "failures": 1
+    },
+    "MaverickBlackCinema.us@SD": {
+      "source": "9c1f5712d3a6f552",
+      "failures": 1
+    },
+    "MBCBollywood.ae@SD": {
+      "marker": "0f70c10914aecde6",
+      "height": 1080,
+      "cc": [],
+      "ms": 823,
+      "failures": 0,
+      "source": "98cd587e0d8f7bcf",
+      "streak": 1
+    },
+    "MerryChristmasfromViafree.se@SE": {
+      "source": "5a0aaaeb05526326",
+      "failures": 1
+    },
+    "MoviesAction.sa@SD": {
+      "marker": "5e5b6951dffbc82b",
+      "height": 1080,
+      "cc": [],
+      "ms": 868,
+      "failures": 0,
+      "source": "f8f9eddb729aa139",
+      "streak": 1
+    },
+    "MoviesThriller.sa@SD": {
+      "marker": "14e768b02719a009",
+      "height": 1080,
+      "cc": [],
+      "ms": 832,
+      "failures": 0,
+      "source": "64314ec0d6943148",
+      "streak": 1
+    },
+    "MovieSphere.us@UK": {
+      "marker": "34074dc217b04a86",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 506,
+      "failures": 0,
+      "source": "625d6d7466fcfe1f",
+      "streak": 1
+    },
+    "MyCinemaEurope.ch@SD": {
+      "source": "95fa69ce28a0fe6a",
+      "failures": 1
+    },
+    "MyTimeMovieNetworkEast.us@SD": {
+      "marker": "6e41b16c070a8836",
+      "height": 1080,
+      "cc": [],
+      "ms": 489,
+      "failures": 0,
+      "source": "32ba07de0e304556",
+      "streak": 1
+    },
+    "NollyAfrica.uk@SD": {
+      "marker": "32239fdec0c25b7f",
+      "height": 1080,
+      "cc": [],
+      "ms": 867,
+      "failures": 0,
+      "source": "7a54ef11dcdd2855",
+      "streak": 1
+    },
+    "NOST.us@SD": {
+      "marker": "fdd323e22292b594",
+      "height": 720,
+      "cc": [],
+      "ms": 504,
+      "failures": 0,
+      "source": "8298db4c6b0d3872",
+      "streak": 1
+    },
+    "OSNMoviesAction.ae@SD": {
+      "failures": 1
+    },
+    "ParamountMovieChannel.us@SD": {
+      "source": "32555c737a49cc1f",
+      "failures": 1
+    },
+    "PlutoTVAction.us@US": {
+      "source": "cc7565d2d5b99f55",
+      "failures": 1
+    },
+    "PlutoTVCrimeDrama.us@SD": {
+      "source": "ea39d53fc28a3de9",
+      "failures": 1
+    },
+    "PlutoTVCrimeDrama.us@CA": {
+      "source": "9bae41e72129a86d",
+      "failures": 1
+    },
+    "PlutoTVCrimeMovies.us@SD": {
+      "source": "bb01ea1914912fb2",
+      "failures": 1
+    },
+    "PlutoTVDrama.us@US": {
+      "source": "0864c385cc37381d",
+      "failures": 1
+    },
+    "PlutoTVRomantik.se@SE": {
+      "source": "54c27c52df5db9ab",
+      "failures": 1
+    },
+    "PlutoTVSciFi.se@SE": {
+      "source": "1af1ebc5e15ff06d",
+      "failures": 1
+    },
+    "RakutenTVActionMovies.es@Finland": {
+      "source": "d9140c3a918111aa",
+      "failures": 1
+    },
+    "RVTV.us@HD": {
+      "marker": "f578be391c225447",
+      "height": 1080,
+      "cc": [],
+      "ms": 1237,
+      "failures": 0,
+      "source": "23a70968692c55e7",
+      "streak": 1
+    },
+    "ScaresbyShudder.us@SD": {
+      "source": "09bc590e5cd9dc85",
+      "failures": 1
+    },
+    "StarAction.us@SD": {
+      "failures": 1
+    },
+    "StarTrek.us@US": {
+      "source": "5548ef5f7d0876d2",
+      "failures": 1
+    },
+    "StarzCinema.us@East": {
+      "failures": 1
+    },
+    "SummerofMovies.us@CA": {
+      "source": "d55785b24c31b7d4",
+      "failures": 1
+    },
+    "TVLandDrama.us@SD": {
+      "source": "ffa96cde6c31f208",
+      "failures": 1
+    },
+    "TVLandSitcoms.us@SD": {
+      "source": "0e26396e5fd46e63",
+      "failures": 1
+    },
+    "TVSFilmNoirNetwork.us@SD": {
+      "source": "1f7697abcdb23d58",
+      "failures": 1
+    },
+    "BETComedyMovies.us@SD": {
+      "source": "aea68b75a54c833a",
+      "failures": 1
+    },
+    "BETVisionaries.us@SD": {
+      "source": "5f107a6c7122c49a",
+      "failures": 1
+    },
+    "iFilmEnglish.ir@SD": {
+      "source": "3d0b6a13722b446f",
+      "failures": 1
+    },
+    "ParamountPlusPicks.us@SD": {
+      "source": "6b2407fd549ac8a7",
+      "failures": 1
+    },
+    "PlutoTVTerror.us@SD": {
+      "source": "c54cebe299fa0b69",
+      "failures": 1
+    },
+    "RakutenTVActionMovies.es@UK": {
+      "source": "f0923ad3ebae5bc7",
+      "failures": 1
+    },
+    "3AW.au@SD": {
+      "source": "c2e60b5e2c34642e",
+      "failures": 1
+    },
+    "6PR.au@SD": {
+      "source": "38419601c37de2f9",
+      "failures": 1
+    },
+    "30ALionelNation.us@SD": {
+      "source": "f1a1fa415a9a9e8f",
+      "failures": 1
+    },
+    "AbanteTV.ph@HD": {
+      "marker": "7870128f90be5918",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1255,
+      "failures": 0,
+      "source": "0501d88a2e4c2ad3",
+      "streak": 1
+    },
+    "ABPNews.in@SD": {
+      "marker": "8368c90e9d568eea",
+      "height": 1080,
+      "cc": [],
+      "ms": 3011,
+      "failures": 0,
+      "source": "611881cd4ca49a68",
+      "streak": 1
+    },
+    "ACNTV.cm@SD": {
+      "source": "8bc9726fff64f737",
+      "failures": 1
+    },
+    "Africa24English.fr@SD": {
+      "marker": "7af68a994aa26304",
+      "height": 1080,
+      "cc": [],
+      "ms": 2989,
+      "failures": 0,
+      "source": "e19a520dbda159ce",
+      "streak": 1
+    },
+    "AfricanewsEnglish.fr@SD": {
+      "marker": "26a293a3577a0b60",
+      "height": 720,
+      "cc": [],
+      "ms": 1590,
+      "failures": 0,
+      "source": "75e3638a2fbaadd0",
+      "streak": 1
+    },
+    "Afrique54TV.cm@SD": {
+      "source": "0f077a0e3ce26271",
+      "failures": 1
+    },
+    "RealAmericasVoice.us@SD": {
+      "marker": "ed4e95bb182af720",
+      "height": 720,
+      "cc": [],
+      "ms": 464,
+      "failures": 0,
+      "source": "6697746621cf1f08",
+      "streak": 1
+    },
+    "ArirangUN.kr@SD": {
+      "marker": "6c5c0bd3a3f723fc",
+      "height": 1080,
+      "cc": [],
+      "ms": 2725,
+      "failures": 0,
+      "source": "432bfa1217ae91e4",
+      "streak": 1
+    },
+    "BBCNews.uk@NorthAmerica": {
+      "failures": 1
+    },
+    "BEKNews.us@SD": {
+      "source": "ab37bd1f4ac43434",
+      "failures": 1
+    },
+    "BharatExpress.in@SD": {
+      "marker": "cc3533376de8b44c",
+      "height": 1080,
+      "cc": [],
+      "ms": 1624,
+      "failures": 0,
+      "source": "22d721ae0766003c",
+      "streak": 1
+    },
+    "BilyonaryoNewsChannel.ph@SD": {
+      "marker": "4adc51647075b0d7",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 768,
+      "failures": 0,
+      "source": "c866263d513c7c00",
+      "streak": 1
+    },
+    "BlazeLive.us@SD": {
+      "source": "eac0fe0ea4b54123",
+      "failures": 1
+    },
+    "CBCNewsNetwork.ca@SD": {
+      "source": "45981517e4740652",
+      "failures": 1
+    },
+    "CBSNews247.us@SD": {
+      "source": "05509ff6890dfa83",
+      "failures": 1
+    },
+    "CBSNewsBayArea.us@SD": {
+      "source": "71e9fbc4bc0272b8",
+      "failures": 1
+    },
+    "CBSNewsBoston.us@SD": {
+      "source": "d3f09c407d8db0b1",
+      "failures": 1
+    },
+    "CBSNewsChicago.us@SD": {
+      "source": "a79b7699dea4f4b8",
+      "failures": 1
+    },
+    "CBSNewsColorado.us@SD": {
+      "source": "7cd738376c9bea85",
+      "failures": 1
+    },
+    "CBSNewsDetroit.us@SD": {
+      "source": "b07bf40995cc802b",
+      "failures": 1
+    },
+    "CBSNewsLosAngeles.us@SD": {
+      "source": "a9e39f09407870be",
+      "failures": 1
+    },
+    "CBSNewsMiami.us@SD": {
+      "source": "f76821f3b3874e22",
+      "failures": 1
+    },
+    "CBSNewsMinnesota.us@SD": {
+      "source": "39895853360fff0b",
+      "failures": 1
+    },
+    "CBSNewsNewYork.us@SD": {
+      "source": "02b20d4d0d152b34",
+      "failures": 1
+    },
+    "CBSNewsPhilly.us@SD": {
+      "source": "d8040e6417088cc4",
+      "failures": 1
+    },
+    "CBSNewsPittsburgh.us@SD": {
+      "source": "74296d67886c459e",
+      "failures": 1
+    },
+    "Channels24.ng@SD": {
+      "source": "27b79bb13adafba2",
+      "failures": 1
+    },
+    "CheddarNews.us@SD": {
+      "marker": "f7f110f4bab040cb",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 896,
+      "failures": 0,
+      "source": "88b7b3f8ba28914a",
+      "streak": 1
+    },
+    "CityNewsCalgary.ca@SD": {
+      "marker": "36627a0c19261c9c",
+      "height": 720,
       "cc": [
         "en"
       ],
       "ms": 398,
       "failures": 0,
+      "source": "93526593644adfd4",
       "streak": 1
+    },
+    "CityNewsEdmonton.ca@SD": {
+      "marker": "0282b65f90fd4921",
+      "height": 540,
+      "cc": [],
+      "ms": 201,
+      "failures": 0,
+      "source": "8fd90dd772f4b4ed",
+      "streak": 1
+    },
+    "CityNewsToronto.ca@SD": {
+      "marker": "c667de327e1b2354",
+      "height": 720,
+      "cc": [
+        "en"
+      ],
+      "ms": 229,
+      "failures": 0,
+      "source": "2fb074d7300ed2b9",
+      "streak": 1
+    },
+    "CityNewsVancouver.ca@SD": {
+      "marker": "1be524326f632367",
+      "height": 720,
+      "cc": [
+        "en"
+      ],
+      "ms": 184,
+      "failures": 0,
+      "source": "f5d0a2d6d8ab2e99",
+      "streak": 1
+    },
+    "CNAInternational.sg@SD": {
+      "marker": "30ec59de2a2c89c0",
+      "height": 720,
+      "cc": [],
+      "ms": 3925,
+      "failures": 0,
+      "source": "be5536d42f9019a1",
+      "streak": 1
+    },
+    "CNNInternational.us@LatinAmerica": {
+      "failures": 1
+    },
+    "CNNNews18.in@SD": {
+      "marker": "550a5a51187ea4c9",
+      "height": 1080,
+      "cc": [],
+      "ms": 673,
+      "failures": 0,
+      "source": "ee9c4b720ac3f1a7",
+      "streak": 1
+    },
+    "CVREnglish.in@SD": {
+      "marker": "b357586f5b4fd106",
+      "height": 576,
+      "cc": [],
+      "ms": 3237,
+      "failures": 0,
+      "source": "befc7dd4eb0a795a",
+      "streak": 1
+    },
+    "DHA.tr@SD": {
+      "marker": "3cb4d4d1d33a6172",
+      "height": 720,
+      "cc": [],
+      "ms": 2314,
+      "failures": 0,
+      "source": "e12edd116e51d024",
+      "streak": 1
+    },
+    "DijlahTV.iq@SD": {
+      "marker": "7450808ef4312bc8",
+      "height": 1080,
+      "cc": [],
+      "ms": 1996,
+      "failures": 0,
+      "source": "17090aa4ef6a809a",
+      "streak": 1
+    },
+    "EACNewsTV.kh@SD": {
+      "source": "54d9cf3017bb51fb",
+      "failures": 1
+    },
+    "EuronewsEnglish.fr@HD": {
+      "marker": "081d608909fb7c46",
+      "height": 1080,
+      "cc": [],
+      "ms": 1578,
+      "failures": 0,
+      "source": "99336c68810b8195",
+      "streak": 1
+    },
+    "ForYouTV.cm@SD": {
+      "marker": "719314e8f5d931f7",
+      "height": 480,
+      "cc": [],
+      "ms": 2249,
+      "failures": 0,
+      "source": "a03d61aa57a435b4",
+      "streak": 1
+    },
+    "30AMusic.us@SD": {
+      "source": "72af9eee38966324",
+      "failures": 1
+    },
+    "360TuneBox.nl@SD": {
+      "marker": "274cd3ee16b26c55",
+      "height": 720,
+      "cc": [],
+      "ms": 1545,
+      "failures": 0,
+      "source": "5937652a52739540",
+      "streak": 1
+    },
+    "AfrobeatTVEntertainment.uk@SD": {
+      "marker": "3ca1b06a0b33be86",
+      "height": 1080,
+      "cc": [],
+      "ms": 1778,
+      "failures": 0,
+      "source": "b5588087845b3f6d",
+      "streak": 1
+    },
+    "AMusicChannel.ng@SD": {
+      "failures": 1
+    },
+    "BestofDanceTV.ee@SD": {
+      "source": "70ab23aab2b4e441",
+      "failures": 1
+    },
+    "BotflixRadioo.us@HD": {
+      "marker": "abfdcea483ff7c60",
+      "height": 1080,
+      "cc": [],
+      "ms": 1692,
+      "failures": 0,
+      "source": "5090667f700d5840",
+      "streak": 1
+    },
+    "CaliforniaMusicChannel.us@SD": {
+      "marker": "84fbdc5712b2daab",
+      "height": 1080,
+      "cc": [],
+      "ms": 688,
+      "failures": 0,
+      "source": "5ffe5075a02f3b65",
+      "streak": 1
+    },
+    "CKNOFM.ca@SD": {
+      "marker": "6df8413990301c79",
+      "height": 616,
+      "cc": [],
+      "ms": 1120,
+      "failures": 0,
+      "source": "0a78200342443aa6",
+      "streak": 1
+    },
+    "Classica.us@SD": {
+      "source": "5fe79ae39489ae31",
+      "failures": 1
+    },
+    "ClubbingTV.us@UK": {
+      "marker": "f04a6c3a70d510d4",
+      "height": 720,
+      "cc": [],
+      "ms": 435,
+      "failures": 0,
+      "source": "b9bdf9c96ab06ab5",
+      "streak": 1
+    },
+    "DanceHits80.ru@SD": {
+      "failures": 1
+    },
+    "DanceTVEDMMainstage.ee@SD": {
+      "source": "547ce473600d9158",
+      "failures": 1
+    },
+    "DanceTVHouseFloor.ee@SD": {
+      "source": "275a0e727271ee62",
+      "failures": 1
+    },
+    "DanceTVMinimalTech.ee@SD": {
+      "source": "2308c72b6b435bb8",
+      "failures": 1
+    },
+    "DanceTVTechnoWarehouse.ee@SD": {
+      "source": "f610d20d50c1bda6",
+      "failures": 1
+    },
+    "DeluxeDance.de@SD": {
+      "marker": "ce6f3e2f36860d8d",
+      "height": 1080,
+      "cc": [],
+      "ms": 1778,
+      "failures": 0,
+      "source": "1ce6c186296771bc",
+      "streak": 1
+    },
+    "DeluxeRap.de@SD": {
+      "marker": "214ddf6a400d290c",
+      "height": 1080,
+      "cc": [],
+      "ms": 1720,
+      "failures": 0,
+      "source": "d8636fe8874155df",
+      "streak": 1
+    },
+    "HappyRadioTV.ua@HD": {
+      "marker": "245f9ca4b915c475",
+      "height": 1080,
+      "cc": [],
+      "ms": 1805,
+      "failures": 0,
+      "source": "d80003a2c9a0379a",
+      "streak": 1
+    },
+    "HeartRadioAruba.aw@SD": {
+      "marker": "a684cb53117941fd",
+      "height": 1080,
+      "cc": [],
+      "ms": 565,
+      "failures": 0,
+      "source": "a82cae4cd8452a63",
+      "streak": 1
+    },
+    "HypeVisualRadio.nl@SD": {
+      "source": "34047437765aa415",
+      "failures": 1
+    },
+    "MTVBiggestPop.us@US": {
+      "source": "9d17950f2ca86176",
+      "failures": 1
+    },
+    "MTVBiggestPop.us@CA": {
+      "source": "12eb6dd038f54d93",
+      "failures": 1
+    },
+    "MTVSpankinNew.us@US": {
+      "source": "e0f4aa65cbd006b1",
+      "failures": 1
+    },
+    "MTVSpankinNew.us@CA": {
+      "source": "d12f17d4e4630677",
+      "failures": 1
+    },
+    "Now70s.uk@SD": {
+      "marker": "86e85ff1e5bc0924",
+      "height": 720,
+      "cc": [],
+      "ms": 1288,
+      "failures": 0,
+      "source": "01ba2bc1cf5a1127",
+      "streak": 1
+    },
+    "Now80s.uk@SD": {
+      "marker": "2b02c6e232a484cf",
+      "height": 1080,
+      "cc": [],
+      "ms": 1471,
+      "failures": 0,
+      "source": "ee013d609e5ea1a3",
+      "streak": 1
+    },
+    "Now90s00s.uk@Poland": {
+      "marker": "c41e7d625aff71f8",
+      "height": 1080,
+      "cc": [],
+      "ms": 863,
+      "failures": 0,
+      "source": "155b84ced045705f",
+      "streak": 1
+    },
+    "NOWRock.uk@SD": {
+      "marker": "4f92bc698c5aaf73",
+      "height": 1080,
+      "cc": [],
+      "ms": 1301,
+      "failures": 0,
+      "source": "5c86fcd4f0dc9bcf",
+      "streak": 1
+    },
+    "PartyMix.ro@HD": {
+      "marker": "f70f2b0cf3c11835",
+      "height": 720,
+      "cc": [],
+      "ms": 1746,
+      "failures": 0,
+      "source": "9c578d7bfcbb28f3",
+      "streak": 1
+    },
+    "QelloConcertsbyStingray.ca@SD": {
+      "marker": "f2b518021af628b2",
+      "height": 1080,
+      "cc": [],
+      "ms": 286,
+      "failures": 0,
+      "source": "caa67e9c8f2a3411",
+      "streak": 1
+    },
+    "QwestTV.fr@SD": {
+      "marker": "22b186bf030e0718",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1039,
+      "failures": 0,
+      "source": "2256aacf0c62928c",
+      "streak": 1
+    },
+    "ScorchTV.tt@SD": {
+      "marker": "d4713196cf15f0cf",
+      "height": 1080,
+      "cc": [],
+      "ms": 1116,
+      "failures": 0,
+      "source": "aa28b2212f55f070",
+      "streak": 1
+    },
+    "StingrayCityscapes.ca@HD": {
+      "source": "befc7598856ca069",
+      "failures": 1
+    },
+    "StingrayClassicRock.ca@SD": {
+      "marker": "209e93093c25985f",
+      "height": 1080,
+      "cc": [],
+      "ms": 271,
+      "failures": 0,
+      "source": "9eb6e988877836b5",
+      "streak": 1
+    },
+    "StingrayClassica.ca@SD": {
+      "marker": "56dfc34e5cd564d4",
+      "height": 1080,
+      "cc": [],
+      "ms": 257,
+      "failures": 0,
+      "source": "d18f3219b63000a4",
+      "streak": 1
+    },
+    "StingrayCozyCafe.ca@HD": {
+      "source": "60c4b2165fd10d82",
+      "failures": 1
+    },
+    "StingrayEasyListening.ca@SD": {
+      "marker": "48efba810c02335e",
+      "height": 1080,
+      "cc": [],
+      "ms": 285,
+      "failures": 0,
+      "source": "a9c0194a775b87af",
+      "streak": 1
+    },
+    "StingrayEverything80s.ca@SD": {
+      "marker": "cb0ed9f824fef6e9",
+      "height": 1080,
+      "cc": [],
+      "ms": 303,
+      "failures": 0,
+      "source": "223b5048fc077037",
+      "streak": 1
+    },
+    "StingrayFlashback70s.ca@SD": {
+      "marker": "8f10d181eddd17a1",
+      "height": 1080,
+      "cc": [],
+      "ms": 314,
+      "failures": 0,
+      "source": "df1abf2588640721",
+      "streak": 1
+    },
+    "StingrayGreatestHolidayHits.us@SD": {
+      "marker": "331f4e9682711841",
+      "height": 1080,
+      "cc": [],
+      "ms": 273,
+      "failures": 0,
+      "source": "a4414b09372e2753",
+      "streak": 1
+    },
+    "StingrayHitList.ca@SD": {
+      "marker": "138478cf093a4e86",
+      "height": 1080,
+      "cc": [],
+      "ms": 283,
+      "failures": 0,
+      "source": "bdc305afefcc4563",
+      "streak": 1
+    },
+    "StingrayHolidayHits.ca@SD": {
+      "marker": "417e9e9e8cc3f443",
+      "height": 1080,
+      "cc": [],
+      "ms": 283,
+      "failures": 0,
+      "source": "5e87da05dbd978aa",
+      "streak": 1
+    },
+    "StingrayJukeboxOldies.ca@SD": {
+      "marker": "7f22ee8d547a7468",
+      "height": 1080,
+      "cc": [],
+      "ms": 278,
+      "failures": 0,
+      "source": "e4e9b3390d79712c",
+      "streak": 1
+    },
+    "StingrayNothinBut90s.ca@SD": {
+      "marker": "a6cffd09e3d75b25",
+      "height": 1080,
+      "cc": [],
+      "ms": 229,
+      "failures": 0,
+      "source": "c407897963264a81",
+      "streak": 1
+    },
+    "StingrayPopAdult.ca@SD": {
+      "marker": "bae08f5c3b12022c",
+      "height": 1080,
+      "cc": [],
+      "ms": 301,
+      "failures": 0,
+      "source": "1b7ebb5d85482c00",
+      "streak": 1
+    },
+    "TortuesNinjaTV.us@CA": {
+      "source": "41c2a4a7bb92ad97",
+      "failures": 1
+    },
+    "TransformersTV.us@SD": {
+      "source": "ad1f3778e4b0c807",
+      "failures": 1
+    },
+    "TVCARiBKidsTeens.sx@SD": {
+      "marker": "2b1301f13edfdba3",
+      "height": 720,
+      "cc": [],
+      "ms": 837,
+      "failures": 0,
+      "source": "5895f3786e2498bf",
+      "streak": 1
+    },
+    "TVOKids.ca@SD": {
+      "failures": 1
+    },
+    "TVSHiTops.us@SD": {
+      "marker": "42c18eb7f7dc159f",
+      "height": 480,
+      "cc": [],
+      "ms": 977,
+      "failures": 0,
+      "source": "47bff80a84ee5f8d",
+      "streak": 1
+    },
+    "WatchitKID.us@SD": {
+      "source": "7a6b9e6fc218b1b8",
+      "failures": 1
+    },
+    "YAAAS.uk@HD": {
+      "source": "7653f8d67fe7dc8b",
+      "failures": 1
+    },
+    "90sKids.us@SD": {
+      "source": "ee2528e45b80df7a",
+      "failures": 1
+    },
+    "90sKidsTV2.us@SD": {
+      "source": "b129f51add21bb24",
+      "failures": 1
+    },
+    "ABCKids.au@Sydney": {
+      "source": "ff6a5e33464b5c60",
+      "failures": 1
+    },
+    "AkiliKids.ke@SD": {
+      "marker": "d48080e1672b67ad",
+      "height": 720,
+      "cc": [],
+      "ms": 1538,
+      "failures": 0,
+      "source": "80bc473acf36988b",
+      "streak": 1
+    },
+    "Aqlvoy.uz@SD": {
+      "marker": "0017aa22585e2c9a",
+      "height": 1080,
+      "cc": [],
+      "ms": 5442,
+      "failures": 0,
+      "source": "c09ca210ac985d62",
+      "streak": 1
+    },
+    "BabySharkTV.us@SD": {
+      "source": "40dd42dfbe574100",
+      "failures": 1
+    },
+    "BabyFirst.us@US": {
+      "source": "91a7270a752e65fc",
+      "failures": 1
+    },
+    "BBCKids.us@SD": {
+      "source": "a7beb233dc0d1d41",
+      "failures": 1
+    },
+    "Boomerang.us@SD": {
+      "failures": 1
+    },
+    "CartoonitoCEE.uk@Poland": {
+      "failures": 1
+    },
+    "CBBC.uk@HD": {
+      "failures": 1
+    },
+    "CBeebies.uk@SD": {
+      "failures": 1
+    },
+    "DisneyChannel.jp@SD": {
+      "failures": 1
+    },
+    "DoraTV.us@CA": {
+      "source": "d2bdb2cd1931fd01",
+      "failures": 1
+    },
+    "ducktv.sk@HD": {
+      "marker": "ca167c3d1b09a949",
+      "height": 1080,
+      "cc": [],
+      "ms": 1335,
+      "failures": 0,
+      "source": "6ef9a60cba787a89",
+      "streak": 1
+    },
+    "ForeverKids.us@SD": {
+      "source": "f470dec0af586e7b",
+      "failures": 1
+    },
+    "GarfieldandFriends.us@US": {
+      "source": "9d8f3ecb17ab2161",
+      "failures": 1
+    },
+    "HappyKids.us@SD": {
+      "source": "9f84a5afa389fd42",
+      "failures": 1
+    },
+    "iCarly.se@SE": {
+      "source": "bcd3be3eb2576044",
+      "failures": 1
+    },
+    "IuniorTV.it@SD": {
+      "marker": "d31e39da69bb9b92",
+      "height": 720,
+      "cc": [],
+      "ms": 1193,
+      "failures": 0,
+      "source": "0f29f35ca390bd63",
+      "streak": 1
+    },
+    "KartoonChannel.us@SD": {
+      "marker": "8532270a5cbc89f3",
+      "height": 1080,
+      "cc": [],
+      "ms": 1651,
+      "failures": 0,
+      "source": "3106b8babc94a814",
+      "streak": 1
+    },
+    "KetchupTV.us@SD": {
+      "source": "3527292ec2335906",
+      "failures": 1
+    },
+    "KidoodleTV.ca@SD": {
+      "source": "d6f256dc749d7aaa",
+      "failures": 1
+    },
+    "LegoChannel.us@SD": {
+      "source": "5654efb8dbcc9e7d",
+      "failures": 1
+    },
+    "LEGOKidsTV.us@SD": {
+      "source": "2a348e82e9f4efb4",
+      "failures": 1
+    },
+    "LittleStarsUniverse.us@SD": {
+      "source": "d17ef424383fdb86",
+      "failures": 1
+    },
+    "LucasFriends.us@SD": {
+      "source": "4fe828070a0dc766",
+      "failures": 1
+    },
+    "MinikaGo.tr@SD": {
+      "marker": "c8809de963835e72",
+      "height": 720,
+      "cc": [],
+      "ms": 7157,
+      "failures": 0,
+      "source": "9fd6b3b8acb0b51f",
+      "streak": 1
+    },
+    "MoonbugKids.uk@SD": {
+      "marker": "60879d85fc02b93b",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 574,
+      "failures": 0,
+      "source": "a98c3a616ad03b92",
+      "streak": 1
+    },
+    "NickJr.it@SD": {
+      "failures": 1
+    },
+    "NickJr.us@East": {
+      "failures": 1
+    },
+    "NickJrPlutoTV.us@US": {
+      "source": "04c739bd5e0d199e",
+      "failures": 1
+    },
+    "NickelodeonArabia.ae@SD": {
+      "failures": 1
+    },
+    "NinjaKidzTV.us@SD": {
+      "source": "5b19f1023e975e64",
+      "failures": 1
+    },
+    "PeppaPig.us@SD": {
+      "source": "95a2a16948d778e7",
+      "failures": 1
+    },
+    "pocketwatch.us@SD": {
+      "marker": "e2c0aa249ae85a32",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 439,
+      "failures": 0,
+      "source": "55300396b2222db1",
+      "streak": 1
+    },
+    "SkwadPlay.us@SD": {
+      "source": "51a427fe71fa6f09",
+      "failures": 1
+    },
+    "SpongeBobSquarePants.us@CA": {
+      "source": "b4e2f201a5438b8b",
+      "failures": 1
+    },
+    "StarzKidsFamily.us@East": {
+      "failures": 1
+    },
+    "SuperSimpleSongs.us@SD": {
+      "source": "f1ebecd92635ad77",
+      "failures": 1
+    },
+    "TinyPop.uk@SD": {
+      "marker": "cf8d20b4fceea1b0",
+      "height": 1080,
+      "cc": [],
+      "ms": 910,
+      "failures": 0,
+      "source": "6f8fd565e42fa72f",
+      "streak": 1
+    },
+    "ACLCornholeTV.us@SD": {
+      "marker": "ecfda30c4af2eb9f",
+      "height": 1080,
+      "cc": [],
+      "ms": 497,
+      "failures": 0,
+      "source": "8a9c183cdd88acea",
+      "streak": 3
+    },
+    "AfroLandTV.us@SD": {
+      "marker": "62003581a99e9690",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 442,
+      "failures": 0,
+      "source": "22afc55b45bbd9c5",
+      "streak": 3
+    },
+    "CircleCountry.us@SD": {
+      "marker": "a43b145080acf136",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 630,
+      "failures": 0,
+      "source": "2d0e7735e68a2ff4",
+      "streak": 3
+    },
+    "CricketGold.au@SD": {
+      "marker": "b0dce3c2dd1b3068",
+      "height": 1080,
+      "cc": [],
+      "ms": 1040,
+      "failures": 0,
+      "source": "7dec9f03d6c17f34",
+      "streak": 3
+    },
+    "DesignatedSurvivor.us@SD": {
+      "marker": "ccde31ceed3da8a8",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 504,
+      "failures": 0,
+      "source": "d573b47dc5be1ce3",
+      "streak": 2
+    },
+    "DontTellTheBride.uk@SD": {
+      "marker": "b75ba058e2a08197",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 438,
+      "failures": 0,
+      "source": "c3e1e3dc42c83523",
+      "streak": 2
+    },
+    "EbonyTVbyLionsgate.us@SD": {
+      "marker": "be50bb15220ae376",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 645,
+      "failures": 0,
+      "source": "dc8ba7fb5b4077ad",
+      "streak": 2
+    },
+    "ElectricNow.us@SD": {
+      "marker": "4a447d39e2d7a02a",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 452,
+      "failures": 0,
+      "source": "43f104786b2a6f8b",
+      "streak": 2
+    },
+    "F1Channel.ie@US": {
+      "marker": "3b413f10bf9fc93c",
+      "height": 1080,
+      "cc": [],
+      "ms": 430,
+      "failures": 0,
+      "source": "c373a16ab60858eb",
+      "streak": 2
+    },
+    "FEVATV.ca@SD": {
+      "marker": "21aef9a2f7e5ade0",
+      "height": 1080,
+      "cc": [],
+      "ms": 450,
+      "failures": 0,
+      "source": "f34dcb20d06ec5c9",
+      "streak": 2
+    },
+    "FuboSportsNetwork.us@SD": {
+      "marker": "58dbb5a3379bf5c8",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 556,
+      "failures": 0,
+      "source": "1cc83336001b68af",
+      "streak": 2
+    },
+    "FUELTV.pt@US": {
+      "marker": "28e0d028479e9a32",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 1350,
+      "failures": 0,
+      "source": "9b31f8475457c227",
+      "streak": 2
+    },
+    "HasbroLegends.us@SD": {
+      "marker": "376b74c19a82b3bf",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 587,
+      "failures": 0,
+      "source": "0b936eb2b085f5ed",
+      "streak": 2
+    },
+    "JohnnyCarsonTV.us@SD": {
+      "marker": "6b2b33b2f5c18e22",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 725,
+      "failures": 0,
+      "source": "34b7fdc575b570ae",
+      "streak": 2
+    },
+    "Journy.us@SD": {
+      "marker": "54e070590f4745b5",
+      "height": 720,
+      "cc": [
+        "en"
+      ],
+      "ms": 934,
+      "failures": 0,
+      "source": "f4a1d7ebb0707eaf",
+      "streak": 2
+    },
+    "JudgeFaith.us@SD": {
+      "marker": "673c9826b387e84f",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 371,
+      "failures": 0,
+      "source": "8ff4f50bcc3e8433",
+      "streak": 2
     },
     "JudgeNosey.us@US": {
-      "marker": "6a1673f00f89ea18",
+      "marker": "b8eed9754ea9816d",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 720,
+      "ms": 743,
       "failures": 0,
-      "streak": 1
+      "source": "97d03c8609e0c6d9",
+      "streak": 2
     },
     "LaffMore.us@HD": {
-      "marker": "c125a98820532bde",
+      "marker": "9c203ad77d6a6106",
       "height": 1080,
       "cc": [
         "en"
       ],
-      "ms": 567,
+      "ms": 1005,
       "failures": 0,
-      "streak": 1
+      "source": "336d4f46045d6095",
+      "streak": 2
     },
     "LATV.us@SD": {
       "marker": "542e96730f59bac2",
-      "height": 1080,
-      "cc": [],
-      "ms": 969,
-      "failures": 0,
-      "streak": 1
+      "source": "f86d33ff3bbb40c0",
+      "failures": 1
+    },
+    "DarkMatterTV.us@SD": {
+      "failures": 3
+    },
+    "FailArmy.us@US": {
+      "failures": 2
+    },
+    "FightNetwork.ca@SD": {
+      "failures": 2
+    },
+    "GoTraveler.us@SD": {
+      "failures": 2
+    },
+    "GritXtra.us@SD": {
+      "failures": 2
+    },
+    "HardKnocks.ca@SD": {
+      "failures": 2
+    },
+    "HiYAH.us@SD": {
+      "failures": 2
+    },
+    "ImpossibleQuizShow.us@SD": {
+      "failures": 2
     },
     "LoneStar.us@SD": {
+      "failures": 2
+    },
+    "LoveThyNeighbor.us@SD": {
+      "marker": "f49b655872aeaccd",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 626,
+      "failures": 0,
+      "source": "d52d1b0023caf411",
+      "streak": 1
+    },
+    "MidnightPulp.us@SD": {
+      "marker": "ddd7980a88fe1a35",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 472,
+      "failures": 0,
+      "source": "96afa3f7de0675cb",
+      "streak": 1
+    },
+    "MidsomerMurders.us@SD": {
       "failures": 1
+    },
+    "MrBeanLiveAction.uk@SD": {
+      "marker": "30ec2b49a04e914f",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 475,
+      "failures": 0,
+      "source": "d4443ce6b935b0f8",
+      "streak": 1
+    },
+    "MST3K.us@US": {
+      "marker": "ee00a0846d9ced64",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 464,
+      "failures": 0,
+      "source": "d9755ce9c3e03962",
+      "streak": 1
+    },
+    "NBCSportsNOW.us@SD": {
+      "failures": 1
+    },
+    "Newsmax2.us@SD": {
+      "marker": "3272e84a89215997",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 533,
+      "failures": 0,
+      "source": "d719afacb9e7e179",
+      "streak": 1
+    },
+    "NHRATV.us@SD": {
+      "marker": "0936ad2d4d7d1bdb",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 653,
+      "failures": 0,
+      "source": "1f79dc0bf02b9ab1",
+      "streak": 1
+    },
+    "Nosey.us@US": {
+      "marker": "d61756f38bc5aa87",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 351,
+      "failures": 0,
+      "source": "e143a1521d380f08",
+      "streak": 1
+    },
+    "OnPatrolLive.us@HD": {
+      "marker": "d599899541537755",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 461,
+      "failures": 0,
+      "source": "dcd8d638be0bac20",
+      "streak": 1
+    },
+    "Overtime.us@SD": {
+      "failures": 1
+    },
+    "PBSNature.us@SD": {
+      "marker": "8e2316f41c1a9434",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 319,
+      "failures": 0,
+      "source": "93fa860b19701fae",
+      "streak": 1
+    },
+    "PBSRetro.us@SD": {
+      "marker": "8cbe2be7f5faa611",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 281,
+      "failures": 0,
+      "source": "c235c42d834f089c",
+      "streak": 1
+    },
+    "PBSTravel.us@SD": {
+      "marker": "ed61ff7b0c3469a3",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 450,
+      "failures": 0,
+      "source": "c047554db32de6f0",
+      "streak": 1
+    },
+    "PickleballTV.us@HD": {
+      "marker": "39b88c8471186a0c",
+      "height": 1080,
+      "cc": [
+        "en"
+      ],
+      "ms": 416,
+      "failures": 0,
+      "source": "2389b2abb803d497",
+      "streak": 1
     }
   },
   "missing_epg": [],
+  "generic_logo": [
+    "vtv6hd",
+    "haiphong3",
+    "thainguyen",
+    "hue",
+    "lamdong2",
+    "quangngai2",
+    "PickleballTV.us@HD",
+    "AbanteTV.ph@HD",
+    "StingrayEasyListening.ca@SD",
+    "StingrayJukeboxOldies.ca@SD"
+  ],
   "discovered": {
     "ACLCornholeTV.us@SD": {
       "name": "ACL Cornhole TV",
@@ -1786,6 +3229,174 @@
       "epg": [
         "PLEX1",
         "plex.tv.LATV.plex"
+      ]
+    },
+    "LoveThyNeighbor.us@SD": {
+      "name": "Love Thy Neighbor",
+      "logo": "https://i.imgur.com/tBPSVDr.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.Love.Thy.Neighbor.plex"
+      ]
+    },
+    "MidnightPulp.us@SD": {
+      "name": "Midnight Pulp",
+      "logo": "https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.Midnight.Pulp.plex"
+      ]
+    },
+    "MrBeanLiveAction.uk@SD": {
+      "name": "Mr Bean Live Action",
+      "logo": "https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.Mr..Bean.Live.Action.plex"
+      ]
+    },
+    "MST3K.us@US": {
+      "name": "MST3K",
+      "logo": "https://i.imgur.com/2LSdcga.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://mst3k-roku.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.MST3K.plex"
+      ]
+    },
+    "Newsmax2.us@SD": {
+      "name": "Newsmax 2",
+      "logo": "https://i.imgur.com/iE1izWq.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.Newsmax2.plex"
+      ]
+    },
+    "NHRATV.us@SD": {
+      "name": "NHRA TV",
+      "logo": "https://i.imgur.com/jZgcm4k.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://d265y4sk8257lt.cloudfront.net/nh.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.NHRA.TV.plex"
+      ]
+    },
+    "Nosey.us@US": {
+      "name": "Nosey",
+      "logo": "https://i.imgur.com/i5doCQK.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.Nosey.plex"
+      ]
+    },
+    "OnPatrolLive.us@HD": {
+      "name": "On Patrol: Live",
+      "logo": "https://i.imgur.com/OAThfQx.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.On.Patrol:.Live.plex"
+      ]
+    },
+    "PBSNature.us@SD": {
+      "name": "PBS Nature",
+      "logo": "https://i.imgur.com/Brry7cZ.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.PBS.Nature.plex"
+      ]
+    },
+    "PBSRetro.us@SD": {
+      "name": "PBS Retro",
+      "logo": "https://i.imgur.com/3iWzQqw.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.PBS.Retro.plex"
+      ]
+    },
+    "PBSTravel.us@SD": {
+      "name": "PBS Travel",
+      "logo": "https://i.imgur.com/A6GXhta.png",
+      "group": "Quốc tế",
+      "urls": [
+        "https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.PBS.Travel.plex"
+      ]
+    },
+    "PickleballTV.us@HD": {
+      "name": "Pickleball TV",
+      "logo": "https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg",
+      "group": "Quốc tế",
+      "urls": [
+        "https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8"
+      ],
+      "international": true,
+      "auto": true,
+      "epg": [
+        "PLEX1",
+        "plex.tv.PickleballTV.plex"
       ]
     }
   }
