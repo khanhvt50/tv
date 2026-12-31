@@ -65,7 +65,9 @@ function render(){
   const next=currentDay?schedule.find(p=>p.start>now):results[1];
   const d=add(grid,"details"); d.id=id; const row=add(d,"summary");
   const name=add(row,"span","","channel");
-  if(c.logo){const img=add(name,"img");img.alt="";img.loading="lazy";img.src=c.logo;img.onerror=()=>img.remove()}
+  const img=add(name,"img");img.alt="";img.loading="lazy";
+  img.onerror=()=>{img.onerror=null;img.src="tv.png"};
+  img.src=c.logo||"tv.png";
   const title=add(name,"span",c.name);if(c.cc)add(title,"small",c.cc);
   function preview(cls,item,label){
    const cell=add(row,"span","",cls);add(cell,"small",label+(item?" · "+clock.format(item.start):""));
