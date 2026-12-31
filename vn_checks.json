@@ -1,0 +1,931 @@
+{
+  "excluded": {
+    "0081873a7fe4e925": [
+      "403"
+    ],
+    "01ba2bc1cf5a1127": [
+      "403"
+    ],
+    "021a3c71096a0cfe": [
+      "403",
+      "403"
+    ],
+    "03995742bac0e616": [
+      "403"
+    ],
+    "070592c22a82f796": [
+      "403"
+    ],
+    "07d8fe125ff7a22d": [
+      "403",
+      "403"
+    ],
+    "08585d7f7e903f85": [
+      "403",
+      "403"
+    ],
+    "0b936eb2b085f5ed": [
+      "403",
+      "403"
+    ],
+    "11fc74b164e44226": [
+      "403",
+      "403"
+    ],
+    "14b6b6a5927c6429": [
+      "403"
+    ],
+    "17619f7e37a228dc": [
+      "403"
+    ],
+    "18d845ef92e84afb": [
+      "403"
+    ],
+    "1b7a99f7e32f4e62": [
+      "403"
+    ],
+    "1cc83336001b68af": [
+      "403",
+      "403"
+    ],
+    "1f79dc0bf02b9ab1": [
+      "403",
+      "403"
+    ],
+    "2389b2abb803d497": [
+      "403",
+      "403"
+    ],
+    "241c402636d80aa5": [
+      "403",
+      "403"
+    ],
+    "2592a726110c8ae5": [
+      "403"
+    ],
+    "262e8dc647d611f8": [
+      "403"
+    ],
+    "2719fd7186a6c9c3": [
+      "403"
+    ],
+    "2d78369d64c85439": [
+      "403",
+      "403"
+    ],
+    "336d4f46045d6095": [
+      "403",
+      "403"
+    ],
+    "33e9f72d96306282": [
+      "403"
+    ],
+    "367c39782f05ebce": [
+      "403"
+    ],
+    "3815009c8a923314": [
+      "403"
+    ],
+    "3e0ac684a565591f": [
+      "403"
+    ],
+    "3fa48a710743960f": [
+      "403"
+    ],
+    "43f104786b2a6f8b": [
+      "403",
+      "403"
+    ],
+    "44593d8e981cca4c": [
+      "403",
+      "403"
+    ],
+    "455c23b5c60da852": [
+      "403",
+      "403"
+    ],
+    "46e3c9a3d35977f0": [
+      "403",
+      "403",
+      "403"
+    ],
+    "4a573cedcee27699": [
+      "403"
+    ],
+    "4cf61a36701c07e7": [
+      "403"
+    ],
+    "55300396b2222db1": [
+      "403"
+    ],
+    "573ab4b5248c20df": [
+      "403"
+    ],
+    "58de5486517b9eac": [
+      "403"
+    ],
+    "6046a4d30a8ae588": [
+      "403",
+      "403"
+    ],
+    "62ac80a8119fab5c": [
+      "403"
+    ],
+    "65f263baf7788bbc": [
+      "403",
+      "403",
+      "403"
+    ],
+    "6640b080d6262167": [
+      "403"
+    ],
+    "6681dd8b1c243217": [
+      "403"
+    ],
+    "6c7931ae2c469ad2": [
+      "401"
+    ],
+    "6f8fd565e42fa72f": [
+      "403",
+      "403"
+    ],
+    "700e6ccc15e9df52": [
+      "403"
+    ],
+    "717d51aa295089be": [
+      "403"
+    ],
+    "719bd81a1470a1f4": [
+      "403"
+    ],
+    "7255a221a7620f6d": [
+      "403",
+      "403",
+      "403"
+    ],
+    "759a3dd403bac6eb": [
+      "403",
+      "403"
+    ],
+    "7a54ef11dcdd2855": [
+      "403"
+    ],
+    "7ef5096f7eaa47f3": [
+      "403"
+    ],
+    "7f2a1f6ed1aaa993": [
+      "401",
+      "401",
+      "401"
+    ],
+    "860b8e010b389e6e": [
+      "401",
+      "401"
+    ],
+    "87f475afd80e509a": [
+      "403"
+    ],
+    "8aa3b3dd50ebbcad": [
+      "403",
+      "403"
+    ],
+    "8befefda0a989ddf": [
+      "403",
+      "403"
+    ],
+    "8f5d4198a457a6ee": [
+      "403"
+    ],
+    "8ff4f50bcc3e8433": [
+      "403",
+      "403"
+    ],
+    "92e7c0b397aafc30": [
+      "403"
+    ],
+    "93fa860b19701fae": [
+      "403",
+      "403"
+    ],
+    "9b31f8475457c227": [
+      "403",
+      "403"
+    ],
+    "a175aaadc402d4a5": [
+      "403"
+    ],
+    "a1ce479fb7ad68fc": [
+      "403"
+    ],
+    "a22b7bc8c3a27e0d": [
+      "403"
+    ],
+    "ac59e34c840fe458": [
+      "403",
+      "403"
+    ],
+    "ac9a4d01ed884bfe": [
+      "403"
+    ],
+    "ae69b41c0584d6f5": [
+      "403"
+    ],
+    "affbeb30f9ef3948": [
+      "403",
+      "403",
+      "403"
+    ],
+    "b052eccf9c91b2ff": [
+      "403"
+    ],
+    "b06383d74ba678e1": [
+      "403",
+      "403",
+      "403"
+    ],
+    "b08c5d3f2ccc971b": [
+      "403",
+      "403"
+    ],
+    "b18bfa3167c40eab": [
+      "403"
+    ],
+    "b4f2694f31e254f8": [
+      "403"
+    ],
+    "b9c8c566571b3618": [
+      "403",
+      "403"
+    ],
+    "ba7f97216eacae1f": [
+      "403"
+    ],
+    "bdd9e8e8dacac4c2": [
+      "403"
+    ],
+    "bddc277f45b705c6": [
+      "403"
+    ],
+    "be325874747774cd": [
+      "403"
+    ],
+    "bf190e68b8812a44": [
+      "403"
+    ],
+    "bf19353d5b84249a": [
+      "403",
+      "403",
+      "403"
+    ],
+    "c047554db32de6f0": [
+      "403",
+      "403"
+    ],
+    "c14768ef4b8d28bf": [
+      "403",
+      "403"
+    ],
+    "c235c42d834f089c": [
+      "403",
+      "403"
+    ],
+    "c373a16ab60858eb": [
+      "403",
+      "403"
+    ],
+    "c3e1e3dc42c83523": [
+      "403",
+      "403"
+    ],
+    "c4ab7a5e54a8f0bd": [
+      "403"
+    ],
+    "c4b40e1c7cabfeae": [
+      "401",
+      "401"
+    ],
+    "c5e51a1ee501e76e": [
+      "403",
+      "403"
+    ],
+    "c8237f49a6a585e4": [
+      "403"
+    ],
+    "c865d47ad6a1dd8e": [
+      "403"
+    ],
+    "cacbee2d15e80580": [
+      "403",
+      "403",
+      "403"
+    ],
+    "d255a36a969f755a": [
+      "403",
+      "403",
+      "403"
+    ],
+    "d27f1feb650b1ca1": [
+      "403"
+    ],
+    "d3edbc5ababa7afb": [
+      "403"
+    ],
+    "d4443ce6b935b0f8": [
+      "401",
+      "401"
+    ],
+    "d52d1b0023caf411": [
+      "403",
+      "403"
+    ],
+    "d573b47dc5be1ce3": [
+      "403",
+      "403"
+    ],
+    "d604b7f728b79865": [
+      "403"
+    ],
+    "d739403d2d69b2c0": [
+      "403",
+      "403"
+    ],
+    "d886eca35ce22914": [
+      "403"
+    ],
+    "da839618c121990d": [
+      "401"
+    ],
+    "dc8ba7fb5b4077ad": [
+      "403",
+      "403"
+    ],
+    "df46343bfbe7fe5c": [
+      "403",
+      "403"
+    ],
+    "dfd22d0fc5e75fd0": [
+      "403",
+      "403"
+    ],
+    "e143a1521d380f08": [
+      "403",
+      "403"
+    ],
+    "e4206946782cf095": [
+      "401",
+      "401",
+      "401"
+    ],
+    "e459ca8e5bd9fbea": [
+      "403",
+      "403",
+      "403"
+    ],
+    "e6ab3611b2390d4c": [
+      "403"
+    ],
+    "eb88afb5b3086c86": [
+      "403"
+    ],
+    "ed096bdee58546eb": [
+      "403",
+      "403"
+    ],
+    "ee013d609e5ea1a3": [
+      "403"
+    ],
+    "f34dcb20d06ec5c9": [
+      "403",
+      "403",
+      "403"
+    ],
+    "f3f70a909c08c633": [
+      "403"
+    ],
+    "f4a1d7ebb0707eaf": [
+      "403",
+      "403"
+    ],
+    "ff18369c6c0bfe0b": [
+      "403"
+    ],
+    "ffb0808260171bf7": [
+      "403"
+    ]
+  },
+  "unstable": [
+    "05739d5fdc7d6f3b",
+    "108f357309649b04",
+    "186b2bc8bb147057",
+    "1e9cbeb4119a0ea1",
+    "2a764b26d8aeee81",
+    "2ca02afef3c0d036",
+    "2ee2adf3fde9145f",
+    "31306f9c8b6313e4",
+    "377b4c843a5b0771",
+    "3d27c698dd7d6497",
+    "453fa3f8a5a4383a",
+    "6333bdeff3af7daf",
+    "6c5c3320407a27f2",
+    "943c8c456fd69320",
+    "a954539828e80765",
+    "b13bcb0139646df3",
+    "b3f12982bf6ffe1e",
+    "bcc1ffd49980be35",
+    "c9636e5a6210769c",
+    "ce0784803994d1c0",
+    "d309367b8e43c343",
+    "d5ae5d7f6f558830",
+    "db52de79e69277db",
+    "dc550519e3d464ff",
+    "e1cc548ff19e4faf",
+    "e6aaf30f797ba807"
+  ],
+  "available": [
+    "0046a44fd288f381",
+    "034ad465b19a7a53",
+    "066314399fdf4948",
+    "06d751151afacda5",
+    "0a70f508006a2738",
+    "0a78200342443aa6",
+    "0d7979d212f7132b",
+    "0e72a6694da18fa2",
+    "0eb277a68b837034",
+    "0eb58dda6e54301b",
+    "0f29f35ca390bd63",
+    "10857b42bde89ca6",
+    "115e9a3e2c4db361",
+    "116eb3f31adc11e4",
+    "11bc59d25f290afd",
+    "120869a19ac854b2",
+    "126df49ce6d6fdcb",
+    "137743f685a0d098",
+    "13f57d031ec99d33",
+    "143c0d280c35e4e8",
+    "155b84ced045705f",
+    "15f5c8b496a48878",
+    "17090aa4ef6a809a",
+    "179cde44650d5692",
+    "18601f6b4149112a",
+    "187d08f81ce05452",
+    "19f44b2049744f5f",
+    "1a2fc0b83b31f02e",
+    "1b02358ea0d6b32e",
+    "1b3deba3b89ba0d4",
+    "1b7ebb5d85482c00",
+    "1ce6c186296771bc",
+    "1dc6b6ef3948f9b3",
+    "1dea0e22ca558ea6",
+    "1e5813d132643598",
+    "1e7908b499f49b00",
+    "1f979f12b4799c27",
+    "20cf54b6c9e4c4d6",
+    "21f2f28c84b9aa24",
+    "223b5048fc077037",
+    "2256aacf0c62928c",
+    "22afc55b45bbd9c5",
+    "22d721ae0766003c",
+    "23a70968692c55e7",
+    "245aedf02646503b",
+    "288bb2eaa62e2870",
+    "2a8ab52b042c737d",
+    "2c766666d3fa677b",
+    "2d0e7735e68a2ff4",
+    "2e61ef872e67d6f8",
+    "2ebfdafff8062197",
+    "2fb074d7300ed2b9",
+    "3086fa16e9517b30",
+    "3106b8babc94a814",
+    "32ba07de0e304556",
+    "34b7fdc575b570ae",
+    "34edf85257dc5522",
+    "3675dc45d521c2fb",
+    "36c0ac1a011d415e",
+    "370c83c2064aaa86",
+    "37a9941cc86d1f12",
+    "384bec3c50863281",
+    "38940f5a237bb701",
+    "3bc634e070cc1658",
+    "3c2568002ddf1ba1",
+    "3d2c23378f25e361",
+    "3edec863affbbf5e",
+    "410b1fcf1e64a3b6",
+    "42606728f7c81d1e",
+    "432bfa1217ae91e4",
+    "444c18fbbdfdb80a",
+    "44a7566b064d656f",
+    "44d8843a78187045",
+    "47bff80a84ee5f8d",
+    "4904525bca9c30b1",
+    "49be52d8f751c20e",
+    "4b231e2bfb86a93f",
+    "4bf7388fa5ca0e10",
+    "4c04859a2f0b5e17",
+    "4c62f72b9a6874f2",
+    "4fadba829aa2550c",
+    "5039ffb89ca9c654",
+    "503ea15f8575534a",
+    "5090667f700d5840",
+    "5729460f30925db5",
+    "579c0d6bb696c72c",
+    "57ad3a67cb2437f5",
+    "57c5d75de0462897",
+    "584ffbd739b6af78",
+    "5895f3786e2498bf",
+    "5937652a52739540",
+    "5947c93b8ce18c8b",
+    "5afe7fd843c2cc5c",
+    "5baedc84dadc5fe3",
+    "5c86fcd4f0dc9bcf",
+    "5d9aec73617db2cf",
+    "5e8701f844f031f7",
+    "5e87da05dbd978aa",
+    "5f839fe1277ecaea",
+    "5ffe5075a02f3b65",
+    "6085f2ba0de12bb8",
+    "611881cd4ca49a68",
+    "61f618ea8d81b707",
+    "6250248a9386318e",
+    "625d6d7466fcfe1f",
+    "626ea40f39ddc846",
+    "63f07e56279b6ed9",
+    "64314ec0d6943148",
+    "653916db2506f37d",
+    "658b595ae0d814ae",
+    "6697746621cf1f08",
+    "66fec254590748d6",
+    "67f7469b562cf835",
+    "6a28e59362c2609c",
+    "6cbb62ac3ee0eae3",
+    "6e263b9dee409ad6",
+    "6ef9a60cba787a89",
+    "6f6720473ef1ffd9",
+    "6f8f2395ee7bab74",
+    "6fc4c83fe55e2741",
+    "7279bedad713ec2c",
+    "7425f31cf1b04d9d",
+    "75e3638a2fbaadd0",
+    "7600ea123c24e423",
+    "779ade0e9de3eadf",
+    "77aeed7846e8a794",
+    "77e3bcb99c90b7a7",
+    "794b319e55ad3b79",
+    "7c2385de21bba384",
+    "7c9816b1906819a1",
+    "7cb000f499565a4f",
+    "7d5a0eaee09f551e",
+    "7dec9f03d6c17f34",
+    "7eb523233893df16",
+    "7f089c9fd8c45f90",
+    "802b71a22e8bea7a",
+    "807fe9db71f34d29",
+    "80bc473acf36988b",
+    "829555d86adb1ac4",
+    "8298db4c6b0d3872",
+    "87e1d58d9c7aece9",
+    "88b7b3f8ba28914a",
+    "89c009b294282172",
+    "89db05e3521e1bee",
+    "8a9c183cdd88acea",
+    "8adc3c2fc3845014",
+    "8ae45f09f0fc2b5a",
+    "8b276a27e93d9514",
+    "8dbb85a082adce33",
+    "8f4c4a955d87a472",
+    "8fd90dd772f4b4ed",
+    "918aa398fd1b9a33",
+    "91a7270a752e65fc",
+    "92cd48bf43b05ffd",
+    "93526593644adfd4",
+    "9526645897079cb5",
+    "954a97b173036d57",
+    "959f1adc9560837d",
+    "96afa3f7de0675cb",
+    "97229f79ba2162fa",
+    "97d03c8609e0c6d9",
+    "97eb48852ff4b426",
+    "98c911cf794d93b0",
+    "98cd587e0d8f7bcf",
+    "99336c68810b8195",
+    "9b96b0dab55e9751",
+    "9c578d7bfcbb28f3",
+    "9cd350aec082aecb",
+    "9d7208ae342a9ec9",
+    "9e57fdc50921dad1",
+    "9eb6e988877836b5",
+    "9fd6b3b8acb0b51f",
+    "a03d61aa57a435b4",
+    "a1a0cb0dd63ab260",
+    "a2a751a14308a821",
+    "a31ecaff76808591",
+    "a39f708704e8128b",
+    "a4414b09372e2753",
+    "a51738a555650ee3",
+    "a82cae4cd8452a63",
+    "a98c3a616ad03b92",
+    "a9c0194a775b87af",
+    "aa28b2212f55f070",
+    "aa86b016543f73d5",
+    "aac301bedd092d69",
+    "aed63b3c98881c2d",
+    "b2ce4c388a00c19a",
+    "b3f8578bf9d00a33",
+    "b4d01bc2d9369af3",
+    "b52b1e2dfa4f9f69",
+    "b5588087845b3f6d",
+    "b593268eec9ad9fc",
+    "b5da30026bc1f05e",
+    "b628c28f7b9f7d5e",
+    "b66cbe2549213d46",
+    "b6d1f381baa2c511",
+    "b821d95fd990cc09",
+    "b872e7528aa4998e",
+    "b891243558592f3a",
+    "b9bdf9c96ab06ab5",
+    "bc93080f574d5c41",
+    "bd2f84ba7ece5117",
+    "bdc305afefcc4563",
+    "be235af353644343",
+    "be5536d42f9019a1",
+    "befc7dd4eb0a795a",
+    "c08cdde3c497556b",
+    "c09ca210ac985d62",
+    "c12d83c367fac20b",
+    "c407897963264a81",
+    "c448e54745a28a6b",
+    "c6e4a51fa89bae1c",
+    "c7f492b60742b049",
+    "c9e3e10ac88662d8",
+    "caa67e9c8f2a3411",
+    "cae7dbe27946a2af",
+    "cb183453c503eb5f",
+    "cb7a8589cdcdaf1b",
+    "cbf746abdf472263",
+    "cde915c3ee688eba",
+    "cf63f9fc20c84ee1",
+    "cfafc81e6ffb84e0",
+    "d097653bffc1eeaf",
+    "d18f3219b63000a4",
+    "d19862aacde1a868",
+    "d2f4d43211d6610d",
+    "d30ffdc71eeeff3e",
+    "d317a538921c256c",
+    "d349ff182e944388",
+    "d3c7181284cd5a91",
+    "d42157c2d954f701",
+    "d6a7a84f19480a71",
+    "d719afacb9e7e179",
+    "d80003a2c9a0379a",
+    "d8636fe8874155df",
+    "d912daa4232146f5",
+    "db02f2efc63d5ac0",
+    "db8f89a0a2f2d58d",
+    "dbf8feb8ff3c586c",
+    "dcd7d0a0d33b650b",
+    "dcd8d638be0bac20",
+    "dda3bf79344ca9bd",
+    "de3146da151831eb",
+    "dec1363051dd56c1",
+    "df1abf2588640721",
+    "df6aa423a7c827da",
+    "e0f06a6f5e91ee22",
+    "e12edd116e51d024",
+    "e14c5d03218aa351",
+    "e19a520dbda159ce",
+    "e39729713db35b2f",
+    "e3e839f2b48a4aeb",
+    "e444f09142f1b026",
+    "e4e9b3390d79712c",
+    "e620fa6137da28ed",
+    "e802ea3e2669516e",
+    "e89c54014102c0f1",
+    "e9378b3fd3e1b018",
+    "ee94516d081bd854",
+    "ee9c4b720ac3f1a7",
+    "f3a1a15f4f3d9582",
+    "f5d0a2d6d8ab2e99",
+    "f74032f3841bd6c9",
+    "f7e064a10eb25400",
+    "f7fb81a755fb65e3",
+    "f8f9eddb729aa139",
+    "f97fb6df849f3262",
+    "f98f2ade07228377",
+    "f9dda6d906aa109d",
+    "fb64a409cb2fe1be",
+    "fb8ad58f68e2c56a",
+    "fbe57d51aa740741",
+    "fe54d3ed6e815d0e",
+    "fefa0aaa2e1496d5"
+  ],
+  "domestic": {
+    "0ec65fd49480b660": {
+      "checked": 1798714940,
+      "marker": "3ceca18e20628089",
+      "height": 1080,
+      "ms": 5269,
+      "cc": [],
+      "key": "vinhlong2hd",
+      "observed_by": "independent",
+      "prior_marker": "1b598625d8a65ad9",
+      "prior_checked": 1798705816
+    },
+    "17045c5e0f5b6f3b": {
+      "checked": 1798714954,
+      "marker": "202f237940c2504a",
+      "height": 1080,
+      "ms": 6188,
+      "cc": [],
+      "key": "cantho3",
+      "observed_by": "independent",
+      "prior_marker": "cf8f7a14f9c6b83e",
+      "prior_checked": 1798714873
+    },
+    "17ca147701d25dcf": {
+      "checked": 1798714940,
+      "marker": "f23fe30c3d87449d",
+      "height": 1080,
+      "ms": 5227,
+      "cc": [],
+      "key": "vinhlong1hd",
+      "observed_by": "independent",
+      "prior_marker": "22454343039e367d",
+      "prior_checked": 1798705817
+    },
+    "266e9e50e64b7fc7": {
+      "checked": 1798714935,
+      "marker": "89ddb0453ffaf0c5",
+      "height": 720,
+      "ms": 5978,
+      "cc": [],
+      "key": "htv2hd",
+      "observed_by": "independent",
+      "prior_marker": "c95a491ae657e518",
+      "prior_checked": 1798705804
+    },
+    "47e4d938fc13130c": {
+      "checked": 1798714938,
+      "marker": "38573870269d5a68",
+      "height": 1080,
+      "ms": 5316,
+      "cc": [],
+      "key": "htvcgiadinhhd",
+      "observed_by": "independent",
+      "prior_marker": "a5b9146faff52e26",
+      "prior_checked": 1798705812
+    },
+    "59fc08401de3bbc2": {
+      "checked": 1798714935,
+      "marker": "fd6701c84cf2d0e2",
+      "height": 1080,
+      "ms": 6465,
+      "cc": [],
+      "key": "vtv2hd",
+      "observed_by": "independent",
+      "prior_marker": "73bc8d33bf7a1628",
+      "prior_checked": 1798705804
+    },
+    "5b8c13ca634898bf": {
+      "checked": 1798714939,
+      "marker": "49b75950cfcce599",
+      "height": 1080,
+      "ms": 6589,
+      "cc": [],
+      "key": "htv5",
+      "observed_by": "independent",
+      "prior_marker": "23cac83ca8ed348e",
+      "prior_checked": 1798714858
+    },
+    "6fc9ac3ad4c25160": {
+      "checked": 1798714939,
+      "marker": "e68e57f03facd910",
+      "height": 1080,
+      "ms": 5001,
+      "cc": [],
+      "key": "htvcplushd",
+      "observed_by": "independent",
+      "prior_marker": "1b779a870cb3e802",
+      "prior_checked": 1798714858
+    },
+    "77868b76d3ed23d1": {
+      "checked": 1798714948,
+      "marker": "e03d5e56d1cf7f70",
+      "height": 1080,
+      "ms": 4966,
+      "cc": [],
+      "key": "lamdong2",
+      "observed_by": "independent",
+      "prior_marker": "15d19f1f88fd941b",
+      "prior_checked": 1798705817
+    },
+    "94d6ebbb83aaf8b3": {
+      "checked": 1798714936,
+      "marker": "d3bb7f62cfa09a87",
+      "height": 720,
+      "ms": 7269,
+      "cc": [],
+      "key": "htv4",
+      "observed_by": "independent",
+      "prior_marker": "4471e207a04b650b",
+      "prior_checked": 1798705810
+    },
+    "9dc42205b240319f": {
+      "checked": 1798714935,
+      "marker": "f2be2a7e9834e369",
+      "height": 720,
+      "ms": 6270,
+      "cc": [],
+      "key": "htv1",
+      "observed_by": "independent",
+      "prior_marker": "83399b47d2c7b6ab",
+      "prior_checked": 1798705804
+    },
+    "ab701468e93ef1df": {
+      "checked": 1798714935,
+      "marker": "ad8b3fbcbf07191f",
+      "height": 720,
+      "ms": 6363,
+      "cc": [],
+      "key": "htv3",
+      "observed_by": "independent",
+      "prior_marker": "b034fd3b7a7c1f02",
+      "prior_checked": 1798705804
+    },
+    "bf0faedac06e6e65": {
+      "checked": 1798714939,
+      "marker": "2bbe41b813bb5be2",
+      "height": 1080,
+      "ms": 4122,
+      "cc": [],
+      "key": "htvcphunuhd",
+      "observed_by": "independent",
+      "prior_marker": "719583102fe7d4c9",
+      "prior_checked": 1798705812
+    },
+    "cc0e06e46050efc6": {
+      "checked": 1798714935,
+      "marker": "2a64b4abcd04b298",
+      "height": 1080,
+      "ms": 6390,
+      "cc": [],
+      "key": "vtv3hd",
+      "observed_by": "independent",
+      "prior_marker": "60118783c0d8ebae",
+      "prior_checked": 1798705804
+    },
+    "d1bbaf84e5c98eec": {
+      "checked": 1798714939,
+      "marker": "2afd3180b6b70691",
+      "height": 1080,
+      "ms": 5087,
+      "cc": [],
+      "key": "htvcdulichhd",
+      "observed_by": "independent",
+      "prior_marker": "0155926ab291a448",
+      "prior_checked": 1798714858
+    },
+    "dd2bc7db641d329c": {
+      "checked": 1798714938,
+      "marker": "e64fc22a3baf7c90",
+      "height": 1080,
+      "ms": 4823,
+      "cc": [],
+      "key": "htvcthuanviet",
+      "observed_by": "independent",
+      "prior_marker": "39d670ec274f1321",
+      "prior_checked": 1798714858
+    },
+    "e47c4a29834b0e9a": {
+      "checked": 1798714938,
+      "marker": "90ca7383558108cc",
+      "height": 1080,
+      "ms": 4999,
+      "cc": [],
+      "key": "htvcphimhd",
+      "observed_by": "independent",
+      "prior_marker": "08406087c7bc4525",
+      "prior_checked": 1798705809
+    },
+    "f0d5271222200e58": {
+      "checked": 1798714934,
+      "marker": "26d682b0f2b7958a",
+      "height": 1080,
+      "ms": 5582,
+      "cc": [],
+      "key": "htv7hd",
+      "observed_by": "independent",
+      "prior_marker": "a9c87ef09b2b0dd5",
+      "prior_checked": 1798705809
+    },
+    "fed5fecc09926081": {
+      "checked": 1798714937,
+      "marker": "a5097847b815e67f",
+      "height": 1080,
+      "ms": 6101,
+      "cc": [],
+      "key": "htvthethaohd",
+      "observed_by": "independent",
+      "prior_marker": "518171bfe4941ebf",
+      "prior_checked": 1798705809
+    }
+  }
+}

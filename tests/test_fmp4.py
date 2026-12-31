@@ -42,6 +42,7 @@ class FragmentTests(unittest.TestCase):
         def load(url,sample=False):
             if not sample:
                 return url, master if url==root else media
+            return b"video sample"
         read.side_effect=load
         result=app.inspect_stream(root)
         self.assertEqual(result['height'],1080)

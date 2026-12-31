@@ -23,12 +23,13 @@ class ReliabilityTests(unittest.TestCase):
         self.assertTrue(all(not link for link,state in result.values()))
         self.assertEqual(probe.call_count,3*sum(len(app.CONFIG[k]['urls']) for k in keys))
 
+    @patch('update.time.sleep')
     @patch('update.time.time',return_value=1000000)
     @patch('update.inspect_stream')
-    def test_sliding_window_and_backups(self,probe,clock):
+    def test_sliding_window_and_backups(self,probe,clock,sleep):
         urls=app.CONFIG['vtv1hd']['urls']
         bad,good=urls[:2]
-        probe.side_effect=lambda url,last:dict(ms=400 if url==bad else 700,marker='moving',height=1080)
+        probe.side_effect=lambda url,last:dict(ms=400 if url==bad else 700,marker=last+'m',video=last+'v',height=1080)
         prev={'history':{app.fingerprint(bad):{'samples':[[999999-i,0,0,0] for i in range(10)]},
               app.fingerprint(good):{'samples':[[1,0,0,0],[950000,1,300,1080]]}}}
         picked,state=app.select('vtv1hd',bad,prev,[])
@@ -42,10 +43,10 @@ class ReliabilityTests(unittest.TestCase):
     def test_reuse_verified_alternative_after_catalogue_disappears(self,check,sleep):
         a=app.CONFIG['htv5']['urls'][0]
         b=a.replace('playlist.m3u8','alternate.m3u8')
-        check.side_effect=lambda u,last:dict(height=1080,ms=400,marker='live')
+        check.side_effect=lambda u,last:dict(height=1080,ms=400,marker=last+'m',video=last+'v')
         picked,state=app.select('htv5',a,{},[b])
         self.assertEqual(picked,a)
-        check.side_effect=lambda u,last:dict(height=720,ms=500,marker='live2') if u==b else None
+        check.side_effect=lambda u,last:dict(height=720,ms=500,marker=last+'m2',video=last+'v2') if u==b else None
         picked,state=app.select('htv5',a,state,[])
         self.assertEqual(picked,b)
         self.assertNotIn(a,state['backups'])

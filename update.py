@@ -18,6 +18,9 @@ import xml.etree.ElementTree as ET
 TZ = timezone(timedelta(hours=7))
 HERE = Path(__file__).resolve().parent
 CONFIG = json.loads((HERE / 'channels.json').read_text(encoding='utf-8'))
+VN_CHECKS = json.loads((HERE / 'vn_checks.json').read_text(encoding='utf-8'))
+VN_PROOF_TTL = 24 * 3600
+GEO_RESTRICTED = set()
 EPG_URL = 'https://raw.githubusercontent.com/khanhvt50/tv/main/epg.xml'
 GUIDES = ['https://epg.io.vn/epg.xml.gz', 'https://lichphatsong.io.vn/epg.xml']
 FEEDS = ['https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u',
@@ -164,7 +167,7 @@ def check_mp4_track(base,body,kind):
         raise ValueError('Thiếu phân đoạn fMP4')
     init,segment=segments[-2]
     read_hls(urljoin(base,init),sample=kind+'-init')
-    read_hls(urljoin(base,segment),sample='fragment')
+    return read_hls(urljoin(base,segment),sample='fragment')
 
 
 def height_from_sps(data):
@@ -250,7 +253,7 @@ def inspect_stream(url, last=''):
             if marker == last:
                 raise ValueError('Luồng không tiến')
             if '#EXT-X-MAP:' in body:
-                check_mp4_track(base,body,'video')
+                sample=check_mp4_track(base,body,'video')
                 if audio:
                     audio_base,audio_body=read_hls(audio)
                     check_mp4_track(audio_base,audio_body,'audio')
@@ -258,7 +261,8 @@ def inspect_stream(url, last=''):
             else:
                 sample = read_hls(urljoin(base, items[-2]), sample=True)
                 height=height_from_sps(sample) or declared
-            return {'marker':marker, 'height':height, 'cc': sorted(captions),
+            return {'marker':marker, 'video':hashlib.sha256(sample).hexdigest()[:16],
+                    'height':height, 'cc': sorted(captions),
                     'ms':round(1000*(time.monotonic()-started)), 'failures':0}
         if '#EXT-X-STREAM-INF:' not in body or not items:
             break
@@ -384,6 +388,8 @@ def find_replacements(found):
         for attrs,info,url in items:
             if 'http-referrer' in info or 'http-user-agent' in info or 'drm' in url.lower():
                 continue
+            if 'geo-blocked' in info.lower():
+                GEO_RESTRICTED.add(fingerprint(url))
             key=attrs.get('tvg-id','')
             if not key or key=='MovieSphereGold.us@WFXT':
                 continue
@@ -526,7 +532,31 @@ def failure_kind(codes):
     return 'unconfirmed'
 
 
+def excluded_in_vn(key,url):
+    # Match the exact endpoint, never ban a whole channel or CDN.
+    sid=fingerprint(url)
+    if sid in VN_CHECKS['excluded']:
+        return True
+    return (CONFIG[key].get('international') and sid in GEO_RESTRICTED
+            and sid not in VN_CHECKS['available'])
+
+
+def local_proof(key,url,now):
+    # A GitHub refusal alone is inconclusive. A successful old Actions run
+    # cannot prove current reception in Vietnam.
+    verified=VN_CHECKS['domestic'].get(fingerprint(url))
+    if (not verified or verified.get('key')!=key or CONFIG[key].get('international')
+            or verified.get('observed_by')!='independent'
+            or not 0<=now-verified.get('checked',0)<now-verified.get('prior_checked',0)<=VN_PROOF_TTL
+            or not verified.get('prior_marker') or not verified.get('marker')
+            or (verified.get('video') and verified.get('prior_video')==verified['video'])
+            or verified['prior_marker']==verified['marker']):
+        return None
+    return verified
+
+
 def can_retain(key,url,record):
+    # Also used by guard.py when reading older, already published snapshots.
     proof=record.get('verified',{})
     if (record.get('outcome')!='access_denied' or record.get('url')!=url
             or record.get('error') not in DENIED or not proof.get('checked')
@@ -548,14 +578,16 @@ def probe_channels(keys, old, state, discovered):
         prev=state.get(k,{})
         hist={sid:dict(r, samples=[s for s in r['samples'] if now-WINDOW<s[0]<=now])
               for sid,r in prev.get('history',{}).items()}
-        hist={sid:r for sid,r in hist.items() if r['samples'] or r.get('verified')}
+        hist={sid:r for sid,r in hist.items() if sid not in VN_CHECKS['excluded']
+              and (r['samples'] or r.get('verified'))}
         records[k]=hist
         # Recheck a previously working backup even when its catalogue is unavailable.
         options=[old.get(k,'')]+prev.get('backups',[])+CONFIG[k]['urls']+discovered.get(k,[])
         options.extend(r['url'] for r in hist.values() if r.get('url'))
-        candidates[k]=[u for u in dict.fromkeys(options) if u and allowed(u,True)]
+        candidates[k]=[u for u in dict.fromkeys(options) if u and allowed(u,True) and not excluded_in_vn(k,u)]
 
     errors=defaultdict(list)
+    first={}
     def check(item):
         k,url=item
         sid=fingerprint(url)
@@ -563,10 +595,14 @@ def probe_channels(keys, old, state, discovered):
         marker=records[k].get(sid,{}).get('marker','')
         if not marker and (sid==prev.get('source') or ('source' not in prev and old.get(k)==url)):
             marker=prev.get('marker','')
+        prior=first.get(item)
+        if prior:
+            marker=prior['marker']
         try:
             result=inspect_stream(url,marker)
-            if result:
-                return result
+            if result and result.get('marker') and result['marker']!=marker and result.get('video'):
+                if not prior or result['video']!=prior['video']:
+                    return result
             code='invalid'
         except subprocess.CalledProcessError as exc:
             match=re.search(rb'\b([45][0-9]{2})\b',exc.stderr or b'')
@@ -587,10 +623,22 @@ def probe_channels(keys, old, state, discovered):
             if attempt>1:
                 time.sleep(RETRY_DELAY)
             for (k,url),result in zip(todo,pool.map(check,todo)):
-                if result:
-                    live[k][url]=(attempt,result)
-            # Try another round before removal or abandoning the active URL.
-            todo=[(k,u) for k,u in todo if not live[k] or (u==old.get(k) and u not in live[k])]
+                if not result:
+                    continue
+                if (k,url) not in first:
+                    first[k,url]=result
+                    continue
+                prior=first[k,url]
+                result['prior_marker']=prior['marker']
+                result['prior_video']=prior['video']
+                result['ms']=round((prior['ms']+result['ms'])/2)
+                # Preserve the existing history scale: 1 means no retries.
+                live[k][url]=(attempt-1,result)
+            # Open the original URL again, not the transient CDN redirect.
+            # Two distinct video samples on the same link are required.
+            todo=[(k,u) for k,u in todo if not live[k] or
+                  (u not in live[k] and local_proof(k,u,now)
+                   and all(fingerprint(link) in VN_CHECKS.get('unstable',[]) for link in live[k]))]
 
     results={}
     for k in keys:
@@ -607,7 +655,8 @@ def probe_channels(keys, old, state, discovered):
             if attempt:
                 record.pop('error',None)
                 record.update(url=url,marker=r.get('marker',''),outcome='live')
-                record['verified']=dict(checked=now,observed_by='actions',marker=record['marker'],
+                record['verified']=dict(checked=now,observed_by='actions',marker=r['marker'],
+                                        prior_marker=r['prior_marker'],video=r['video'],prior_video=r['prior_video'],
                                         height=r['height'],ms=r['ms'],cc=r.get('cc',[]))
                 choices.append((rank(r,old.get(k)==url,record['samples']),url,r))
             else:
@@ -615,14 +664,17 @@ def probe_channels(keys, old, state, discovered):
                 outcome=failure_kind(codes)
                 outcomes.add(outcome)
                 record.update(outcome=outcome,error=codes[-1] if codes else 'invalid')
-                if outcome in ('gone','invalid'):
-                    record.pop('verified',None)
-                if can_retain(k,url,record):
-                    proof=record['verified']
+                record.pop('verified',None)
+                proof=local_proof(k,url,now) if outcome=='access_denied' else None
+                if proof and record.get('revoked_at',0)<proof['checked']:
+                    record.update(url=url,marker=proof['marker'],verified=proof)
                     retained.append((rank(proof,old.get(k)==url),url,proof))
-                elif not record.get('verified') and not any(s[1] for s in record['samples']):
-                    record.pop('url',None)
-        if not choices and retained:
+                else:
+                    if outcome in ('gone','invalid'):
+                        record['revoked_at']=now
+                    if not any(s[1] for s in record['samples']):
+                        record.pop('url',None)
+        if retained and (not choices or all(fingerprint(u) in VN_CHECKS.get('unstable',[]) for _,u,_ in choices)):
             _,url,proof=max(retained,key=lambda x:x[0])
             sid=fingerprint(url)
             results[k]=(url,dict(source=sid,marker=proof['marker'],height=proof['height'],
@@ -637,6 +689,8 @@ def probe_channels(keys, old, state, discovered):
                               'gone' if outcomes=={'gone'} else 'unavailable')
             if old.get(k):
                 failed['source']=fingerprint(old[k])
+                if failed['source'] in VN_CHECKS['excluded']:
+                    failed['access']='excluded_vn'
             results[k]=('',dict(failed,history=hist,backups=[],failures=prev.get('failures',0)+1))
             continue
         choices.sort(key=lambda x:x[0],reverse=True)
@@ -670,7 +724,7 @@ def refresh_streams(old, state, discovered):
     if not current:
         raise RuntimeError('Không đọc được video từ bất kỳ nguồn nào')
     retained=[k for k in current if status[k].get('access')=='retained']
-    print('Giữ nguồn đã xác minh bị từ chối truy cập',len(retained),', '.join(retained))
+    print('Đã kiểm tra tại Việt Nam trong 24 giờ qua',len(retained),', '.join(retained))
     print('Đọc được video',len(current)-len(retained),'• đã gỡ',len(set(old)-set(current)),
           '• nguồn dự phòng dùng được',sum(len(status[k]['backups']) for k in current))
     for k,url in current.items():
@@ -1059,7 +1113,7 @@ def produce(streams, state, extras, now, english, refs, catalogue):
         print('::warning::Chưa có lịch mới cho ' + ', '.join(missing))
     print('Tổng số kênh',len(streams)+len(requested))
     retained=[k for k in [*streams,*requested] if state[k].get('access')=='retained']
-    report = {'channels':state,'retained':retained,'published':count,'logo_cache':cache,'updated':now.isoformat(),'missing_epg':missing,'generic_logo':generic,
+    report = {'verification':'two_samples','channels':state,'retained':retained,'published':count,'logo_cache':cache,'updated':now.isoformat(),'missing_epg':missing,'generic_logo':generic,
               'discovered':{k:c for k,c in CONFIG.items() if c.get('auto') and (k in streams or k in english or any(s[1] for r in state[k]['history'].values() for s in r['samples']))}}
     files = {'listtv.m3u':full.encode(),'epg.xml':guide,
              'status.json':(json.dumps(report,ensure_ascii=False,separators=(',',':'))+'\n').encode()}

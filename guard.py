@@ -32,6 +32,24 @@ def read_snapshot(directory):
         rec=state['channels'][key]
         if rec.get('failures') or rec.get('source')!=update.fingerprint(url) or not rec.get('marker'):
             raise ValueError('Thiếu kết quả kiểm tra video')
+        if state.get('verification')=='two_samples':
+            item=rec['history'][rec['source']]
+            proof=item.get('verified',{})
+            if (item.get('url')!=url or item.get('marker')!=rec['marker']
+                    or proof.get('marker')!=rec['marker'] or not proof.get('prior_marker')
+                    or proof['marker']==proof['prior_marker']):
+                raise ValueError('Thiếu hai mẫu video khác nhau')
+            if rec.get('access')=='live':
+                if (item.get('outcome')!='live' or not item['samples'][-1][1]
+                        or not proof.get('video') or not proof.get('prior_video')
+                        or proof['prior_video']==proof['video']
+                        or proof.get('observed_by')!='actions' or proof['checked']!=item['samples'][-1][0]):
+                    raise ValueError('Thiếu kết quả phát từ lần chạy này')
+            elif (rec.get('access')!='retained' or proof.get('observed_by')!='independent'
+                  or proof.get('key')!=key
+                  or not item['samples'][-1][0]-update.VN_PROOF_TTL<=proof.get('prior_checked',0)
+                  <proof['checked']<=item['samples'][-1][0]):
+                raise ValueError('Kết quả kiểm tra tại Việt Nam đã hết hạn')
         if rec.get('access')=='retained':
             evidence=rec['history'][rec['source']]
             if ('tvg-chno' not in attrs or not update.can_retain(key,url,evidence)
@@ -68,7 +86,8 @@ def read_snapshot(directory):
 
 def guard_groups(old, current, status):
     for label,before in old.items():
-        missing=before-current[label]
+        # A deliberate removal of a URL already rejected in Vietnam isn't a runner outage.
+        missing={k for k in before-current[label] if status.get(k,{}).get('access')!='excluded_vn'}
         denied=sum(bool(status.get(k,{}).get('denied')) for k in missing)
         if len(missing)>=4 and (len(missing)*4>=len(before) or denied*6>=len(before)):
             raise RuntimeError(f'{label} thiếu {len(missing)}/{len(before)} kênh, {denied} bị từ chối truy cập')
@@ -162,7 +181,8 @@ if __name__=='__main__':
                 out.write('### Truyền hình trực tuyến\n')
                 out.write('Đã kiểm tra và cập nhật.\n' if ok else 'Đang giữ bản tốt gần nhất do lỗi diện rộng.\n')
                 retained=report.get('retained',[])
-                out.write(f"\n{len(retained)} kênh được giữ theo kết quả trước vì máy chủ từ chối truy cập.\n")
+                if ok:
+                    out.write(f"\n{len(retained)} kênh đã xác nhận bằng hai mẫu tại Việt Nam trong 24 giờ qua.\n")
                 out.write(f"\n{report.get('published',len(list(update.entries((ROOT/'listtv.m3u').read_text()))))} kênh, "
                           f"{len(report.get('generic_logo',[]))} kênh dùng biểu tượng TV.\n")
     else:

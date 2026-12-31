@@ -38,12 +38,12 @@ class RefreshTests(unittest.TestCase):
         def score(url,last):
             if url==main:
                 raise ValueError('down')
-            return dict(ms=1500 if url==backup else 1900, height=720 if url==backup else 1080,failures=0)
+            return dict(marker=last+"a",video=last+"b",ms=1500 if url==backup else 1900, height=720 if url==backup else 1080,failures=0)
         check.side_effect=score
         pick,_=app.select('vtv1hd',main,{},[main,backup])
         self.assertEqual(pick,alt)
-        self.assertEqual(check.call_count,2+len(app.CONFIG['vtv1hd']['urls']))
-        check.side_effect=lambda url,last:dict(ms=300 if url==backup else 3000,height=1080)
+        self.assertEqual(check.call_count,2*len(app.CONFIG['vtv1hd']['urls']))
+        check.side_effect=lambda url,last:dict(marker=last+'a',video=last+'b',ms=300 if url==backup else 3000,height=1080)
         self.assertEqual(app.select('vtv1hd',main,{},[])[0],backup)
 
     @patch('update.inspect_stream',side_effect=ValueError('down'))
@@ -54,8 +54,7 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(pick,'')
         self.assertEqual(check.call_count,3*len(app.CONFIG['vtv1hd']['urls']))
         self.assertNotIn('height',prev)
-        check.side_effect=None
-        check.return_value=dict(height=1080,ms=500,failures=0)
+        check.side_effect=lambda u,last:dict(height=1080,ms=500,marker=last+'a',video=last+'b')
         self.assertEqual(app.select('vtv1hd','',prev,[])[0],url)
 
     @patch('builtins.print')
@@ -69,7 +68,8 @@ class RefreshTests(unittest.TestCase):
     @patch('update.inspect_stream')
     def test_same_run_retry_and_frozen_marker(self, check, sleep):
         url=app.CONFIG['htv5']['urls'][0]
-        check.side_effect=[ValueError('down'),dict(height=720,ms=200,failures=0)]
+        check.side_effect=[ValueError('down'),dict(height=720,ms=200,marker='a',video='1'),
+                           dict(height=720,ms=220,marker='b',video='2')]
         self.assertEqual(app.select('htv5',url,{},[])[0],url)
         check.side_effect=ValueError('stale')
         _,state=app.select('htv5',url,{'marker':'abc'},[])
@@ -94,6 +94,7 @@ class RefreshTests(unittest.TestCase):
             with patch('update.inspect_stream',side_effect=ValueError('no video')),patch('update.time.sleep'):
                 self.assertFalse(app.select(key,app.CONFIG[key]['urls'][0],{},[])[0])
 
+    @patch.dict(app.VN_CHECKS,domestic={})
     @patch('update.time.sleep')
     @patch('update.inspect_stream',side_effect=app.subprocess.CalledProcessError(22,['curl'],stderr=b'error: 403'))
     def test_no_unverified_stream_when_forbidden(self,check,sleep):
