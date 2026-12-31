@@ -10,6 +10,7 @@ on:
     paths:
       - 'update.py'
       - 'logos.py'
+      - 'guard.py'
       - 'tv.png'
       - 'channels.json'
       - 'international.json'
@@ -27,20 +28,29 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
           ref: main
+          fetch-depth: 12
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Chuẩn bị bộ xử lý logo
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: Pillow==12.2.0 CairoSVG==2.8.2
       - name: Kiểm thử và lấy dữ liệu
         run: |
+          python3 guard.py prepare
           python3 -m unittest discover -s tests
-          python3 update.py
+          python3 guard.py refresh
       - name: Lưu kết quả nếu có thay đổi
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- listtv.m3u epg.xml status.json
+          if [ -d logos ]; then git add -- logos/; fi
           if ! git diff --cached --quiet; then
             git commit -m "Cập nhật kênh và lịch phát sóng"
             git push origin HEAD:main

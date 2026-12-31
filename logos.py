@@ -2,6 +2,9 @@
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 import json
+import hashlib
+import io
+from PIL import Image
 import re
 import subprocess
 from urllib.parse import urlsplit
@@ -39,27 +42,51 @@ def image_header(data):
             or re.match(rb'\s*(?:<\?xml[^>]*>\s*)?(?:<!--.*?-->\s*)*<svg[\s>]',data,re.S) is not None)
 
 
-def valid_image(url):
-    # Read a bounded prefix, including when a server ignores Range.
+LOCAL = DEFAULT.rsplit('/',1)[0] + '/logos/'
+CACHE_SECONDS = 7*86400
+
+
+def path_for(key):
+    # No part of an external channel ID is used as a filesystem path.
+    return hashlib.sha256(key.encode()).hexdigest()[:24]+'.png'
+
+
+def download_image(url):
     for _ in range(3):
-        if not trusted(url):
-            return False
-        cmd=['curl','-qgsS','--proto','=https','--connect-timeout','4','--max-time','8',
-             '--fail','--max-filesize','12000000','-r','0-4095','-w','\n%{response_code}\n%{redirect_url}',url]
-        try:
-            with subprocess.Popen(cmd,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as proc:
-                data=proc.stdout.read(4096)
-                proc.stdout.close()
-                proc.wait(timeout=10)
-            if image_header(data):
-                return True
-            parts=data.rsplit(b'\n',2)
-            if len(parts)!=3 or not parts[1].startswith(b'3') or not parts[2]:
-                return False
-            url=parts[2].decode()
-        except (OSError,ValueError,subprocess.SubprocessError):
-            return False
-    return False
+        if not trusted(url) or url.startswith(LOCAL):
+            break
+        cmd=['curl','-qgsS','--proto','=https','--connect-timeout','4','--max-time','12',
+             '--fail','--max-filesize','10000000','-w','\n%{response_code}\n%{redirect_url}',url]
+        result=subprocess.run(cmd,capture_output=True,timeout=15,check=True)
+        data,code,redirect=result.stdout.rsplit(b'\n',2)
+        if code==b'200' and image_header(data):
+            return data
+        if not code.startswith(b'3') or not redirect:
+            break
+        url=redirect.decode()
+    raise ValueError('Ảnh không hợp lệ')
+
+
+def png(data):
+    """Decode and re-encode only a bounded static image. Do not publish scripts or metadata."""
+    if data.lstrip().startswith(b'<'):
+        if len(data)>1500000:
+            raise ValueError('SVG quá lớn')
+        from cairosvg.surface import PNGSurface
+        def no_external(*args,**kwargs):
+            raise ValueError('SVG tham chiếu tệp ngoài')
+        data=PNGSurface.convert(bytestring=data,output_width=400,output_height=240,
+                                url_fetcher=no_external,unsafe=False)
+    with Image.open(io.BytesIO(data),formats=('PNG','JPEG','GIF','WEBP')) as src:
+        w,h=src.size
+        if min(w,h)<12 or w*h>16000000:
+            raise ValueError('Kích thước logo không phù hợp')
+        src.thumbnail((480,320),Image.Resampling.LANCZOS)
+        clean=src.convert('RGBA')
+        clean.info.clear()
+        dest=io.BytesIO()
+        clean.save(dest,'PNG')
+        return dest.getvalue()
 
 
 def catalogue(rows):
@@ -74,34 +101,43 @@ def catalogue(rows):
     return choices
 
 
-def resolve(keys, meta, config, previous, download):
+def resolve(keys, meta, config, previous, download, directory, cache, now):
+    directory.mkdir(exist_ok=True)
     try:
         choices=catalogue(json.loads(download(CATALOGUE,12000000)))
     except (OSError,ValueError,TypeError,subprocess.SubprocessError):
         choices={}
-    candidates={}
-    for k in keys:
+    def one(k):
+        name=path_for(k)
+        path=directory/name
+        record=cache.get(k,{})
+        valid=(path.is_file() and not path.is_symlink() and
+               hashlib.sha256(path.read_bytes()).hexdigest()==record.get('sha256'))
+        if valid and 0<=now-record.get('checked',0)<CACHE_SECONDS:
+            return LOCAL+name,record
         row=config[k]
         ref=row['iptv']+'.vn' if row.get('iptv') else k
         base=ref.partition('@')[0]
-        # Never select another feed's artwork, even if the display names match.
-        options=[meta[k][1],row.get('logo',''),previous.get(k,'')]
+        options=[meta[k][1],row.get('logo',''),previous.get(k,''),record.get('url','')]
         options.extend(choices.get(ref,[]))
         if base!=ref:
             options.extend(choices.get(base,[]))
-        candidates[k]=[u for u in dict.fromkeys(options) if u and u!=DEFAULT and trusted(u)]
-    checks={}
+        for url in dict.fromkeys(options):
+            if not url or url==DEFAULT or url.startswith(LOCAL) or not trusted(url):
+                continue
+            try:
+                data=png(download_image(url))
+            except Exception:
+                # A malformed or unavailable image must never take down the playlist.
+                continue
+            if path.is_symlink():
+                raise ValueError('Đường dẫn ảnh không hợp lệ')
+            path.write_bytes(data)
+            return LOCAL+name,dict(url=url,checked=now,sha256=hashlib.sha256(data).hexdigest())
+        return (LOCAL+name,record) if valid else (DEFAULT,{})
     with ThreadPoolExecutor(6) as pool:
-        for k,urls in candidates.items():
-            if urls and urls[0] not in checks:
-                checks[urls[0]]=pool.submit(valid_image,urls[0])
-        for k,urls in candidates.items():
-            logo=DEFAULT
-            for url in urls:
-                if url not in checks:
-                    checks[url]=pool.submit(valid_image,url)
-                if checks[url].result():
-                    logo=url
-                    break
-            meta[k]=(meta[k][0],logo)
+        for k,(url,record) in zip(keys,pool.map(one,keys)):
+            meta[k]=(meta[k][0],url)
+            if record:
+                cache[k]=record
     return [k for k in keys if meta[k][1]==DEFAULT]

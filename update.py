@@ -21,12 +21,18 @@ CONFIG = json.loads((HERE / 'channels.json').read_text(encoding='utf-8'))
 EPG_URL = 'https://raw.githubusercontent.com/khanhvt50/tv/main/epg.xml'
 GUIDES = ['https://epg.io.vn/epg.xml.gz', 'https://lichphatsong.io.vn/epg.xml']
 FEEDS = ['https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u',
-         'https://iptv-org.github.io/iptv/countries/vn.m3u']
+         'https://iptv-org.github.io/iptv/countries/vn.m3u',
+         'https://iptv-org.github.io/iptv/languages/vie.m3u',
+         'https://raw.githubusercontent.com/cuncon150413-cmd/tl-ottiptv/main/VTVGo.m3u',
+         'https://raw.githubusercontent.com/khanh71/All-In-One-IPTV/main/http-iptv.m3u',
+         'https://raw.githubusercontent.com/kilirushi/iptv/master/vn.m3u',
+         'https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/vie/hd.m3u']
 # Only contact reviewed public TV providers. Never execute content from a feed.
 HOSTS = {urlsplit(u).hostname for ch in CONFIG.values() for u in ch['urls']}
 HOSTS.update({'dethich.pw','livefta.malimarcdn.com','amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv',
               's1.canthotv.vn','s2.canthotv.vn','s3.canthotv.vn',
               'liveh12.vtvprime.vn','liveh34.vtvprime.vn','live.baoquangninh.vn'})
+DAYS = 7
 XML_TIME = '%Y%m%d%H%M%S %z'
 
 
@@ -66,7 +72,7 @@ def read_hls(url, sample=False):
     for _ in range(4):
         if not allowed(url):
             raise ValueError('Nguồn nằm ngoài danh mục')
-        cmd = ['curl', '-q', '-sS', '--proto', '=https', '--connect-timeout','5',
+        cmd = ['curl', '-qg', '-sS', '--proto', '=https', '--connect-timeout','5',
                '--max-time','12', '--fail', '--max-filesize', '12000000' if sample else '524288']
         if sample:
             # Close the pipe early when the origin ignores a range request.
@@ -260,35 +266,87 @@ def clean_name(info):
     return cleaned(re.split(r'\s*(?:\[|\(\d{3,4}[pi]\))',info.split(',',1)[-1])[0])
 
 
-def find_replacements(found):
-    # Match the full feed ID. Different regions may carry different programmes.
+WORLD_FEEDS = (
+    'https://iptv-org.github.io/iptv/index.m3u',
+    'https://iptv-org.github.io/iptv/languages/eng.m3u',
+    'https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8',
+    'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/us.m3u',
+    'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/uk.m3u',
+    'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/au.m3u',
+    'https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ca.m3u',
+    'https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/main/playlists/languages/en.m3u',
+    'https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/eng/hd.m3u',
+    'https://raw.githubusercontent.com/AdeelWajid/iptv_validated_list/main/playlists/languages/eng.m3u',
+)
+
+
+def fetch_world(source):
     try:
-        index=download('https://iptv-org.github.io/iptv/index.m3u',8000000).decode('utf-8-sig')
-        for attrs,info,url in entries(index):
-            k=attrs.get('tvg-id','')
-            if not CONFIG.get(k,{}).get('international') or 'http-referrer' in info or 'http-user-agent' in info:
+        return list(entries(download(source,8000000,22).decode('utf-8-sig')))
+    except (ValueError,OSError,subprocess.SubprocessError):
+        print('Không đọc được danh mục',source)
+        return []
+
+
+def match_id(key,info):
+    if '@' in key:
+        return key
+    # Never infer regional or timeshifted editions from a bare channel name.
+    plain=[k for k in (key+'@SD',key+'@HD') if k in CONFIG]
+    if len(plain)==1 and norm(clean_name(info))==norm(CONFIG[plain[0]]['name']):
+        return plain[0]
+    return ''
+
+
+def find_replacements(found):
+    with ThreadPoolExecutor(4) as pool:
+        sources=list(pool.map(fetch_world,WORLD_FEEDS))
+    print('Danh mục quốc tế',sum(bool(x) for x in sources),'/',len(sources))
+    by_url={u:a.get('tvg-id') for a,i,u in sources[1] if a.get('tvg-id')}
+    english=list(sources[1])
+    verified=set(by_url.values())
+    master={a.get('tvg-id') for a,_,_ in sources[0]}
+    used=set(by_url)
+    for i,items in enumerate(sources):
+        for attrs,info,url in items:
+            if 'http-referrer' in info or 'http-user-agent' in info or 'drm' in url.lower():
                 continue
-            host=urlsplit(url).hostname
+            key=attrs.get('tvg-id','')
+            if not key or key=='MovieSphereGold.us@WFXT':
+                continue
+            k=match_id(key,info)
+            if not k and by_url.get(url,'').partition('@')[0]==key:
+                k=by_url[url]
+            try:
+                host=urlsplit(url).hostname
+            except ValueError:
+                continue
             if world_host(host):
                 HOSTS.add(host)
-            if allowed(url,public=True) and url not in CONFIG[k]['urls']:
+            if not allowed(url,True):
+                continue
+            if CONFIG.get(k,{}).get('international') and url not in CONFIG[k]['urls']:
                 found[k].append(url)
-    except (ValueError,OSError,subprocess.SubprocessError):
-        print('Không đọc được danh mục dự phòng quốc tế')
+            elif i>=2 and k and k not in CONFIG and url not in used and (k in verified or
+                    (k in master and attrs.get('tvg-language','').lower() in ('english','en','eng'))):
+                english.append((dict(attrs,**{'tvg-id':k}),info,url))
+                used.add(url)
+    return english
 
 
-def find_english(found, guide_ids, plex):
-    rows = download('https://iptv-org.github.io/iptv/languages/eng.m3u',8000000).decode('utf-8-sig')
+def find_english(found, guide_ids, plex, items):
     used = {x.split('@')[0] for x in CONFIG}
     known_names = {norm(c['name']) for c in CONFIG.values()}
     known_urls = {u for ch in CONFIG.values() for u in ch['urls']}
     accepted = 0
-    items = list(entries(rows))
     # Rotate the discovery window, including when individual endpoints stay offline.
     offset = (datetime.now(TZ).date().toordinal()*97) % max(1,len(items))
     for attrs,info,url in items[offset:]+items[:offset]:
         key = attrs.get('tvg-id','')
-        host = urlsplit(url).hostname
+        try:
+            host = urlsplit(url).hostname
+        except ValueError:
+            continue
         if not key or key=='MovieSphereGold.us@WFXT' or not world_host(host) or 'http-referrer' in info or 'http-user-agent' in info:
             continue
         HOSTS.add(host)
@@ -325,12 +383,21 @@ def find_english(found, guide_ids, plex):
 def discover():
     lookup = {ch['iptv'].casefold()+'.vn': k for k,ch in CONFIG.items() if 'iptv' in ch}
     found = defaultdict(list)
-    for source in FEEDS:
+    with ThreadPoolExecutor(4) as pool:
+        feeds=list(pool.map(fetch_world,FEEDS))
+    print('Danh mục Việt Nam',sum(bool(x) for x in feeds),'/',len(feeds))
+    for source,items in zip(FEEDS,feeds):
         try:
-            for attrs, info, url in entries(download(source, 2000000).decode('utf-8-sig')):
+            for attrs,info,url in items:
+                if any(token in info for token in ('http-user-agent','http-referrer')) or 'drm' in url.lower():
+                    continue
                 key = lookup.get(attrs.get('tvg-id','').split('@')[0].casefold())
                 ref = attrs.get('tvg-id','').split('@')[0]
-                if (not key and re.fullmatch(r'[a-zA-Z0-9]+\.vn',ref) and allowed(url,public=True)
+                if ref in CONFIG and not CONFIG[ref].get('international'):
+                    key=ref
+                if key and any(url in c['urls'] for other,c in CONFIG.items() if other!=key):
+                    continue
+                if (not key and re.fullmatch(r'[a-zA-Z0-9]+\.vn',ref) and norm(ref) not in CONFIG and allowed(url,public=True)
                     and not re.search('drm|paid|radio',url,re.I)
                     and not any(url in row['urls'] for row in CONFIG.values())):
                     name = clean_name(info)
@@ -347,52 +414,125 @@ def discover():
     return found
 
 
-def rank(result, incumbent):
-    # Prefer definition unless the HD stream takes several seconds longer.
-    # Small time differences should not cause repeated URL changes.
+WINDOW = 7 * 86400
+RETRY_DELAY = 30
+BACKUPS = 5
+
+
+def fingerprint(url):
+    return hashlib.sha256(url.encode()).hexdigest()[:16]
+
+
+def rank(result, incumbent, samples=()):
+    """A sample contains UTC time, successful attempt (0 for failure), latency and height."""
     height = result['height'] or 360
-    subtitles = result.get('cc',[])
-    return (min(height,2160) - 70*result['ms']/1000 + (110 if incumbent else 0)
+    subtitles = result.get('cc', [])
+    latency = sorted(ms for _,attempt,ms,_ in samples if attempt)
+    median = latency[len(latency)//2] if latency else result['ms']
+    delayed = sum((attempt-1)/4 if attempt else 1 for _,attempt,_,_ in samples)
+    # A new URL gets a small prior. A long series of drops should outweigh a resolution bump.
+    penalty = 900 * (delayed + 0.25) / (len(samples)+2)
+    return (min(height,2160) - 0.07*(result['ms']*0.5+median*0.5)
+            - penalty + (90 if incumbent else 0)
             + 60*('en' in subtitles) + 75*('vi' in subtitles))
 
 
-def select(key, old_url, prev, more):
-    options = list(dict.fromkeys(([old_url] if old_url else []) + CONFIG[key]['urls'] + more))
-    options = [u for u in options if allowed(u,public=True)]
-    # Never publish a link on the strength of a previous run. Retry in this run.
-    for attempt in range(2):
-        players = []
-        for url in options:
-            source = hashlib.sha256(url.encode()).hexdigest()[:16]
-            same = source == prev.get('source') or ('source' not in prev and url==old_url)
-            try:
-                result = inspect_stream(url, prev.get('marker','') if same else '')
+def probe_channels(keys, old, state, discovered):
+    """Run retry rounds for all channels together so there is no per-channel sleep."""
+    now=int(time.time())
+    candidates={}
+    records={}
+    for k in keys:
+        prev=state.get(k,{})
+        hist={sid:dict(r, samples=[s for s in r['samples'] if now-WINDOW<s[0]<=now])
+              for sid,r in prev.get('history',{}).items()}
+        hist={sid:r for sid,r in hist.items() if r['samples']}
+        records[k]=hist
+        # Recheck a previously working backup even when its catalogue is unavailable.
+        options=[old.get(k,'')]+prev.get('backups',[])+CONFIG[k]['urls']+discovered.get(k,[])
+        options.extend(r['url'] for r in hist.values() if r.get('url'))
+        candidates[k]=[u for u in dict.fromkeys(options) if u and allowed(u,True)]
+
+    errors={}
+    def check(item):
+        k,url=item
+        sid=fingerprint(url)
+        prev=state.get(k,{})
+        marker=records[k].get(sid,{}).get('marker','')
+        if not marker and (sid==prev.get('source') or ('source' not in prev and old.get(k)==url)):
+            marker=prev.get('marker','')
+        try:
+            result=inspect_stream(url,marker)
+            if result:
+                errors.pop(item,None)
+            return result
+        except subprocess.CalledProcessError as exc:
+            code=re.search(rb'\b(403|451|429|404|410|5\d\d)\b',exc.stderr or b'')
+            errors[item]=code[1].decode() if code else 'network'
+        except (ValueError,OSError,subprocess.SubprocessError):
+            errors[item]='invalid_or_timeout'
+        return None
+
+    live=defaultdict(dict)
+    todo=[(k,url) for k in keys for url in candidates[k]]
+    with ThreadPoolExecutor(16) as pool:
+        for attempt in (1,2,3):
+            if not todo:
+                break
+            if attempt>1:
+                time.sleep(RETRY_DELAY)
+            for (k,url),result in zip(todo,pool.map(check,todo)):
                 if result:
-                    result['source'] = source
-                    result['streak'] = min(prev.get('streak',0)+1,12) if url==old_url else 1
-                    players.append((url,result))
-            except (ValueError, OSError, subprocess.SubprocessError):
-                continue
-        if players:
-            return max(players, key=lambda x:rank(x[1],x[0]==old_url)+x[1]['streak']*5)
-        if not options:
-            break
-        if not attempt:
-            time.sleep(1)
-    # Keep the fingerprint only, so a frozen stream cannot come back as a new one.
-    failed = {k:prev[k] for k in ('marker','source') if k in prev}
-    if old_url and 'source' not in failed:
-        failed['source']=hashlib.sha256(old_url.encode()).hexdigest()[:16]
-    return '',dict(failed,failures=prev.get('failures',0)+1)
+                    live[k][url]=(attempt,result)
+            # Try another round before removal or abandoning the active URL.
+            todo=[(k,u) for k,u in todo if not live[k] or (u==old.get(k) and u not in live[k])]
+
+    results={}
+    for k in keys:
+        hist=records[k]
+        prev=state.get(k,{})
+        choices=[]
+        for url in candidates[k]:
+            sid=fingerprint(url)
+            record=hist.setdefault(sid,{'samples':[]})
+            attempt,r=live[k].get(url,(0,{}))
+            record['samples'].append([now,attempt,r.get('ms',0),r.get('height',0)])
+            if attempt:
+                record.pop('error',None)
+                record.update(url=url,marker=r.get('marker',''))
+                choices.append((rank(r,old.get(k)==url,record['samples']),url,r))
+            else:
+                record['error']=errors.get((k,url),'invalid')
+                if not any(s[1] for s in record['samples']):
+                    record.pop('url',None)
+        if not choices:
+            failed={field:prev[field] for field in ('source','marker') if field in prev}
+            failed['denied']=any(errors.get((k,u)) in ('403','451') for u in candidates[k])
+            if old.get(k):
+                failed['source']=fingerprint(old[k])
+            results[k]=('',dict(failed,history=hist,backups=[],failures=prev.get('failures',0)+1))
+            continue
+        choices.sort(key=lambda x:x[0],reverse=True)
+        _,best,r=choices[0]
+        # Prefer different providers, then keep other working alternatives.
+        hosts={urlsplit(best).hostname}
+        independent,others=[],[]
+        for _,url,_ in choices[1:]:
+            host=urlsplit(url).hostname
+            (others if host in hosts else independent).append(url)
+            hosts.add(host)
+        results[k]=(best,dict(r,source=fingerprint(best),history=hist,failures=0,
+                             backups=(independent+others)[:BACKUPS]))
+    return results
+
+
+def select(key, old_url, prev, more):
+    return probe_channels([key],{key:old_url},{key:prev},{key:more})[key]
 
 
 def refresh_streams(old, state, discovered):
-    def one(k):
-        return select(k, old.get(k,''), state.get(k,{}), discovered.get(k,[]))
-    with ThreadPoolExecutor(12) as pool:
-        results = dict(zip(CONFIG, pool.map(one, CONFIG)))
-    current,seen = {},set()
-    names=set()
+    results=probe_channels(list(CONFIG),old,state,discovered)
+    current,seen,names = {},set(),set()
     status = {k:v[1] for k,v in results.items()}
     for k,(url,_) in results.items():
         name=norm(CONFIG[k]['name'])
@@ -402,10 +542,11 @@ def refresh_streams(old, state, discovered):
             names.add(name)
     if not current:
         raise RuntimeError('Không đọc được video từ bất kỳ nguồn nào')
-    print('Đọc được video', len(current), '• đã gỡ', len(set(old)-set(current)))
+    print('Đọc được video',len(current),'• đã gỡ',len(set(old)-set(current)),
+          '• nguồn dự phòng dùng được',sum(len(status[k]['backups']) for k in current))
     for k,url in current.items():
-        if old.get(k) != url:
-            print('Đổi nguồn' if k in old else 'Thêm', CONFIG[k]['name'], urlsplit(url).hostname)
+        if old.get(k)!=url:
+            print('Đổi nguồn' if k in old else 'Thêm',CONFIG[k]['name'],urlsplit(url).hostname)
     return current,status
 
 
@@ -438,7 +579,7 @@ def parse_guide(data, wanted, today):
             a,b = stamp(p.attrib['start']), stamp(p.attrib['stop'])
         except (KeyError, ValueError):
             continue
-        if a < b and b > today-timedelta(days=1) and a < today+timedelta(days=4):
+        if a < b and b > today-timedelta(days=1) and a < today+timedelta(days=DAYS):
             shows[key].append((a,b,p))
     return meta,shows
 
@@ -452,7 +593,7 @@ def extra_guide(key, today):
         for item in data['data']:
             a,b = (datetime.fromisoformat(item[f]).astimezone(TZ) for f in ['start','stop'])
             title = (item.get('title') or '').strip()
-            if not title or a>=b or a<today or a>=today+timedelta(days=3):
+            if not title or a>=b or a<today or a>=today+timedelta(days=DAYS):
                 continue
             p = ET.Element('programme', channel=key)
             ET.SubElement(p,'title',lang='vi').text = title
@@ -568,14 +709,14 @@ def get_programmes(wanted, now):
                 if not feeds or k not in meta:
                     meta[k] = (name or oldname, logo or oldlogo)
             feeds.append(rows)
-            if all(not has_gap(merge_shows(rows.get(k,[])),now,now+timedelta(hours=6)) for k in wanted):
+            if all(not has_gap(merge_shows(rows.get(k,[])),now,today+timedelta(days=3)) for k in wanted):
                 break
         except (ValueError, ET.ParseError, OSError, subprocess.SubprocessError) as error:
             print('Không đọc được EPG',urlsplit(site).hostname,type(error).__name__)
     has_vnepg = bool(feeds)
     if has_vnepg:
         print('VNEPG • lịch mới',len(feeds[0]))
-    if not has_vnepg or any(not any(b>now for a,b,p in feeds[0].get(k,[])) for k in wanted):
+    if not has_vnepg or any(has_gap(merge_shows(feeds[0].get(k,[])),now,today+timedelta(days=3)) for k in wanted):
         try:
             names,rows = share_guide(download(SHARE),wanted,today)
             for k,(name,logo) in names.items():
@@ -586,15 +727,25 @@ def get_programmes(wanted, now):
         except (ValueError, ET.ParseError, OSError, subprocess.SubprocessError) as error:
             print('Không đọc được EPGShare',type(error).__name__)
     merged = {k:merge_shows(*(f.get(k,[]) for f in feeds)) for k in wanted}
-    gaps = [k for k in wanted if has_gap(merged[k],now,now+timedelta(hours=5))]
+    gaps = [k for k in wanted if has_gap(merged[k],now,today+timedelta(days=3))]
     if has_vnepg:
         with ThreadPoolExecutor(4) as pool:
             for k,extra in zip(gaps,pool.map(lambda k:extra_guide(k,today),gaps)):
                 merged[k] = merge_shows(merged[k], extra)
-    missing = [(k,d) for k in wanted if CONFIG.get(k,{}).get('mytv')
-               for d in [today,today+timedelta(days=1)]
-               if d<now+timedelta(hours=9) and not any(d<=a<d+timedelta(days=1) and b>now
-                       for a,b,p in merged[k])]
+    # Keep previously downloaded future programmes. Fill missing days from MyTV.
+    # The common public API often has no data beyond tomorrow, so probe days 4–7
+    # once per day and avoid requesting dates already present.
+    missing=[]
+    for k in wanted:
+        if not CONFIG.get(k,{}).get('mytv'):
+            continue
+        for delta in range(DAYS if now.hour<6 else 3):
+            d=today+timedelta(days=delta)
+            until=d+timedelta(days=1)
+            if not any(d<=a<until and b>now for a,b,_ in merged[k]) and (
+                    delta==0 or not any(d<=a<until for a,b,_ in saved.get(k,[]))):
+                missing.append((k,d))
+    missing.sort(key=lambda x:x[1])
     if missing:
         fetched = 0
         with ThreadPoolExecutor(4) as pool:
@@ -700,7 +851,7 @@ def english_schedule(catalogue, refs, requested, today):
                         try:
                             a = stamp(p.get('start',''))
                             b = stamp(p.get('stop',''))
-                            if a<b and b>today and a<today+timedelta(days=3):
+                            if a<b and b>today and a<today+timedelta(days=DAYS):
                                 collected[k].append((a,b,p))
                                 continue
                         except ValueError:
@@ -757,7 +908,8 @@ def produce(streams, state, extras, now, english, refs, catalogue):
         label = ' [CC '+ '/'.join(c.upper() for c in cc)+']' if cc else ''
         lines.extend([f'#EXTINF:-1 tvg-id="{key}" tvg-name="{name}" tvg-logo="" group-title="{group}",{name}{label}',url])
     previous={a['tvg-id']:a.get('tvg-logo','') for a,_,_ in entries((HERE/'listtv.m3u').read_text())}
-    generic=logos.resolve([*streams,*requested],meta,CONFIG,previous,download)
+    cache=json.loads((HERE/'status.json').read_text()).get('logo_cache',{}) if (HERE/'status.json').exists() else {}
+    generic=logos.resolve([*streams,*requested],meta,CONFIG,previous,download,HERE/'logos',cache,int(now.timestamp()))
     print('Logo riêng',len(streams)+len(requested)-len(generic),'• biểu tượng TV',len(generic))
     for i in range(1,len(lines),2):
         key=re.search(r'tvg-id="([^"]+)"',lines[i])[1]
@@ -778,10 +930,10 @@ def produce(streams, state, extras, now, english, refs, catalogue):
     if missing:
         print('::warning::Chưa có lịch mới cho ' + ', '.join(missing))
     print('Tổng số kênh',len(streams)+len(requested))
-    report = {'channels':state,'missing_epg':missing,'generic_logo':generic,
-              'discovered':{k:c for k,c in CONFIG.items() if c.get('auto') and (k in streams or k in english or k in refs and state[k].get('source'))}}
+    report = {'channels':state,'published':count,'logo_cache':cache,'updated':now.isoformat(),'missing_epg':missing,'generic_logo':generic,
+              'discovered':{k:c for k,c in CONFIG.items() if c.get('auto') and (k in streams or k in english or any(s[1] for r in state[k]['history'].values() for s in r['samples']))}}
     files = {'listtv.m3u':full.encode(),'epg.xml':guide,
-             'status.json':(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode()}
+             'status.json':(json.dumps(report,ensure_ascii=False,separators=(',',':'))+'\n').encode()}
     for fn,data in files.items():
         (HERE/fn).write_bytes(data)
 
@@ -794,6 +946,11 @@ def collect():
         saved = json.loads((HERE/'status.json').read_text(encoding='utf-8'))
     catalogue = international_guides()
     refs=init_international(saved.get('discovered',{}))
+    for channel in saved.get('channels',{}).values():
+        for record in channel.get('history',{}).values():
+            host=urlsplit(record.get('url','')).hostname
+            if world_host(host):
+                HOSTS.add(host)
     for a,_,url in entries(existing):
         key=a.get('tvg-id')
         if key in CONFIG and allowed(url,True):
@@ -802,9 +959,9 @@ def collect():
         if c.get('epg'):
             refs[k]=c['epg']
     found=discover()
-    find_replacements(found)
+    items=find_replacements(found)
     try:
-        find_english(found,refs,plex_names(catalogue))
+        find_english(found,refs,plex_names(catalogue),items)
     except Exception as error:
         print('Không tải được danh mục tiếng Anh',type(error).__name__)
     streams,status=refresh_streams(old,saved.get('channels',{}),found)
@@ -817,4 +974,6 @@ def collect():
 
 
 if __name__ == '__main__':
-    produce(*collect())
+    from guard import recover,run
+    recover(HERE)
+    run(HERE)

@@ -1,4 +1,5 @@
 import unittest
+import tempfile
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
@@ -30,8 +31,9 @@ class RefreshTests(unittest.TestCase):
         self.assertFalse(app.valid_video(b'<html>'+b'X'*2000))
         self.assertFalse(app.valid_video((b'G'+bytes(187))*10))
 
+    @patch('update.time.sleep')
     @patch('update.inspect_stream')
-    def test_repair_and_prefer_fast_hd(self, check):
+    def test_repair_and_prefer_fast_hd(self, check, sleep):
         main,backup,alt=app.CONFIG['vtv1hd']['urls'][:3]
         def score(url,last):
             if url==main:
@@ -40,7 +42,7 @@ class RefreshTests(unittest.TestCase):
         check.side_effect=score
         pick,_=app.select('vtv1hd',main,{},[main,backup])
         self.assertEqual(pick,alt)
-        self.assertEqual(check.call_count,len(app.CONFIG['vtv1hd']['urls']))
+        self.assertEqual(check.call_count,2+len(app.CONFIG['vtv1hd']['urls']))
         check.side_effect=lambda url,last:dict(ms=300 if url==backup else 3000,height=1080)
         self.assertEqual(app.select('vtv1hd',main,{},[])[0],backup)
 
@@ -50,14 +52,14 @@ class RefreshTests(unittest.TestCase):
         url=app.CONFIG['vtv1hd']['urls'][0]
         pick,prev=app.select('vtv1hd',url,{},[])
         self.assertEqual(pick,'')
-        self.assertEqual(check.call_count,2*len(app.CONFIG['vtv1hd']['urls']))
+        self.assertEqual(check.call_count,3*len(app.CONFIG['vtv1hd']['urls']))
         self.assertNotIn('height',prev)
         check.side_effect=None
         check.return_value=dict(height=1080,ms=500,failures=0)
         self.assertEqual(app.select('vtv1hd','',prev,[])[0],url)
 
     @patch('builtins.print')
-    @patch('update.select',return_value=('',{'failures':3}))
+    @patch('update.probe_channels',return_value={})
     def test_runner_outage_aborts_instead_of_publishing_empty_file(self,check,output):
         old={k:ch['urls'][0] for k,ch in app.CONFIG.items() if ch['urls']}
         with self.assertRaises(RuntimeError):
@@ -106,14 +108,15 @@ class RefreshTests(unittest.TestCase):
         correct='https://i.imgur.com/east.png'
         feed=[dict(channel='Example.us',feed='West',url=original,in_use=True)]
         meta={key:('Example','')}
-        with patch('logos.valid_image',return_value=True) as check:
+        with tempfile.TemporaryDirectory() as folder, patch('logos.download_image',return_value=Path('tv.png').read_bytes()) as check:
             download=lambda *args:app.json.dumps(feed)
-            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download),[key])
+            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download,Path(folder),{},100),[key])
             check.assert_not_called()
             self.assertEqual(meta[key][1],app.logos.DEFAULT)
             feed.append(dict(channel='Example.us',feed='East',url=correct,in_use=True))
-            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download),[])
-            self.assertEqual(meta[key][1],correct)
+            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download,Path(folder),{},100),[])
+            check.assert_called_once_with(correct)
+            self.assertEqual(meta[key][1],app.logos.LOCAL+app.logos.path_for(key))
             self.assertFalse(app.logos.trusted('https://i.imgur.com.bad.net/file.png'))
             self.assertFalse(app.logos.image_header(b'<html>no logo</html>'))
 
