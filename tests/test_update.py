@@ -93,3 +93,36 @@ class RefreshTests(unittest.TestCase):
         <title>Thời sự</title></programme></tv>"""
         _,rows=app.share_guide(data.encode(),['vtv1hd'],datetime(2026,12,31,tzinfo=app.TZ))
         self.assertEqual(rows['vtv1hd'][0][0].strftime('%H%M %z'),'1900 +0700')
+
+    def test_subtitles_are_not_audio(self):
+        text = '''#EXTM3U
+#EXT-X-MEDIA:TYPE=AUDIO,LANGUAGE="vi",NAME="Tiếng Việt"
+#EXT-X-MEDIA:TYPE=CLOSED-CAPTIONS,LANGUAGE="eng",NAME="CC"
+#EXT-X-MEDIA:TYPE=SUBTITLES,LANGUAGE="fr",NAME="Français"'''
+        self.assertEqual(app.caption_languages(text),{'en'})
+        self.assertEqual(app.caption_languages(text+'\n#EXT-X-MEDIA:TYPE=SUBTITLES,LANGUAGE="vi-VN"'),{'en','vi'})
+
+    def test_international_offsets_and_ids(self):
+        xml = b'''<tv><programme channel="BBC.us" start="20261231120000 +0000" stop="20261231123000 +0000">
+        <title>News</title></programme></tv>'''
+        rows=app.english_schedule(lambda label:app.gzip.compress(xml),
+                {'bbc':['US2','BBC.us']},['bbc'],datetime(2026,12,31,tzinfo=app.TZ))
+        self.assertEqual(rows['bbc'][0][0].hour,19)
+        self.assertEqual(len(rows['bbc']),1)
+
+    def test_reject_untrusted_source(self):
+        self.assertFalse(app.world_host('www.amagi.tv.invalid'))
+        self.assertFalse(app.world_host('127.0.0.1'))
+        self.assertTrue(app.world_host('live.amagi.tv'))
+
+    def test_single_playlist(self):
+        self.assertEqual([x.name for x in Path('.').glob('*.m3u')],['listtv.m3u'])
+        text=Path('listtv.m3u').read_text(encoding='utf-8')
+        self.assertIn(app.EPG_URL,text.splitlines()[0])
+        pairs=list(app.entries(text))
+        self.assertEqual(len(pairs),len({a['tvg-id'] for a,i,u in pairs}))
+        self.assertEqual(len(pairs),len({u for a,i,u in pairs}))
+        state=app.json.loads(Path('status.json').read_text())['channels']
+        for a,info,u in pairs:
+            if a['group-title'].startswith('EN • '):
+                self.assertEqual('[CC ' in info,bool(state[a['tvg-id']].get('cc')))

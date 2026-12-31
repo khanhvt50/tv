@@ -1,4 +1,4 @@
-name: Cập nhật kênh Việt và lịch phát sóng
+name: Cập nhật TV và lịch phát sóng
 
 on:
   schedule:
@@ -10,6 +10,7 @@ on:
     paths:
       - 'update.py'
       - 'channels.json'
+      - 'international.json'
       - 'tests/**'
       - '.github/workflows/update.yml'
 
@@ -37,8 +38,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- tv.m3u listtv.m3u epg.xml status.json
+          git add -- listtv.m3u epg.xml status.json
           if ! git diff --cached --quiet; then
-            git commit -m "Cập nhật kênh và lịch phát sóng Việt Nam"
+            git commit -m "Cập nhật kênh và lịch phát sóng"
             git push origin HEAD:main
           fi

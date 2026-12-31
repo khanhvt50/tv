@@ -25,18 +25,18 @@ time{font-variant-numeric:tabular-nums;color:#416562} .live{background:#e2f8ef}.
 footer{color:#577572;font-size:13px;padding:14px 0 28px}
 @media(max-width:740px){summary{grid-template-columns:1fr 18px;padding:14px 16px;gap:8px}
 summary:after{grid-row:1;grid-column:2}.next,.current{grid-column:1/-1}.next small,.current small{display:inline;margin-right:8px}
-img{width:50px;height:30px}.show{grid-template-columns:1fr;gap:4px}input{flex-basis:100%}select{max-width:100%;min-width:0;flex:1}
+img{width:50px;height:30px}.show{grid-template-columns:1fr;gap:4px}input{flex-basis:100%}select{max-width:100%;min-width:0;flex:auto}#region{flex:1 1 100%}
 .tools{gap:8px}button,select{padding:10px}.links{gap:13px}header{padding-bottom:22px}nav span{font-size:13px}}
 </style>
 <header><div class="wrap">
 <nav><b>TV Việt</b><span id="clock">Giờ Việt Nam</span></nav>
 <h1>Lịch phát sóng</h1>
-<div class="links"><a href="https://raw.githubusercontent.com/khanhvt50/tv/main/tv.m3u">Kênh Việt</a>
-<a href="https://raw.githubusercontent.com/khanhvt50/tv/main/listtv.m3u">Danh sách đầy đủ</a>
-<a href="https://raw.githubusercontent.com/khanhvt50/tv/main/epg.xml">EPG XMLTV</a></div>
+<div class="links"><a href="https://raw.githubusercontent.com/khanhvt50/tv/main/listtv.m3u">Danh sách kênh IPTV</a>
+<button id="copy">Sao chép link</button></div>
 </div></header>
 <main>
 <div class="tools"><input id="search" type="search" aria-label="Tìm kênh hoặc chương trình" placeholder="Tìm kênh hoặc chương trình…" autocomplete="off">
+<select id="region" aria-label="Lọc kênh"><option value="all">Tất cả</option><option value="vn">Việt Nam</option><option value="world">Quốc tế</option><option value="cc">Có phụ đề</option></select>
 <select id="day" aria-label="Chọn ngày"></select><button id="reset">Hôm nay</button></div>
 <div id="summary" aria-live="polite">Đang tải lịch phát sóng…</div><section id="grid"></section>
 <footer>Giờ phát sóng theo múi giờ Việt Nam (UTC+7). Các đài có thể thay đổi lịch. Dữ liệu từ VNEPG, MyTV và EPGShare.</footer>
@@ -56,6 +56,8 @@ function render(){
  const open=new Set([...grid.querySelectorAll("details[open]")].map(el=>el.id));
  grid.replaceChildren();
  for(const [id,c] of channels){
+  const selected=byId("region").value;
+  if((selected==="vn"&&c.world)||(selected==="world"&&!c.world)||(selected==="cc"&&!c.cc))continue;
   const schedule=c.list.filter(p=>p.day===day.value || (p.day<day.value&&dateKey(p.end-1)===day.value));
   const results=fold(c.name).includes(q)?schedule:schedule.filter(p=>p.search.includes(q));
   if(!results.length&&(!fold(c.name).includes(q)||!currentDay))continue;
@@ -64,7 +66,7 @@ function render(){
   const d=add(grid,"details"); d.id=id; const row=add(d,"summary");
   const name=add(row,"span","","channel");
   if(c.logo){const img=add(name,"img");img.alt="";img.loading="lazy";img.src=c.logo;img.onerror=()=>img.remove()}
-  add(name,"span",c.name);
+  const title=add(name,"span",c.name);if(c.cc)add(title,"small",c.cc);
   function preview(cls,item,label){
    const cell=add(row,"span","",cls);add(cell,"small",label+(item?" · "+clock.format(item.start):""));
    cell.append(document.createTextNode(item?.name||"Chưa có thông tin"));
@@ -90,9 +92,17 @@ async function load(){
  const xml=new DOMParser().parseFromString(await res.text(),"application/xml");
  if(!xml.querySelector("programme"))throw Error();
  const today=dateKey(Date.now()),prior=day.value;
+ const flags=new Map();
+ try{
+  const response=await fetch("https://raw.githubusercontent.com/khanhvt50/tv/main/listtv.m3u",{cache:"no-cache"});
+  if(response.ok)for(const line of (await response.text()).split("\n")){
+   const id=line.match(/tvg-id="([^"]+)"/)?.[1];if(!id)continue;
+   flags.set(id,{world:/group-title="(Quốc Tế|Kids|EN • )/.test(line),cc:line.match(/\[(CC [A-Z/]+)\]/)?.[1]});
+  }
+ }catch(e){/* XMLTV remains usable if M3U is offline. */}
  channels.clear();days.clear();days.add(today);
  for(const c of xml.querySelectorAll("channel")){
-  channels.set(c.id,{name:get(c,"display-name"),logo:c.querySelector("icon")?.getAttribute("src"),list:[]});
+  channels.set(c.id,{...flags.get(c.id),name:get(c,"display-name"),logo:c.querySelector("icon")?.getAttribute("src"),list:[]});
  }
  for(const p of xml.querySelectorAll("programme")){
   const c=channels.get(p.getAttribute("channel"));if(!c)continue;
@@ -105,8 +115,13 @@ async function load(){
  for(const key of [...days].sort())day.add(new Option((key===today?"Hôm nay · ":"")+key.split("-").reverse().join("/"),key));
  day.value=days.has(prior)?prior:today;render();
 }
-query.oninput=day.onchange=render;
-byId("reset").onclick=()=>{day.value=dateKey(Date.now());query.value="";grid.replaceChildren();render()};
+byId("copy").onclick=async()=>{
+ const link=document.querySelector(".links a").href;
+ try{await navigator.clipboard.writeText(link);byId("copy").textContent="Đã sao chép";}
+ catch{window.prompt("Sao chép link danh sách kênh",link)}
+};
+query.oninput=day.onchange=byId("region").onchange=render;
+byId("reset").onclick=()=>{byId("region").value="all";day.value=dateKey(Date.now());query.value="";grid.replaceChildren();render()};
 load().catch(()=>byId("summary").textContent="Chưa tải được lịch. Vui lòng tải lại trang sau.");
 setInterval(()=>{if(channels.size&&!grid.querySelector("details[open]"))render()},60000);
 setInterval(()=>load().catch(()=>{}),1800000);
