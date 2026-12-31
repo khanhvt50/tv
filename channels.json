@@ -94,7 +94,8 @@
     "iptv": "VTV5TayNguyen",
     "urls": [
       "https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv5tn/free/master.m3u8",
-      "https://live.fptplay53.net/live/media/vtv5tn/live-hls-avc/index.m3u8"
+      "https://live.fptplay53.net/live/media/vtv5tn/live-hls-avc/index.m3u8",
+      "https://dethich.pw/vtv5tn/index.m3u8"
     ],
     "mytv": 642,
     "share": "VTV5.Tây.Nguyên.(HD).vn",
@@ -961,5 +962,270 @@
     "mytv": 47,
     "share": "Tây.Ninh.TV.vn",
     "logo": "https://s7729.cdn.mytvnet.vn/vimages/ff/f2/20/02/21/16/ff202-ptyninh1-channel-unkn.png"
+  },
+  "sctv1hd": {
+    "name": "SCTV1",
+    "group": "SCTV",
+    "iptv": "SCTV1",
+    "urls": [
+      "https://vtsstr7.tv24.vn/live/SCTV_HD_Hai_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv1/index.m3u8",
+      "https://liveh12.vtvprime.vn/hls/SCTV1/index.m3u8"
+    ],
+    "mytv": 769,
+    "share": "SCTV1.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/49.png"
+  },
+  "sctv2hd": {
+    "name": "SCTV2 - TodayTV",
+    "group": "SCTV",
+    "iptv": "SCTV2",
+    "urls": [
+      "https://liveh12.vtvprime.vn/hls/SCTV2/index.m3u8",
+      "https://vtsstr6.tv24.vn/live/sctv2_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv2/index.m3u8",
+      "https://livecdn.fptplay.net/sda/sctv2_hls.smil/playlist.m3u8"
+    ],
+    "mytv": 772,
+    "share": "SCTV2.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/50.png"
+  },
+  "sctv3hd": {
+    "name": "SCTV3",
+    "group": "SCTV",
+    "iptv": "SCTV3",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTVHDThieunhi_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv3/index.m3u8"
+    ],
+    "mytv": 775,
+    "share": "SCTV3.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/51.png"
+  },
+  "sctv4hd": {
+    "name": "SCTV4",
+    "group": "SCTV",
+    "iptv": "SCTV4",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV_HD_GiaiTri_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv4/index.m3u8",
+      "https://liveh12.vtvprime.vn/hls/SCTV4/index.m3u8"
+    ],
+    "mytv": 778,
+    "share": "SCTV4.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/52.png"
+  },
+  "sctv5": {
+    "name": "SCTV5",
+    "group": "SCTV",
+    "iptv": "SCTV5",
+    "urls": [
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv5/index.m3u8",
+      "https://vtsstr4.tv24.vn/live/SCTV5_SD_new.smil/playlist.m3u8"
+    ],
+    "logo": ""
+  },
+  "sctv6hd": {
+    "name": "SCTV6",
+    "group": "SCTV",
+    "iptv": "SCTV6",
+    "urls": [
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv6/index.m3u8",
+      "https://live-zlr1.tv360.vn/manifest/SCTV6_HD/playlist_1080p.m3u8"
+    ],
+    "mytv": 781,
+    "share": "SCTV6.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/53.png"
+  },
+  "sctv7hd": {
+    "name": "SCTV7",
+    "group": "SCTV",
+    "iptv": "SCTV7",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV_HD_SanKhau_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv7/index.m3u8"
+    ],
+    "mytv": 784,
+    "share": "SCTV7.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/54.png"
+  },
+  "sctv8hd": {
+    "name": "SCTV8",
+    "group": "SCTV",
+    "iptv": "SCTV8",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV8_SD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv8/index.m3u8"
+    ],
+    "mytv": 787,
+    "share": "SCTV8.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/55.png"
+  },
+  "sctv9hd": {
+    "name": "SCTV9",
+    "group": "SCTV",
+    "iptv": "SCTV9",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV_HD_PhimChauA_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv9/index.m3u8"
+    ],
+    "mytv": 790,
+    "share": "SCTV9.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/56.png"
+  },
+  "sctv10": {
+    "name": "SCTV10",
+    "group": "SCTV",
+    "iptv": "SCTV10",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/sctv10_SD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv10/index.m3u8"
+    ],
+    "logo": ""
+  },
+  "sctv11hd": {
+    "name": "SCTV11",
+    "group": "SCTV",
+    "iptv": "SCTV11",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTVVHNT_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv11/index.m3u8"
+    ],
+    "mytv": 793,
+    "share": "SCTV11.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/57.png"
+  },
+  "sctv12hd": {
+    "name": "SCTV12",
+    "group": "SCTV",
+    "iptv": "SCTV12",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV12_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv12/index.m3u8",
+      "https://vtsstr6.tv24.vn/live/SCTV12_HD_new.smil/playlist.m3u8"
+    ],
+    "mytv": 796,
+    "share": "SCTV12.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/58.png"
+  },
+  "sctv13hd": {
+    "name": "SCTV13",
+    "group": "SCTV",
+    "iptv": "SCTV13",
+    "urls": [
+      "https://vtsstr7.tv24.vn/live/SCTVHDPhunuGiadinh_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv13/index.m3u8"
+    ],
+    "mytv": 799,
+    "share": "SCTV13.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/59.png"
+  },
+  "sctv14hd": {
+    "name": "SCTV14",
+    "group": "SCTV",
+    "iptv": "SCTV14",
+    "urls": [
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv14/index.m3u8"
+    ],
+    "mytv": 802,
+    "share": "SCTV14.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/60.png"
+  },
+  "sctv15hd": {
+    "name": "SCTV15 - SSports2",
+    "group": "SCTV",
+    "iptv": "SCTV15",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV_HD_TheThao_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s9/hls/sctv15/index.m3u8"
+    ],
+    "mytv": 823,
+    "share": "SCTV15.-.SSportT2.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/61.png"
+  },
+  "sctv16hd": {
+    "name": "SCTV16",
+    "group": "SCTV",
+    "iptv": "SCTV16",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV_HD_phimnuocngoaidacsac_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv16/index.m3u8",
+      "https://liveh34.vtvprime.vn/hls/SCTV16/04.m3u8"
+    ],
+    "mytv": 805,
+    "share": "SCTV16.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/62.png"
+  },
+  "sctv17hd": {
+    "name": "SCTV17 - SSports",
+    "group": "SCTV",
+    "iptv": "SCTV17",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV17_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv17/index.m3u8"
+    ],
+    "mytv": 826,
+    "share": "SCTV17.-.Ssport.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/63.png"
+  },
+  "sctv18hd": {
+    "name": "SCTV18",
+    "group": "SCTV",
+    "iptv": "SCTV18",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV18_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv18/index.m3u8",
+      "https://vtsstr6.tv24.vn/live/SCTV18_HD_new.smil/playlist.m3u8"
+    ],
+    "mytv": 808,
+    "share": "SCTV18.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/64.png"
+  },
+  "sctv19hd": {
+    "name": "SCTV19",
+    "group": "SCTV",
+    "iptv": "SCTV19",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV19_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s8/hls/sctv19/index.m3u8"
+    ],
+    "mytv": 811,
+    "share": "SCTV19.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/65.png"
+  },
+  "sctv20": {
+    "name": "SCTV20",
+    "group": "SCTV",
+    "iptv": "SCTV20",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV20_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv20/index.m3u8"
+    ],
+    "share": "SCTV20.vn",
+    "logo": ""
+  },
+  "sctv21hd": {
+    "name": "SCTV21",
+    "group": "SCTV",
+    "iptv": "SCTV21",
+    "urls": [
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv21/index.m3u8"
+    ],
+    "mytv": 817,
+    "share": "SCTV21.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/67.png"
+  },
+  "sctv22hd": {
+    "name": "SCTV22 - SSports1",
+    "group": "SCTV",
+    "iptv": "SCTV22",
+    "urls": [
+      "https://vtsstr4.tv24.vn/live/SCTV22_HD_new.smil/playlist.m3u8",
+      "https://z215ymcm4tliv.vcdn.cloud/s1/hls/sctv22/index.m3u8",
+      "https://liveh34.vtvprime.vn/hls/SCTV22/04.m3u8"
+    ],
+    "mytv": 829,
+    "share": "SCTV.22.-.SSportT1.vn",
+    "logo": "https://r2.epg.io.vn/2026-09-17/68.png"
   }
 }
