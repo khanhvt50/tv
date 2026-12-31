@@ -32,7 +32,7 @@ class RefreshTests(unittest.TestCase):
 
     @patch('update.inspect_stream')
     def test_repair_and_prefer_fast_hd(self, check):
-        main,backup,alt=app.CONFIG['vtv1hd']['urls']
+        main,backup,alt=app.CONFIG['vtv1hd']['urls'][:3]
         def score(url,last):
             if url==main:
                 raise ValueError('down')
@@ -40,7 +40,7 @@ class RefreshTests(unittest.TestCase):
         check.side_effect=score
         pick,_=app.select('vtv1hd',main,{},[main,backup])
         self.assertEqual(pick,alt)
-        self.assertEqual(check.call_count,3)
+        self.assertEqual(check.call_count,len(app.CONFIG['vtv1hd']['urls']))
         check.side_effect=lambda url,last:dict(ms=300 if url==backup else 3000,height=1080)
         self.assertEqual(app.select('vtv1hd',main,{},[])[0],backup)
 
@@ -50,7 +50,7 @@ class RefreshTests(unittest.TestCase):
         url=app.CONFIG['vtv1hd']['urls'][0]
         pick,prev=app.select('vtv1hd',url,{},[])
         self.assertEqual(pick,'')
-        self.assertEqual(check.call_count,6)
+        self.assertEqual(check.call_count,2*len(app.CONFIG['vtv1hd']['urls']))
         self.assertNotIn('height',prev)
         check.side_effect=None
         check.return_value=dict(height=1080,ms=500,failures=0)
@@ -66,12 +66,12 @@ class RefreshTests(unittest.TestCase):
     @patch('update.time.sleep')
     @patch('update.inspect_stream')
     def test_same_run_retry_and_frozen_marker(self, check, sleep):
-        url=app.CONFIG['htv1']['urls'][0]
+        url=app.CONFIG['htv5']['urls'][0]
         check.side_effect=[ValueError('down'),dict(height=720,ms=200,failures=0)]
-        self.assertEqual(app.select('htv1',url,{},[])[0],url)
+        self.assertEqual(app.select('htv5',url,{},[])[0],url)
         check.side_effect=ValueError('stale')
-        _,state=app.select('htv1',url,{'marker':'abc'},[])
-        self.assertFalse(app.select('htv1','',state,[])[0])
+        _,state=app.select('htv5',url,{'marker':'abc'},[])
+        self.assertFalse(app.select('htv5','',state,[])[0])
         check.assert_called_with(url,'abc')
 
     def test_guide_fills_gaps_and_avoids_duplicates(self):

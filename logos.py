@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 DEFAULT = 'https://raw.githubusercontent.com/khanhvt50/tv/main/tv.png'
 CATALOGUE = 'https://iptv-org.github.io/api/logos.json'
 HOSTS = set("""
+s7729.cdn.mytvnet.vn pickleballtv.com thainguyentv.vn
 r2.epg.io.vn i.imgur.com images.pluto.tv upload.wikimedia.org thumb.wikimedia.org
 provider-static.plex.tv m.media-amazon.com jiotvimages.cdn.jio.com
 xstreamcp-assets-msp.streamready.in spiintl.com encrypted-tbn0.gstatic.com

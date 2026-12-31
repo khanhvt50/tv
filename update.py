@@ -24,7 +24,8 @@ FEEDS = ['https://raw.githubusercontent.com/iptv-org/iptv/master/streams/vn.m3u'
          'https://iptv-org.github.io/iptv/countries/vn.m3u']
 # Only contact reviewed public TV providers. Never execute content from a feed.
 HOSTS = {urlsplit(u).hostname for ch in CONFIG.values() for u in ch['urls']}
-HOSTS.update({'s1.canthotv.vn','s2.canthotv.vn','s3.canthotv.vn',
+HOSTS.update({'dethich.pw','livefta.malimarcdn.com','amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv',
+              's1.canthotv.vn','s2.canthotv.vn','s3.canthotv.vn',
               'liveh12.vtvprime.vn','liveh34.vtvprime.vn','live.baoquangninh.vn'})
 XML_TIME = '%Y%m%d%H%M%S %z'
 
@@ -288,7 +289,7 @@ def find_english(found, guide_ids, plex):
     for attrs,info,url in items[offset:]+items[:offset]:
         key = attrs.get('tvg-id','')
         host = urlsplit(url).hostname
-        if not key or key=='MovieSphereGold.us@WFXT' or not world_host(host):
+        if not key or key=='MovieSphereGold.us@WFXT' or not world_host(host) or 'http-referrer' in info or 'http-user-agent' in info:
             continue
         HOSTS.add(host)
         if not allowed(url,public=True):
@@ -391,11 +392,14 @@ def refresh_streams(old, state, discovered):
     with ThreadPoolExecutor(12) as pool:
         results = dict(zip(CONFIG, pool.map(one, CONFIG)))
     current,seen = {},set()
+    names=set()
     status = {k:v[1] for k,v in results.items()}
     for k,(url,_) in results.items():
-        if url and url not in seen:
+        name=norm(CONFIG[k]['name'])
+        if url and url not in seen and name not in names:
             current[k]=url
             seen.add(url)
+            names.add(name)
     if not current:
         raise RuntimeError('Không đọc được video từ bất kỳ nguồn nào')
     print('Đọc được video', len(current), '• đã gỡ', len(set(old)-set(current)))
