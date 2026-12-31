@@ -1,0 +1,431 @@
+{
+  "channels": {
+    "vtv1hd": {
+      "marker": "0eb633752b7dc1af",
+      "height": 1080,
+      "ms": 5056,
+      "failures": 0
+    },
+    "vtv2hd": {
+      "marker": "cb4cdcbd955ce694",
+      "height": 1080,
+      "ms": 5299,
+      "failures": 0
+    },
+    "vtv3hd": {
+      "marker": "fb589c79ca1c5cba",
+      "height": 1080,
+      "ms": 4672,
+      "failures": 0
+    },
+    "vtv4hd": {
+      "failures": 1
+    },
+    "vtv5hd": {
+      "failures": 1
+    },
+    "vtv5hdtnb": {
+      "failures": 1
+    },
+    "vtv5hdtn": {
+      "failures": 1
+    },
+    "vtv6hd": {
+      "marker": "14bb00167230cead",
+      "height": 720,
+      "ms": 1316,
+      "failures": 0
+    },
+    "vtv7hd": {
+      "failures": 1
+    },
+    "vtv8hd": {
+      "failures": 1
+    },
+    "vtv9hd": {
+      "failures": 1
+    },
+    "vtv10hd": {
+      "failures": 1
+    },
+    "vietnamtoday": {
+      "failures": 1
+    },
+    "antvhd": {
+      "marker": "ad5f8910b691be30",
+      "height": 1080,
+      "ms": 3978,
+      "failures": 0
+    },
+    "qpvnhd": {
+      "failures": 1
+    },
+    "htv1": {
+      "marker": "108ca0d4ebe1054c",
+      "height": 720,
+      "ms": 3409,
+      "failures": 0
+    },
+    "htv2hd": {
+      "marker": "6bc19b28d2304c72",
+      "height": 720,
+      "ms": 5195,
+      "failures": 0
+    },
+    "htv3": {
+      "marker": "4af8cdeba87e2749",
+      "height": 720,
+      "ms": 5579,
+      "failures": 0
+    },
+    "htv4": {
+      "marker": "5e0e59505eb5c11c",
+      "height": 720,
+      "ms": 6585,
+      "failures": 0
+    },
+    "htv5": {
+      "marker": "ad9aca893afae7d2",
+      "height": 1080,
+      "ms": 6604,
+      "failures": 0
+    },
+    "htv7hd": {
+      "marker": "545e5783f3ba71e5",
+      "height": 1080,
+      "ms": 3766,
+      "failures": 0
+    },
+    "htv9hd": {
+      "marker": "e29ea8f956a16df7",
+      "height": 1080,
+      "ms": 4373,
+      "failures": 0
+    },
+    "htvthethaohd": {
+      "marker": "b580de080bfb4b41",
+      "height": 1080,
+      "ms": 3335,
+      "failures": 0
+    },
+    "htvcphimhd": {
+      "marker": "40d3343b15b553f8",
+      "height": 1080,
+      "ms": 3599,
+      "failures": 0
+    },
+    "htvcgiadinhhd": {
+      "marker": "441dc0b8d9f28d6a",
+      "height": 1080,
+      "ms": 3629,
+      "failures": 0
+    },
+    "htvcphunuhd": {
+      "marker": "69b73f82d04573a3",
+      "height": 1080,
+      "ms": 3151,
+      "failures": 0
+    },
+    "htvcdulichhd": {
+      "marker": "eed756b34a88a28f",
+      "height": 1080,
+      "ms": 3412,
+      "failures": 0
+    },
+    "htvcthuanviet": {
+      "marker": "c91bd24ab2f7c416",
+      "height": 1080,
+      "ms": 3967,
+      "failures": 0
+    },
+    "htvcplushd": {
+      "marker": "c7ad6597894b4294",
+      "height": 1080,
+      "ms": 3967,
+      "failures": 0
+    },
+    "vinhlong1hd": {
+      "marker": "f2a3646472ceab4a",
+      "height": 1080,
+      "ms": 3217,
+      "failures": 0
+    },
+    "vinhlong2hd": {
+      "marker": "a6f0f5d04ddeeeb1",
+      "height": 1080,
+      "ms": 4576,
+      "failures": 0
+    },
+    "vinhlong3hd": {
+      "failures": 1
+    },
+    "vinhlong4hd": {
+      "failures": 1
+    },
+    "vinhlong5hd": {
+      "failures": 1
+    },
+    "hanoi1": {
+      "marker": "c03bdcce2df2f9e4",
+      "height": 720,
+      "ms": 2247,
+      "failures": 0
+    },
+    "hanoi2": {
+      "marker": "fc1bda9bb27a304c",
+      "height": 720,
+      "ms": 1981,
+      "failures": 0
+    },
+    "haiphong": {
+      "marker": "740f707928950a9b",
+      "height": 720,
+      "ms": 2023,
+      "failures": 0
+    },
+    "haiphong3": {
+      "marker": "bf0cd5a878e125ef",
+      "height": 720,
+      "ms": 3415,
+      "failures": 0
+    },
+    "bacninh": {
+      "marker": "1e6e28e0762e5a46",
+      "height": 1080,
+      "ms": 2578,
+      "failures": 0
+    },
+    "caobang": {
+      "marker": "f5fe08e2ebc75391",
+      "height": 720,
+      "ms": 4550,
+      "failures": 0
+    },
+    "dienbien": {
+      "marker": "68d6cdf8b2ff3dc9",
+      "height": 720,
+      "ms": 12372,
+      "failures": 0
+    },
+    "hungyen": {
+      "marker": "abe7f465ac725356",
+      "height": 1080,
+      "ms": 2151,
+      "failures": 0
+    },
+    "laichau": {
+      "marker": "73966913671c1ac4",
+      "height": 720,
+      "ms": 2923,
+      "failures": 0
+    },
+    "langson": {
+      "marker": "b835be4cac6d2021",
+      "height": 1080,
+      "ms": 9378,
+      "failures": 0
+    },
+    "laocai": {
+      "marker": "9cd1edc6764c3098",
+      "height": 1080,
+      "ms": 3072,
+      "failures": 0
+    },
+    "ninhbinh": {
+      "marker": "b04a2b22f891d058",
+      "height": 1080,
+      "ms": 6468,
+      "failures": 0
+    },
+    "phutho": {
+      "marker": "b403ddc2d6f33e58",
+      "height": 720,
+      "ms": 2746,
+      "failures": 0
+    },
+    "quangninh1": {
+      "marker": "4efe410dc2610786",
+      "height": 1080,
+      "ms": 6656,
+      "failures": 0
+    },
+    "quangninh3": {
+      "marker": "982e255adcd8e096",
+      "height": 1080,
+      "ms": 4521,
+      "failures": 0
+    },
+    "sonla": {
+      "marker": "8afa65ae528543b7",
+      "height": 1080,
+      "ms": 7807,
+      "failures": 0
+    },
+    "thainguyen": {
+      "marker": "e3047f2800920a9d",
+      "height": 720,
+      "ms": 5176,
+      "failures": 0
+    },
+    "tuyenquang": {
+      "marker": "c7d45ef4ce01c2b1",
+      "height": 720,
+      "ms": 6709,
+      "failures": 0
+    },
+    "danang1": {
+      "marker": "cc8862e96096ba8f",
+      "height": 1080,
+      "ms": 3221,
+      "failures": 0
+    },
+    "danang2": {
+      "marker": "d77209e63d68bb5e",
+      "height": 1080,
+      "ms": 3429,
+      "failures": 0
+    },
+    "daklak": {
+      "marker": "1e39bc1c83feecff",
+      "height": 1080,
+      "ms": 3518,
+      "failures": 0
+    },
+    "gialai": {
+      "marker": "be81991d618d332f",
+      "height": 480,
+      "ms": 8158,
+      "failures": 0
+    },
+    "hatinh": {
+      "marker": "9a6033ba5b239824",
+      "height": 720,
+      "ms": 5744,
+      "failures": 0
+    },
+    "hue": {
+      "marker": "da22aab58b6ee330",
+      "height": 720,
+      "ms": 1831,
+      "failures": 0
+    },
+    "khanhhoa": {
+      "marker": "46addf60cef37233",
+      "height": 720,
+      "ms": 1406,
+      "failures": 0
+    },
+    "khanhhoa1": {
+      "marker": "ab212d49a71470ab",
+      "height": 720,
+      "ms": 899,
+      "failures": 0
+    },
+    "lamdong1": {
+      "marker": "251af68bc857b511",
+      "height": 0,
+      "ms": 6166,
+      "failures": 0
+    },
+    "lamdong2": {
+      "marker": "91492c4db0e3e744",
+      "height": 1080,
+      "ms": 3403,
+      "failures": 0
+    },
+    "nghean": {
+      "marker": "873fb1096ead7066",
+      "height": 1080,
+      "ms": 4557,
+      "failures": 0
+    },
+    "quangngai": {
+      "marker": "d1ce4e82cd7ff0a4",
+      "height": 1080,
+      "ms": 3111,
+      "failures": 0
+    },
+    "quangtri": {
+      "marker": "d54db3d7135390a2",
+      "height": 0,
+      "ms": 4616,
+      "failures": 0
+    },
+    "thanhhoa": {
+      "failures": 1
+    },
+    "quangngai2": {
+      "marker": "b9979141f48d3082",
+      "height": 720,
+      "ms": 6542,
+      "failures": 0
+    },
+    "angiang1": {
+      "marker": "73236819151dba29",
+      "height": 1080,
+      "ms": 4029,
+      "failures": 0
+    },
+    "angiang2": {
+      "failures": 1
+    },
+    "angiang3": {
+      "failures": 1
+    },
+    "camau": {
+      "marker": "e702f8ffecaa89a8",
+      "height": 720,
+      "ms": 1770,
+      "failures": 0
+    },
+    "cantho1": {
+      "marker": "7c9c88ab0b6a56ab",
+      "height": 720,
+      "ms": 1571,
+      "failures": 0
+    },
+    "cantho2": {
+      "marker": "b8ac35764079c8ae",
+      "height": 720,
+      "ms": 4621,
+      "failures": 0
+    },
+    "cantho3": {
+      "marker": "70963c403dc2aece",
+      "height": 1080,
+      "ms": 3026,
+      "failures": 0
+    },
+    "dongnai1": {
+      "marker": "303d9c8dc03cb745",
+      "height": 720,
+      "ms": 1449,
+      "failures": 0
+    },
+    "dongnai2": {
+      "marker": "6f69b50c94537de9",
+      "height": 720,
+      "ms": 3148,
+      "failures": 0
+    },
+    "dongthap1": {
+      "marker": "53a1bdb568f94db3",
+      "height": 720,
+      "ms": 1404,
+      "failures": 0
+    },
+    "dongthap2": {
+      "marker": "40f98e58544f7507",
+      "height": 1080,
+      "ms": 4321,
+      "failures": 0
+    },
+    "tayninh1": {
+      "marker": "dd25e49ce28b3f1b",
+      "height": 720,
+      "ms": 2399,
+      "failures": 0
+    }
+  },
+  "missing_epg": []
+}
