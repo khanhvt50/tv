@@ -33,7 +33,7 @@ class AccessTests(unittest.TestCase):
         return proof
 
     @patch('update.inspect_stream',side_effect=error(403))
-    def test_only_current_local_video_can_confirm_denied_url(self,probe,sleep):
+    def test_vn_proof_survives_months_of_denials_for_the_same_url(self,probe,sleep):
         self.assertFalse(app.select(self.key,'',self.observed(),[])[0])
         proof=self.confirm()
         link,state=app.select(self.key,'',self.observed(),[])
@@ -44,8 +44,70 @@ class AccessTests(unittest.TestCase):
         self.assertEqual(record['samples'][-1][1],0)
         self.assertTrue(app.can_retain(self.key,link,record))
         self.assertFalse(app.can_retain(self.key,link+'?other',record))
-        proof['checked']-=app.VN_PROOF_TTL+1
-        self.assertFalse(app.select(self.key,link,state,[])[0])
+        with patch('update.time.time',return_value=proof['checked']+90*86400):
+            link,state=app.select(self.key,link,state,[])
+            self.assertEqual(link,self.url)
+            self.assertEqual(state['last_verified'],proof['checked'])
+            self.assertEqual(state['access'],'retained')
+            self.assertIsNone(app.local_proof(self.key,link+'?other',int(app.time.time())))
+            self.assertIsNone(app.local_proof('vtv2hd',link,int(app.time.time())))
+
+    @patch('update.inspect_stream')
+    def test_outages_and_mixed_errors_do_not_revoke_a_vn_check(self,probe,sleep):
+        proof=self.confirm()
+        state={}
+        for failures in ([error(403),error(451),error(403)],
+                         [error(404),error(403),error(503)],
+                         [TimeoutError(),error(429),error(502)],
+                         [error(503)]*3):
+            probe.side_effect=failures
+            link,state=app.select(self.key,self.url,state,[])
+            self.assertEqual(link,self.url)
+            record=state['history'][state['source']]
+            self.assertTrue(app.can_retain(self.key,link,record))
+            self.assertEqual(record['verified']['checked'],proof['checked'])
+            self.assertEqual(state['access'],'retained')
+
+    @patch('update.inspect_stream')
+    def test_failed_link_switches_to_working_backup_and_only_drops_when_none_work(self,probe,sleep):
+        self.confirm()
+        alt=self.url.replace('playlist.m3u8','backup.m3u8')
+        def test(u,last):
+            if u==self.url:
+                raise error(410)
+            return dict(marker=last+'a',video=last+'b',height=720,ms=400)
+        probe.side_effect=test
+        link,state=app.select(self.key,self.url,{},[alt])
+        self.assertEqual(link,alt)
+        self.assertEqual(state['access'],'live')
+        self.assertIn('revoked_at',state['history'][app.fingerprint(self.url)])
+        def unavailable(u,last):
+            raise error(403 if u==self.url else 404)
+        probe.side_effect=unavailable
+        self.assertFalse(app.select(self.key,link,state,[alt])[0])
+
+    @patch('update.inspect_stream')
+    def test_same_link_recovers_after_a_confirmed_failure(self,probe,sleep):
+        proof=self.confirm()
+        probe.side_effect=error(410)
+        link,state=app.select(self.key,self.url,{},[])
+        self.assertFalse(link)
+        with patch('update.time.time',return_value=proof['checked']+90*86400):
+            probe.side_effect=error(403)
+            link,state=app.select(self.key,'',state,[])
+            self.assertFalse(link)
+            probe.side_effect=lambda u,last:dict(height=720,ms=400,marker=last+'a',video=last+'b')
+            link,state=app.select(self.key,'',state,[])
+            self.assertEqual(link,self.url)
+            self.assertEqual(state['access'],'live')
+            self.assertNotIn('revoked_at',state['history'][state['source']])
+
+    def test_vn_checks_reject_invalid_timestamps_and_identical_samples(self,sleep):
+        proof=self.confirm()
+        now=proof['checked']
+        for changes in [dict(prior_checked=now),dict(prior_checked=0),dict(checked=now+1),
+                        dict(prior_marker=proof['marker']),dict(prior_video=proof['video'])]:
+            self.assertFalse(app.valid_vn_proof(self.key,dict(proof,**changes),now))
 
     @patch('update.inspect_stream')
     def test_different_names_for_the_same_segment_or_one_success_do_not_count(self,probe,sleep):

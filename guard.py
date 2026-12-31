@@ -45,17 +45,15 @@ def read_snapshot(directory):
                         or proof['prior_video']==proof['video']
                         or proof.get('observed_by')!='actions' or proof['checked']!=item['samples'][-1][0]):
                     raise ValueError('Thiếu kết quả phát từ lần chạy này')
-            elif (rec.get('access')!='retained' or proof.get('observed_by')!='independent'
-                  or proof.get('key')!=key
-                  or not item['samples'][-1][0]-update.VN_PROOF_TTL<=proof.get('prior_checked',0)
-                  <proof['checked']<=item['samples'][-1][0]):
-                raise ValueError('Kết quả kiểm tra tại Việt Nam đã hết hạn')
+            elif (rec.get('access')!='retained'
+                  or not update.valid_vn_proof(key,proof,item['samples'][-1][0])):
+                raise ValueError('Kết quả kiểm tra tại Việt Nam không hợp lệ')
         if rec.get('access')=='retained':
             evidence=rec['history'][rec['source']]
             if ('tvg-chno' not in attrs or not update.can_retain(key,url,evidence)
                     or rec['marker']!=evidence['marker'] or rec['last_verified']!=evidence['verified']['checked']
                     or evidence['samples'][-1][1]!=0):
-                raise ValueError('Chưa xác minh được nguồn bị từ chối truy cập')
+                raise ValueError('Chưa xác minh được nguồn cần giữ lại')
         groups['VN' if 'tvg-chno' in attrs else 'QT'].add(key)
         images[key]=attrs['tvg-logo']
         if images[key].startswith(logos.LOCAL):
@@ -182,7 +180,7 @@ if __name__=='__main__':
                 out.write('Đã kiểm tra và cập nhật.\n' if ok else 'Đang giữ bản tốt gần nhất do lỗi diện rộng.\n')
                 retained=report.get('retained',[])
                 if ok:
-                    out.write(f"\n{len(retained)} kênh đã xác nhận bằng hai mẫu tại Việt Nam trong 24 giờ qua.\n")
+                    out.write(f"\nGiữ {len(retained)} kênh đã xác minh tại Việt Nam khi GitHub chưa kiểm tra được.\n")
                 out.write(f"\n{report.get('published',len(list(update.entries((ROOT/'listtv.m3u').read_text()))))} kênh, "
                           f"{len(report.get('generic_logo',[]))} kênh dùng biểu tượng TV.\n")
     else:

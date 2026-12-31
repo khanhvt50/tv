@@ -19,7 +19,6 @@ TZ = timezone(timedelta(hours=7))
 HERE = Path(__file__).resolve().parent
 CONFIG = json.loads((HERE / 'channels.json').read_text(encoding='utf-8'))
 VN_CHECKS = json.loads((HERE / 'vn_checks.json').read_text(encoding='utf-8'))
-VN_PROOF_TTL = 24 * 3600
 GEO_RESTRICTED = set()
 EPG_URL = 'https://raw.githubusercontent.com/khanhvt50/tv/main/epg.xml'
 GUIDES = ['https://epg.io.vn/epg.xml.gz', 'https://lichphatsong.io.vn/epg.xml']
@@ -522,12 +521,14 @@ RETRIES=3
 
 
 def failure_kind(codes):
-    """A refusal is not a playback test. Never trust a failure on another URL."""
-    if len(codes)==RETRIES and all(code in DENIED for code in codes):
+    """Only repeated conclusive failures can invalidate a confirmed VN stream."""
+    if len(codes)!=RETRIES:
+        return 'unconfirmed'
+    if all(code in DENIED for code in codes):
         return 'access_denied'
-    if len(codes)==RETRIES and all(code in GONE for code in codes):
+    if all(code in GONE for code in codes):
         return 'gone'
-    if any(code in GONE or code in ('invalid','401') for code in codes):
+    if all(code in GONE or code in ('invalid','401') for code in codes):
         return 'invalid'
     return 'unconfirmed'
 
@@ -541,26 +542,33 @@ def excluded_in_vn(key,url):
             and sid not in VN_CHECKS['available'])
 
 
+def valid_vn_proof(key,proof,now):
+    """Check identity, chronology and playback evidence without expiring it by age."""
+    return bool(proof and proof.get('key')==key and not CONFIG.get(key,{}).get('international')
+                and proof.get('observed_by')=='independent'
+                and 0<proof.get('prior_checked',0)<proof.get('checked',0)<=now
+                and proof.get('prior_marker') and proof.get('marker')
+                and proof['prior_marker']!=proof['marker']
+                and (not proof.get('video') or proof.get('prior_video')!=proof['video']))
+
+
 def local_proof(key,url,now):
-    # A GitHub refusal alone is inconclusive. A successful old Actions run
-    # cannot prove current reception in Vietnam.
-    verified=VN_CHECKS['domestic'].get(fingerprint(url))
-    if (not verified or verified.get('key')!=key or CONFIG[key].get('international')
-            or verified.get('observed_by')!='independent'
-            or not 0<=now-verified.get('checked',0)<now-verified.get('prior_checked',0)<=VN_PROOF_TTL
-            or not verified.get('prior_marker') or not verified.get('marker')
-            or (verified.get('video') and verified.get('prior_video')==verified['video'])
-            or verified['prior_marker']==verified['marker']):
-        return None
-    return verified
+    proof=VN_CHECKS['domestic'].get(fingerprint(url))
+    return proof if valid_vn_proof(key,proof,now) else None
 
 
 def can_retain(key,url,record):
     # Also used by guard.py when reading older, already published snapshots.
     proof=record.get('verified',{})
-    if (record.get('outcome')!='access_denied' or record.get('url')!=url
-            or record.get('error') not in DENIED or not proof.get('checked')
+    if (record.get('url')!=url or not proof.get('checked')
+            or record.get('revoked_at',0)>=proof['checked']
             or not proof.get('marker') or proof.get('marker')!=record.get('marker')):
+        return False
+    if record.get('outcome')=='unconfirmed':
+        checks=record.get('checks',[])
+        return bool(len(checks)==RETRIES and failure_kind(checks)=='unconfirmed'
+                    and record.get('samples') and valid_vn_proof(key,proof,record['samples'][-1][0]))
+    if record.get('outcome')!='access_denied' or record.get('error') not in DENIED:
         return False
     # Independent observations require two advancing video segments. For a domestic
     # feed a prior successful probe of this exact URL on Actions also counts.
@@ -578,8 +586,10 @@ def probe_channels(keys, old, state, discovered):
         prev=state.get(k,{})
         hist={sid:dict(r, samples=[s for s in r['samples'] if now-WINDOW<s[0]<=now])
               for sid,r in prev.get('history',{}).items()}
+        # Revocation must survive the rolling latency window, even after a long outage.
         hist={sid:r for sid,r in hist.items() if sid not in VN_CHECKS['excluded']
-              and (r['samples'] or r.get('verified'))}
+              and (r['samples'] or r.get('verified')
+                   or (r.get('revoked_at') and sid in VN_CHECKS['domestic']))}
         records[k]=hist
         # Recheck a previously working backup even when its catalogue is unavailable.
         options=[old.get(k,'')]+prev.get('backups',[])+CONFIG[k]['urls']+discovered.get(k,[])
@@ -636,9 +646,10 @@ def probe_channels(keys, old, state, discovered):
                 live[k][url]=(attempt-1,result)
             # Open the original URL again, not the transient CDN redirect.
             # Two distinct video samples on the same link are required.
+            # Finish the checks on a VN-confirmed URL even if a replacement
+            # is already live, so a dead primary cannot reappear on a later 403.
             todo=[(k,u) for k,u in todo if not live[k] or
-                  (u not in live[k] and local_proof(k,u,now)
-                   and all(fingerprint(link) in VN_CHECKS.get('unstable',[]) for link in live[k]))]
+                  (u not in live[k] and local_proof(k,u,now))]
 
     results={}
     for k in keys:
@@ -652,22 +663,25 @@ def probe_channels(keys, old, state, discovered):
             record=hist.setdefault(sid,{'samples':[]})
             attempt,r=live[k].get(url,(0,{}))
             record['samples'].append([now,attempt,r.get('ms',0),r.get('height',0)])
+            record.pop('checks',None)
             if attempt:
                 record.pop('error',None)
+                record.pop('revoked_at',None)
                 record.update(url=url,marker=r.get('marker',''),outcome='live')
                 record['verified']=dict(checked=now,observed_by='actions',marker=r['marker'],
                                         prior_marker=r['prior_marker'],video=r['video'],prior_video=r['prior_video'],
                                         height=r['height'],ms=r['ms'],cc=r.get('cc',[]))
                 choices.append((rank(r,old.get(k)==url,record['samples']),url,r))
             else:
-                codes=errors[k,url]
+                codes=(['single_sample'] if (k,url) in first else [])+errors[k,url]
                 outcome=failure_kind(codes)
                 outcomes.add(outcome)
                 record.update(outcome=outcome,error=codes[-1] if codes else 'invalid')
                 record.pop('verified',None)
-                proof=local_proof(k,url,now) if outcome=='access_denied' else None
+                proof=(local_proof(k,url,now) if len(codes)==RETRIES
+                       and outcome in ('access_denied','unconfirmed') else None)
                 if proof and record.get('revoked_at',0)<proof['checked']:
-                    record.update(url=url,marker=proof['marker'],verified=proof)
+                    record.update(url=url,marker=proof['marker'],verified=proof,checks=codes)
                     retained.append((rank(proof,old.get(k)==url),url,proof))
                 else:
                     if outcome in ('gone','invalid'):
@@ -679,7 +693,8 @@ def probe_channels(keys, old, state, discovered):
             sid=fingerprint(url)
             results[k]=(url,dict(source=sid,marker=proof['marker'],height=proof['height'],
                 ms=proof['ms'],cc=proof.get('cc',[]),history=hist,backups=[],failures=0,
-                access='retained',denied=True,http=hist[sid]['error'],last_verified=proof['checked'],
+                access='retained',denied=hist[sid]['outcome']=='access_denied',
+                http=hist[sid]['error'],last_verified=proof['checked'],
                 observed_by=proof['observed_by']))
             continue
         if not choices:
@@ -724,7 +739,7 @@ def refresh_streams(old, state, discovered):
     if not current:
         raise RuntimeError('Không đọc được video từ bất kỳ nguồn nào')
     retained=[k for k in current if status[k].get('access')=='retained']
-    print('Đã kiểm tra tại Việt Nam trong 24 giờ qua',len(retained),', '.join(retained))
+    print('Giữ nguồn đã xác minh tại Việt Nam',len(retained),', '.join(retained))
     print('Đọc được video',len(current)-len(retained),'• đã gỡ',len(set(old)-set(current)),
           '• nguồn dự phòng dùng được',sum(len(status[k]['backups']) for k in current))
     for k,url in current.items():
