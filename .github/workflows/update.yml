@@ -9,6 +9,8 @@ on:
     branches: [main]
     paths:
       - 'update.py'
+      - 'logos.py'
+      - 'tv.png'
       - 'channels.json'
       - 'international.json'
       - 'tests/**'

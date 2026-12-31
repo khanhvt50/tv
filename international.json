@@ -337,7 +337,7 @@
     "LovePets.ca@US": {
       "name": "Love Pets",
       "group": "Khám phá",
-      "logo": "https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png",
+      "logo": "https://www.fetchtv.com.au/v2/epg/channels/2444/image",
       "urls": [
         "https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8"
       ],
@@ -618,7 +618,7 @@
     "TheBobRossChannel.us@SD": {
       "name": "The Bob Ross Channel",
       "group": "Phim",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/misc/vod/the-bob-ross-channel-vod.png",
       "urls": [
         "https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8"
       ],
@@ -1284,6 +1284,1460 @@
     "beINSPORTSXTRA.us@SD": [
       "PLEX1",
       "plex.tv.beIN.SPORTS.XTRA.plex"
+    ],
+    "RealAmericasVoice.us@SD": [
+      "US2",
+      "Real.Americas.Voice.us2"
     ]
-  }
+  },
+  "legacy": {
+    "EBSEnglish.kr@SD": {
+      "name": "EBS English",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/5wLJzb0.png",
+      "urls": [
+        "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8"
+      ]
+    },
+    "RakutenViki.us@SD": {
+      "name": "Rakuten Viki",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/pbyd1g2.png",
+      "urls": [
+        "https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8"
+      ]
+    },
+    "ArirangTV.kr@World": {
+      "name": "Arirang TV World",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
+      "urls": [
+        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8"
+      ]
+    },
+    "ViasatKino.ua@SD": {
+      "name": "Viasat Kino",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/io0WAkA.png",
+      "urls": []
+    },
+    "ViafreeMovies.se@NO": {
+      "name": "Viafree Movies NO",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png",
+      "urls": []
+    },
+    "ViasatKino.ua@Balkan": {
+      "name": "Viasat Kino Balkan",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/io0WAkA.png",
+      "urls": []
+    },
+    "WuTangCollection.us@SD": {
+      "name": "Wu Tang Collection",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/sz55sBl.png",
+      "urls": []
+    },
+    "00sReplay.us@SD": {
+      "name": "00s Replay",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png",
+      "urls": []
+    },
+    "24HourFreeMovies.us@SD": {
+      "name": "24 Hour Free Movies",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/iSVnzR1.png",
+      "urls": []
+    },
+    "AMC.us@EastHD": {
+      "name": "AMC (United States)",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "urls": []
+    },
+    "AlloCine.cm@SD": {
+      "name": "Allo Cine",
+      "group": "Quốc Tế",
+      "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
+      "urls": []
+    },
+    "Charge.us@SD": {
+      "name": "Charge!",
+      "group": "Quốc Tế",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/",
+      "urls": []
+    },
+    "CINDIETV.br@HD": {
+      "name": "CINDIE TV",
+      "group": "Quốc Tế",
+      "logo": "https://d1y2dphb29uhu6.cloudfront.net/c/433/images/_oClJG2Ici9CoO5XLP0MbA.png",
+      "urls": []
+    },
+    "Cinemax.us@West": {
+      "name": "Cinemax (United States) West",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
+      "urls": []
+    },
+    "CinemaxAsia.sg@HD": {
+      "name": "Cinemax Asia HD",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/c8crJfA.png",
+      "urls": []
+    },
+    "CinemaxClassics.us@East": {
+      "name": "Cinemax Classics",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png",
+      "urls": []
+    },
+    "CinemaxHits.us@East": {
+      "name": "Cinemax Hits",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png",
+      "urls": []
+    },
+    "Cinevault80s.us@SD": {
+      "name": "Cinevault 80s",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/xaCyyDd.png",
+      "urls": [
+        "https://aegis-cloudfront-1.tubi.video/ea1ab5d1-f554-4f6b-b03f-2611fcd94257/playlist.m3u8"
+      ]
+    },
+    "ClassicArtsShowcase.us@SD": {
+      "name": "Classic Arts Showcase",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/M6FFkc3.png",
+      "urls": []
+    },
+    "ClassicMoviesChannel.us@SD": {
+      "name": "Classic Movies Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/pQJxov2.png",
+      "urls": []
+    },
+    "CTBPerthMoviesChannel.au@SD": {
+      "name": "CTB Perth Movies Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/VB8gtCy.jpeg",
+      "urls": []
+    },
+    "DUST.us@SD": {
+      "name": "DUST",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/FxYhME9.png",
+      "urls": []
+    },
+    "FILMBOXPlusAction.pl@HD": {
+      "name": "FILMBOX+ Action",
+      "group": "Quốc Tế",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Baction.png",
+      "urls": []
+    },
+    "FILMBOXPlusComedy.pl@Romania": {
+      "name": "FILMBOX+ Comedy Romania",
+      "group": "Quốc Tế",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
+      "urls": []
+    },
+    "FILMBOXPlusFestival.pl@HD": {
+      "name": "FILMBOX+ Festival HD",
+      "group": "Quốc Tế",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
+      "urls": []
+    },
+    "FILMBOXPlusLoveCrime.pl@Romania": {
+      "name": "FILMBOX+ Love & Crime Romania",
+      "group": "Quốc Tế",
+      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
+      "urls": []
+    },
+    "FrightFlix.us@SD": {
+      "name": "FrightFlix",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/rgNQYAl.png",
+      "urls": []
+    },
+    "GREATmovies.uk@UK": {
+      "name": "GREAT! movies",
+      "group": "Quốc Tế",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
+      "urls": []
+    },
+    "GREATromance.uk@UK": {
+      "name": "GREAT! romance",
+      "group": "Quốc Tế",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",
+      "urls": []
+    },
+    "GrjngoWesternMovies.de@SD": {
+      "name": "Grjngo Western Movies",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/wFqhK3p.png",
+      "urls": []
+    },
+    "HallmarkMoviesMore.us@SD": {
+      "name": "Hallmark Movies & More",
+      "group": "Quốc Tế",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png",
+      "urls": []
+    },
+    "HBOAsia.sg@HD": {
+      "name": "HBO Asia HD",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/cE2gBt6.png",
+      "urls": []
+    },
+    "HBO.us@East": {
+      "name": "HBO (United States)",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "urls": []
+    },
+    "HBOAsia.sg@Taiwan": {
+      "name": "HBO Asia Taiwan",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/cE2gBt6.png",
+      "urls": []
+    },
+    "HBOHits.us@East": {
+      "name": "HBO Hits",
+      "group": "Quốc Tế",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png",
+      "urls": []
+    },
+    "HBOHitsAsia.sg@HD": {
+      "name": "HBO Hits Asia HD",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/CTjmocc.png",
+      "urls": []
+    },
+    "HBOSignatureAsia.sg@HD": {
+      "name": "HBO Signature Asia HD",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/HBO_Signature_Asia.png/960px-HBO_Signature_Asia.png",
+      "urls": []
+    },
+    "IFC.us@East": {
+      "name": "IFC",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/bQdkyF9.png",
+      "urls": []
+    },
+    "LifetimeMovies.us@East": {
+      "name": "Lifetime Movies",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/BWmqYTO.png",
+      "urls": []
+    },
+    "MadeInHollywood.us@SD": {
+      "name": "Made In Hollywood",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/p16HNIM.png",
+      "urls": []
+    },
+    "MaverickBlackCinema.us@SD": {
+      "name": "Maverick Black Cinema",
+      "group": "Quốc Tế",
+      "logo": "https://images.fubo.tv/station_logos/maverick_black_cinema_c.png",
+      "urls": []
+    },
+    "MBCBollywood.ae@SD": {
+      "name": "MBC Bollywood",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/TTAGFHG.png",
+      "urls": []
+    },
+    "MerryChristmasfromViafree.se@SE": {
+      "name": "Merry Christmas from Viafree",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/63048147b09fd60007847a08/colorLogoPNG.png",
+      "urls": []
+    },
+    "MoviesAction.sa@SD": {
+      "name": "Movies Action",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/NIVhISa.png",
+      "urls": []
+    },
+    "MoviesThriller.sa@SD": {
+      "name": "Movies Thriller",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/JWihdcl.png",
+      "urls": []
+    },
+    "MovieSphere.us@UK": {
+      "name": "MovieSphere UK",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/h1ejU90.png",
+      "urls": []
+    },
+    "MyCinemaEurope.ch@SD": {
+      "name": "My Cinema Europe",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/jz0d8tH.png",
+      "urls": [
+        "https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8"
+      ]
+    },
+    "MyTimeMovieNetworkEast.us@SD": {
+      "name": "MyTime Movie Network East",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/HYgxPVQ.png",
+      "urls": []
+    },
+    "NollyAfrica.uk@SD": {
+      "name": "Nolly Africa",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/IxtGpti.png",
+      "urls": []
+    },
+    "NOST.us@SD": {
+      "name": "NOST",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
+      "urls": []
+    },
+    "OSNMoviesAction.ae@SD": {
+      "name": "OSN Movies Action",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/uOzyKup.png",
+      "urls": []
+    },
+    "ParamountMovieChannel.us@SD": {
+      "name": "Paramount Movie Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/sj5h9bl.png",
+      "urls": []
+    },
+    "PlutoTVAction.us@US": {
+      "name": "Pluto TV Action (United States)",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/tDapGal.png",
+      "urls": []
+    },
+    "PlutoTVCrimeDrama.us@SD": {
+      "name": "Pluto TV Crime Drama",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png",
+      "urls": []
+    },
+    "PlutoTVCrimeDrama.us@CA": {
+      "name": "Pluto TV Crime Drama CA",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png",
+      "urls": []
+    },
+    "PlutoTVCrimeMovies.us@SD": {
+      "name": "Pluto TV Crime Movies",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/SJcqknt.png",
+      "urls": []
+    },
+    "PlutoTVDrama.us@US": {
+      "name": "Pluto TV Drama",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/PvhbHTZ.png",
+      "urls": []
+    },
+    "PlutoTVRomantik.se@SE": {
+      "name": "Pluto TV Romantik",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png",
+      "urls": []
+    },
+    "PlutoTVSciFi.se@SE": {
+      "name": "Pluto TV Sci-Fi (Sweden)",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/60ed498c4248a400077c0b9d/colorLogoPNG.png",
+      "urls": [
+        "https://jmp2.uk/plu-61f9597e78607000074f6c2a.m3u8"
+      ]
+    },
+    "RakutenTVActionMovies.es@Finland": {
+      "name": "Rakuten TV Action Movies Finland",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Meew6eX.png",
+      "urls": [
+        "https://bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6075/master.m3u8"
+      ]
+    },
+    "RVTV.us@HD": {
+      "name": "RVTV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/pBBb0wx.png",
+      "urls": []
+    },
+    "ScaresbyShudder.us@SD": {
+      "name": "Scares by Shudder",
+      "group": "Quốc Tế",
+      "logo": "https://dtil.tmsimg.com/assets/s145846_ll_h15_aa.png?w=360&h=270",
+      "urls": []
+    },
+    "StarAction.us@SD": {
+      "name": "Star Action",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/XD1Tpet.png",
+      "urls": []
+    },
+    "StarTrek.us@US": {
+      "name": "Star Trek US",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png",
+      "urls": []
+    },
+    "StarzCinema.us@East": {
+      "name": "Starz Cinema",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/ghzzKoT.png",
+      "urls": []
+    },
+    "SummerofMovies.us@CA": {
+      "name": "Summer of Movies",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/6654adb1f99922000854388c/colorLogoPNG.png",
+      "urls": [
+        "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8"
+      ]
+    },
+    "TVLandDrama.us@SD": {
+      "name": "TV Land Drama",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/y1rXIAS.png",
+      "urls": []
+    },
+    "TVLandSitcoms.us@SD": {
+      "name": "TV Land Sitcoms",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/phHHs7l.png",
+      "urls": []
+    },
+    "TVSFilmNoirNetwork.us@SD": {
+      "name": "TVS Film Noir Network",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/A4yWhQw.png",
+      "urls": []
+    },
+    "BETComedyMovies.us@SD": {
+      "name": "BET Comedy Movies",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png",
+      "urls": []
+    },
+    "BETVisionaries.us@SD": {
+      "name": "BET Visionaries",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png",
+      "urls": []
+    },
+    "iFilmEnglish.ir@SD": {
+      "name": "iFilm English",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png",
+      "urls": []
+    },
+    "ParamountPlusPicks.us@SD": {
+      "name": "Paramount+ Picks",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg",
+      "urls": []
+    },
+    "PlutoTVTerror.us@SD": {
+      "name": "Pluto TV Terror",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/eWtoHDM.png",
+      "urls": []
+    },
+    "RakutenTVActionMovies.es@UK": {
+      "name": "Rakuten TV Action Movies UK",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Meew6eX.png",
+      "urls": [
+        "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8"
+      ]
+    },
+    "3AW.au@SD": {
+      "name": "3AW",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Z4MdB0S.png",
+      "urls": [
+        "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8"
+      ]
+    },
+    "6PR.au@SD": {
+      "name": "6PR",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Q9iCxg1.png",
+      "urls": [
+        "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8"
+      ]
+    },
+    "30ALionelNation.us@SD": {
+      "name": "30A Lionel Nation",
+      "group": "Quốc Tế",
+      "logo": "https://m.media-amazon.com/images/I/71dgsQwVcNL.png",
+      "urls": []
+    },
+    "AbanteTV.ph@HD": {
+      "name": "Abante TV",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Abante_masthead.svg",
+      "urls": [
+        "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8"
+      ]
+    },
+    "ABPNews.in@SD": {
+      "name": "ABP News",
+      "group": "Quốc Tế",
+      "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
+      "urls": []
+    },
+    "ACNTV.cm@SD": {
+      "name": "ACN TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/aZyKsyN.png",
+      "urls": []
+    },
+    "Africa24English.fr@SD": {
+      "name": "Africa 24 English",
+      "group": "Quốc Tế",
+      "logo": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",
+      "urls": []
+    },
+    "AfricanewsEnglish.fr@SD": {
+      "name": "Africanews English",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/5UxU4zc.png",
+      "urls": []
+    },
+    "Afrique54TV.cm@SD": {
+      "name": "Afrique54 TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/WIaRpiS.png",
+      "urls": []
+    },
+    "RealAmericasVoice.us@SD": {
+      "name": "Real America's Voice",
+      "group": "Quốc Tế",
+      "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s117378_h15_aa.png",
+      "urls": [
+        "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
+        "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8"
+      ]
+    },
+    "ArirangUN.kr@SD": {
+      "name": "Arirang UN",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Jdy3WNm.png",
+      "urls": [
+        "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
+      ]
+    },
+    "BBCNews.uk@NorthAmerica": {
+      "name": "BBC News North America",
+      "group": "Quốc Tế",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+      "urls": []
+    },
+    "BEKNews.us@SD": {
+      "name": "BEK News",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/m80uxdz.png",
+      "urls": []
+    },
+    "BharatExpress.in@SD": {
+      "name": "Bharat Express",
+      "group": "Quốc Tế",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png",
+      "urls": []
+    },
+    "BilyonaryoNewsChannel.ph@SD": {
+      "name": "Bilyonaryo News Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/iTH9Z0j.png",
+      "urls": []
+    },
+    "BlazeLive.us@SD": {
+      "name": "Blaze Live",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/GwxneSQ.png",
+      "urls": []
+    },
+    "CBCNewsNetwork.ca@SD": {
+      "name": "CBC News Network",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/SjTdhvJ.png",
+      "urls": []
+    },
+    "CBSNews247.us@SD": {
+      "name": "CBS News 24/7",
+      "group": "Quốc Tế",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cbs-news-24-7-us.png",
+      "urls": []
+    },
+    "CBSNewsBayArea.us@SD": {
+      "name": "CBS News Bay Area",
+      "group": "Quốc Tế",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512",
+      "urls": []
+    },
+    "CBSNewsBoston.us@SD": {
+      "name": "CBS News Boston",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/9un7R3N.png",
+      "urls": []
+    },
+    "CBSNewsChicago.us@SD": {
+      "name": "CBS News Chicago",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/qGbVQir.png",
+      "urls": []
+    },
+    "CBSNewsColorado.us@SD": {
+      "name": "CBS News Colorado",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/2oyYwBw.png",
+      "urls": []
+    },
+    "CBSNewsDetroit.us@SD": {
+      "name": "CBS News Detroit",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/cMels2Y.png",
+      "urls": []
+    },
+    "CBSNewsLosAngeles.us@SD": {
+      "name": "CBS News Los Angeles",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/klULxMV.png",
+      "urls": []
+    },
+    "CBSNewsMiami.us@SD": {
+      "name": "CBS News Miami",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/DExbVa9.png",
+      "urls": []
+    },
+    "CBSNewsMinnesota.us@SD": {
+      "name": "CBS News Minnesota",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/ubxwfMY.png",
+      "urls": []
+    },
+    "CBSNewsNewYork.us@SD": {
+      "name": "CBS News New York",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/bpc4v0u.png",
+      "urls": []
+    },
+    "CBSNewsPhilly.us@SD": {
+      "name": "CBS News Philly",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/FmtTbNY.png",
+      "urls": []
+    },
+    "CBSNewsPittsburgh.us@SD": {
+      "name": "CBS News Pittsburgh",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Un9IrUh.png",
+      "urls": []
+    },
+    "Channels24.ng@SD": {
+      "name": "Channels 24",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/ww5zNmY.png",
+      "urls": []
+    },
+    "CheddarNews.us@SD": {
+      "name": "Cheddar News",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/tuP9GW8.png",
+      "urls": []
+    },
+    "CityNewsCalgary.ca@SD": {
+      "name": "CityNews Calgary",
+      "group": "Quốc Tế",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "urls": []
+    },
+    "CityNewsEdmonton.ca@SD": {
+      "name": "CityNews Edmonton",
+      "group": "Quốc Tế",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "urls": []
+    },
+    "CityNewsToronto.ca@SD": {
+      "name": "CityNews Toronto",
+      "group": "Quốc Tế",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "urls": []
+    },
+    "CityNewsVancouver.ca@SD": {
+      "name": "CityNews Vancouver",
+      "group": "Quốc Tế",
+      "logo": "https://m.media-amazon.com/images/I/51Icdznow+L.png",
+      "urls": []
+    },
+    "CNAInternational.sg@SD": {
+      "name": "CNA International",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/xWglicB.png",
+      "urls": []
+    },
+    "CNNInternational.us@LatinAmerica": {
+      "name": "CNN International Latin America",
+      "group": "Quốc Tế",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+      "urls": []
+    },
+    "CNNNews18.in@SD": {
+      "name": "CNN News 18",
+      "group": "Quốc Tế",
+      "logo": "https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540",
+      "urls": []
+    },
+    "CVREnglish.in@SD": {
+      "name": "CVR English",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/k0WTQKi.png",
+      "urls": []
+    },
+    "DHA.tr@SD": {
+      "name": "DHA",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/VZhag2x.png",
+      "urls": []
+    },
+    "DijlahTV.iq@SD": {
+      "name": "Dijlah TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/kyzH3G5.png",
+      "urls": []
+    },
+    "EACNewsTV.kh@SD": {
+      "name": "EAC News TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/EuYhS9Z.png",
+      "urls": []
+    },
+    "EuronewsEnglish.fr@HD": {
+      "name": "Euronews English HD",
+      "group": "Quốc Tế",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png",
+      "urls": []
+    },
+    "ForYouTV.cm@SD": {
+      "name": "For You TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/1oMboXL.png",
+      "urls": []
+    },
+    "30AMusic.us@SD": {
+      "name": "30A Music",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/gNWg9tl.png",
+      "urls": []
+    },
+    "360TuneBox.nl@SD": {
+      "name": "360TuneBox",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/1Fyezng.png",
+      "urls": []
+    },
+    "AfrobeatTVEntertainment.uk@SD": {
+      "name": "Afrobeat TV Entertainment",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/232ndRK.png",
+      "urls": []
+    },
+    "AMusicChannel.ng@SD": {
+      "name": "AMusic Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/06zuf64.png",
+      "urls": []
+    },
+    "BestofDanceTV.ee@SD": {
+      "name": "Best of Dance TV",
+      "group": "Quốc Tế",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png",
+      "urls": [
+        "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+      ]
+    },
+    "BotflixRadioo.us@HD": {
+      "name": "Botflix Radioo",
+      "group": "Quốc Tế",
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "urls": []
+    },
+    "CaliforniaMusicChannel.us@SD": {
+      "name": "California Music Channel",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/FyNot5W.png",
+      "urls": []
+    },
+    "CKNOFM.ca@SD": {
+      "name": "CKNO-FM",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/sF2g7KE.png",
+      "urls": []
+    },
+    "Classica.us@SD": {
+      "name": "Classica",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/bLjmQTU.png",
+      "urls": []
+    },
+    "ClubbingTV.us@UK": {
+      "name": "Clubbing TV UK",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/MyiA92q.png",
+      "urls": []
+    },
+    "DanceHits80.ru@SD": {
+      "name": "DanceHits80",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/uMw3kks.png",
+      "urls": []
+    },
+    "DanceTVEDMMainstage.ee@SD": {
+      "name": "DanceTV EDM Mainstage",
+      "group": "Quốc Tế",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/mainstage-logo-4vQjTuvQ3qTEzPDIILUAu2MOiYdXnA.png",
+      "urls": [
+        "https://mbit1.worldcast.tv:9443/dancetelevisionseven/multibit.m3u8"
+      ]
+    },
+    "DanceTVHouseFloor.ee@SD": {
+      "name": "DanceTV House Floor",
+      "group": "Quốc Tế",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png",
+      "urls": [
+        "https://m2b2.worldcast.tv:7443/dancetelevisionfive/2/dancetelevisionfive.m3u8"
+      ]
+    },
+    "DanceTVMinimalTech.ee@SD": {
+      "name": "DanceTV Minimal Tech",
+      "group": "Quốc Tế",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/WhatsApp%20Image%202024-10-02%20at%2003.26.40-wBY3tcf4ACTGW9V9Y9HMGenqYJlLQZ.jpeg",
+      "urls": [
+        "https://mbit1.worldcast.tv:9443/dancetelevisionsix/multibit.m3u8"
+      ]
+    },
+    "DanceTVTechnoWarehouse.ee@SD": {
+      "name": "DanceTV Techno Warehouse",
+      "group": "Quốc Tế",
+      "logo": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png",
+      "urls": [
+        "https://m2b2.worldcast.tv:7443/dancetelevisionthree/2/dancetelevisionthree.m3u8"
+      ]
+    },
+    "DeluxeDance.de@SD": {
+      "name": "Deluxe Dance",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Qu7t15Y.png",
+      "urls": []
+    },
+    "DeluxeRap.de@SD": {
+      "name": "Deluxe Rap",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/s3h67hx.png",
+      "urls": []
+    },
+    "HappyRadioTV.ua@HD": {
+      "name": "Happy Radio TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/PAw36qJ.png",
+      "urls": []
+    },
+    "HeartRadioAruba.aw@SD": {
+      "name": "Heart Radio Aruba",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/MKZCskA.png",
+      "urls": []
+    },
+    "HypeVisualRadio.nl@SD": {
+      "name": "Hype Visual Radio",
+      "group": "Quốc Tế",
+      "logo": "https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png",
+      "urls": []
+    },
+    "MTVBiggestPop.us@US": {
+      "name": "MTV Biggest Pop",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
+      "urls": []
+    },
+    "MTVBiggestPop.us@CA": {
+      "name": "MTV Biggest Pop CA",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
+      "urls": []
+    },
+    "MTVSpankinNew.us@US": {
+      "name": "MTV Spankin' New",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
+      "urls": []
+    },
+    "MTVSpankinNew.us@CA": {
+      "name": "MTV Spankin' New CA",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png",
+      "urls": []
+    },
+    "Now70s.uk@SD": {
+      "name": "Now 70s",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/qiCCX5X.png",
+      "urls": []
+    },
+    "Now80s.uk@SD": {
+      "name": "Now 80s",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/YyPnMeB.png",
+      "urls": []
+    },
+    "Now90s00s.uk@Poland": {
+      "name": "Now 90s00s",
+      "group": "Quốc Tế",
+      "logo": "https://images.pluto.tv/channels/660c209e19ca71000846cf38/colorLogoPNG.png",
+      "urls": []
+    },
+    "NOWRock.uk@SD": {
+      "name": "NOW Rock",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/GuM4GnX.png",
+      "urls": []
+    },
+    "PartyMix.ro@HD": {
+      "name": "Party Mix HD",
+      "group": "Quốc Tế",
+      "logo": "https://yt3.googleusercontent.com/ytc/AIdro_lCn4ThcMw7giX9jeLHURb1oqoNIYN3YlObhwLkrsSNfg=w226-c-h226-k-c0x00ffffff-no-l90-rj",
+      "urls": []
+    },
+    "QelloConcertsbyStingray.ca@SD": {
+      "name": "Qello Concerts by Stingray",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/IRyFTWq.png",
+      "urls": []
+    },
+    "QwestTV.fr@SD": {
+      "name": "Qwest TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/DjgNNHK.png",
+      "urls": []
+    },
+    "ScorchTV.tt@SD": {
+      "name": "Scorch TV",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/CNszwj1.png",
+      "urls": []
+    },
+    "StingrayCityscapes.ca@HD": {
+      "name": "Stingray Cityscapes",
+      "group": "Quốc Tế",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",
+      "urls": []
+    },
+    "StingrayClassicRock.ca@SD": {
+      "name": "Stingray Classic Rock",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/FBgu8yB.png",
+      "urls": []
+    },
+    "StingrayClassica.ca@SD": {
+      "name": "Stingray Classica",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/nh1k5RC.png",
+      "urls": []
+    },
+    "StingrayCozyCafe.ca@HD": {
+      "name": "Stingray Cozy Cafe",
+      "group": "Quốc Tế",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",
+      "urls": []
+    },
+    "StingrayEasyListening.ca@SD": {
+      "name": "Stingray Easy Listening",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "urls": []
+    },
+    "StingrayEverything80s.ca@SD": {
+      "name": "Stingray Everything '80s",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/6E3wYrb.png",
+      "urls": []
+    },
+    "StingrayFlashback70s.ca@SD": {
+      "name": "Stingray Flashback 70's",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/jf5C9QF.png",
+      "urls": []
+    },
+    "StingrayGreatestHolidayHits.us@SD": {
+      "name": "Stingray Greatest Holiday Hits",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Hz2d6og.png",
+      "urls": []
+    },
+    "StingrayHitList.ca@SD": {
+      "name": "Stingray Hit List",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/lgpIwId.png",
+      "urls": []
+    },
+    "StingrayHolidayHits.ca@SD": {
+      "name": "Stingray Holiday Hits",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/4xVVKH8.png",
+      "urls": []
+    },
+    "StingrayJukeboxOldies.ca@SD": {
+      "name": "Stingray Jukebox Oldies",
+      "group": "Quốc Tế",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+      "urls": []
+    },
+    "StingrayNothinBut90s.ca@SD": {
+      "name": "Stingray Nothin' But 90s",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/Tq3I0po.png",
+      "urls": []
+    },
+    "StingrayPopAdult.ca@SD": {
+      "name": "Stingray Pop Adult",
+      "group": "Quốc Tế",
+      "logo": "https://i.imgur.com/H2ugC9L.png",
+      "urls": []
+    },
+    "TortuesNinjaTV.us@CA": {
+      "name": "Tortues Ninja TV (United States)",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png",
+      "urls": []
+    },
+    "TransformersTV.us@SD": {
+      "name": "Transformers TV",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
+      "urls": [
+        "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8"
+      ]
+    },
+    "TVCARiBKidsTeens.sx@SD": {
+      "name": "TVCARiB Kids & Teens",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/fvGlwKo.png",
+      "urls": []
+    },
+    "TVOKids.ca@SD": {
+      "name": "TVOKids",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+      "urls": []
+    },
+    "TVSHiTops.us@SD": {
+      "name": "TVS Hi Tops",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/RiWg1IA.png",
+      "urls": []
+    },
+    "WatchitKID.us@SD": {
+      "name": "Watch it KID!",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/YNx0j1b.png",
+      "urls": []
+    },
+    "YAAAS.uk@HD": {
+      "name": "YAAAS!",
+      "group": "Kids",
+      "logo": "https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2019-12/yaas-logo250x144.png",
+      "urls": [
+        "https://d3knqoaufvjug3.cloudfront.net/yas.m3u8"
+      ]
+    },
+    "90sKids.us@SD": {
+      "name": "90's Kids",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png",
+      "urls": []
+    },
+    "90sKidsTV2.us@SD": {
+      "name": "90s Kids TV 2",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png",
+      "urls": []
+    },
+    "ABCKids.au@Sydney": {
+      "name": "ABC Kids",
+      "group": "Kids",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+      "urls": []
+    },
+    "AkiliKids.ke@SD": {
+      "name": "Akili Kids!",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/xFm2co6.png",
+      "urls": []
+    },
+    "Aqlvoy.uz@SD": {
+      "name": "Aqlvoy",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/ekF5cAi.png",
+      "urls": [
+        "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    "BabySharkTV.us@SD": {
+      "name": "Baby Shark TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/SbBKr8L.png",
+      "urls": []
+    },
+    "BabyFirst.us@US": {
+      "name": "BabyFirst",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "urls": []
+    },
+    "BBCKids.us@SD": {
+      "name": "BBC Kids",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/vKUD64a.png",
+      "urls": [
+        "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
+      ]
+    },
+    "Boomerang.us@SD": {
+      "name": "Boomerang (United States)",
+      "group": "Kids",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/boomerang-us.png",
+      "urls": []
+    },
+    "CartoonitoCEE.uk@Poland": {
+      "name": "Cartoonito CEE Poland",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/9MrzLb1.png",
+      "urls": []
+    },
+    "CBBC.uk@HD": {
+      "name": "CBBC HD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/tk8G4CU.png",
+      "urls": []
+    },
+    "CBeebies.uk@SD": {
+      "name": "CBeebies (United Kingdom)",
+      "group": "Kids",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png",
+      "urls": []
+    },
+    "DisneyChannel.jp@SD": {
+      "name": "Disney Channel (Japan)",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
+      "urls": []
+    },
+    "DoraTV.us@CA": {
+      "name": "Dora TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/zJuSbmU.png",
+      "urls": []
+    },
+    "ducktv.sk@HD": {
+      "name": "ducktv HD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/gRFQ35W.png",
+      "urls": []
+    },
+    "ForeverKids.us@SD": {
+      "name": "Forever Kids",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/deeQqYZ.png",
+      "urls": []
+    },
+    "GarfieldandFriends.us@US": {
+      "name": "Garfield and Friends",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/evzfe9C.png",
+      "urls": []
+    },
+    "HappyKids.us@SD": {
+      "name": "HappyKids",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/cPrUCFw.png",
+      "urls": []
+    },
+    "iCarly.se@SE": {
+      "name": "iCarly (Sweden)",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/61c0b9aab7facb0007913908/colorLogoPNG.png",
+      "urls": [
+        "https://jmp2.uk/plu-61c185049e0bde0007820039.m3u8"
+      ]
+    },
+    "IuniorTV.it@SD": {
+      "name": "Iunior TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/FBOJnfT.png",
+      "urls": []
+    },
+    "KartoonChannel.us@SD": {
+      "name": "Kartoon Channel!",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/1luzP3T.png",
+      "urls": []
+    },
+    "KetchupTV.us@SD": {
+      "name": "Ketchup TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/XRGioQX.png",
+      "urls": [
+        "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8"
+      ]
+    },
+    "KidoodleTV.ca@SD": {
+      "name": "Kidoodle.TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/MaFtbM5.png",
+      "urls": []
+    },
+    "LegoChannel.us@SD": {
+      "name": "Lego Channel",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/xePwW13.png",
+      "urls": []
+    },
+    "LEGOKidsTV.us@SD": {
+      "name": "LEGO Kids TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/tMfEsVr.png",
+      "urls": []
+    },
+    "LittleStarsUniverse.us@SD": {
+      "name": "Little Stars Universe",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/RasrA0s.png",
+      "urls": []
+    },
+    "LucasFriends.us@SD": {
+      "name": "Lucas & Friends",
+      "group": "Kids",
+      "logo": "https://i.postimg.cc/cLft65S5/Dmin-CTnq-400x400.jpg",
+      "urls": []
+    },
+    "MinikaGo.tr@SD": {
+      "name": "Minika Go",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/qIoipDq.png",
+      "urls": []
+    },
+    "MoonbugKids.uk@SD": {
+      "name": "Moonbug Kids",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/vZHtxQb.png",
+      "urls": []
+    },
+    "NickJr.it@SD": {
+      "name": "Nick Jr. (Italy)",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/6p3eFgf.png",
+      "urls": []
+    },
+    "NickJr.us@East": {
+      "name": "Nick Jr. (United States)",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/KT4tdQs.png",
+      "urls": []
+    },
+    "NickJrPlutoTV.us@US": {
+      "name": "Nick Jr. Pluto TV",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png",
+      "urls": []
+    },
+    "NickelodeonArabia.ae@SD": {
+      "name": "Nickelodeon Arabia",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "urls": []
+    },
+    "NinjaKidzTV.us@SD": {
+      "name": "Ninja Kidz TV",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/7EngqUi.png",
+      "urls": [
+        "https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8"
+      ]
+    },
+    "PeppaPig.us@SD": {
+      "name": "Peppa Pig",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png",
+      "urls": []
+    },
+    "pocketwatch.us@SD": {
+      "name": "pocket.watch",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/T0V90Lz.png",
+      "urls": []
+    },
+    "SkwadPlay.us@SD": {
+      "name": "Skwad Play",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/cP56PrG.png",
+      "urls": []
+    },
+    "SpongeBobSquarePants.us@CA": {
+      "name": "SpongeBob SquarePants",
+      "group": "Kids",
+      "logo": "https://images.pluto.tv/channels/63f87d057533d80008ab9549/colorLogoPNG.png",
+      "urls": []
+    },
+    "StarzKidsFamily.us@East": {
+      "name": "Starz Kids & Family",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/eE9FzEP.png",
+      "urls": []
+    },
+    "SuperSimpleSongs.us@SD": {
+      "name": "Super Simple Songs",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/3k4F7O9.png",
+      "urls": []
+    },
+    "TinyPop.uk@SD": {
+      "name": "Tiny Pop",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/zCTf71x.png",
+      "urls": [
+        "https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8"
+      ]
+    }
+  },
+  "legacy_hosts": [
+    "30a-tv.com",
+    "3awlive.akamaized.net",
+    "54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com",
+    "5f22d76e220e1.streamlock.net",
+    "603c568fccdf5.streamlock.net",
+    "6prlive.akamaized.net",
+    "a-cdn.klowdtv.com",
+    "abpmitv.akamaized.net",
+    "aegis-cloudfront-1.tubi.video",
+    "aka-live1050.delivery.roku.com",
+    "amdlive-ch01-ctnd-com.akamaized.net",
+    "amdlive-ch02-ctnd-com.akamaized.net",
+    "amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv",
+    "amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv",
+    "amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv",
+    "amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv",
+    "amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv",
+    "amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv",
+    "amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv",
+    "amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv",
+    "amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv",
+    "amogonetworx-grjngo-3-dk.samsung.wurl.tv",
+    "app.viloud.tv",
+    "appletree-mytimeau-samsung.amagi.tv",
+    "bca5a421a70c46ad911efd0a4767c4bf.mediatailor.eu-west-1.amazonaws.com",
+    "c.mjh.nz",
+    "cbsn-bos.cbsnstream.cbsnews.com",
+    "cbsn-chi.cbsnstream.cbsnews.com",
+    "cbsn-den.cbsnstream.cbsnews.com",
+    "cbsn-det.cbsnstream.cbsnews.com",
+    "cbsn-la.cbsnstream.cbsnews.com",
+    "cbsn-mia.cbsnstream.cbsnews.com",
+    "cbsn-min.cbsnstream.cbsnews.com",
+    "cbsn-ny.cbsnstream.cbsnews.com",
+    "cbsn-phi.cbsnstream.cbsnews.com",
+    "cbsn-pit.cbsnstream.cbsnews.com",
+    "cbsn-sf.cbsnstream.cbsnews.com",
+    "cc-hqw8u5r1nshjc.akamaized.net",
+    "cdn-euronews.akamaized.net",
+    "cdn.acnlive.net",
+    "cdn.fast.jwp.services",
+    "cdn.mycloudstream.io",
+    "cdn.pishow.tv",
+    "cdn3.wowza.com",
+    "citynewsregional.akamaized.net",
+    "classicarts.akamaized.net",
+    "cmc-cmctv-cineverse.amagi.tv",
+    "connection3-ent-nz.samsung.wurl.tv",
+    "content-ausw2-up-2.uplynk.com",
+    "content.uplynk.com",
+    "d1j2u714xk898n.cloudfront.net",
+    "d1yl6bf4hrzbr0.cloudfront.net",
+    "d24p9tv2w5yorn.cloudfront.net",
+    "d39g1vxj2ef6in.cloudfront.net",
+    "d3knqoaufvjug3.cloudfront.net",
+    "dash3.antik.sk",
+    "dash4.antik.sk",
+    "dbrb49pjoymg4.cloudfront.net",
+    "dil9xdvretp0f.cloudfront.net",
+    "dl74gpgmnb7i8.cloudfront.net",
+    "dltiqboxjw21d.cloudfront.net",
+    "dmr1h4skdal9h.cloudfront.net",
+    "dqi7ayt2o24fn.cloudfront.net",
+    "ebsonair.ebs.co.kr",
+    "edge20.vedge.infomaniak.com",
+    "fast-channels.sinclairstoryline.com",
+    "ghaasiflu.online",
+    "gsn-cinevault-80s-2-us.roku.wurl.tv",
+    "hls.botflix.tv",
+    "hls.livecdn.io",
+    "hls02ns.antenaplay.ro",
+    "janson-supersimplesongs-1-us.roku.wurl.tv",
+    "jmp2.uk",
+    "lightning-fnf-samsungaus.amagi.tv",
+    "lightning-now90s-samsungnz.amagi.tv",
+    "lightningnow70-samsungau.amagi.tv",
+    "lightningnow80-samsungau.amagi.tv",
+    "live.eac-news.com",
+    "live.presstv.co.uk",
+    "live2.tensila.com",
+    "live20.bozztv.com",
+    "lotus.stingray.com",
+    "m1b2.worldcast.tv",
+    "m2b2.worldcast.tv",
+    "m6.livecdn.io",
+    "maverick-maverick-black-cinema-3-us.roku.wurl.tv",
+    "mbit1.worldcast.tv",
+    "moonbug-rokuus.amagi.tv",
+    "movies.ctbperth.net.au",
+    "moviesphereuk-samsunguk.amagi.tv",
+    "mumt05.tangotv.in",
+    "n18syndication.akamaized.net",
+    "newidco-babysharktv-1-us.roku.wurl.tv",
+    "newidco-rakutenviki-2-eu.rakuten.wurl.tv",
+    "op-group1-densxvisionhd-1.dens.tv",
+    "playworksdigital-ninjakidztv-1-us.vizio.wurl.tv",
+    "playworksdigital-ninjakidztv-1-us.xumo.wurl.tv",
+    "qwestjazz-rakuten.amagi.tv",
+    "rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv",
+    "rnttwmjcin.turknet.ercdn.net",
+    "rpn.bozztv.com",
+    "rvtv-on-freecast.b-cdn.net",
+    "sdn-global-live-streaming-packager-cache.3qsdn.com",
+    "shd-amg-fast.edgenextcdn.net",
+    "shd-gcp-live.edgenextcdn.net",
+    "stream-us-east-1.getpublica.com",
+    "stream.az-multimedia.com",
+    "stream.ecable.tv",
+    "stream.ottlive.co.in",
+    "stream.weathernationtv.com",
+    "stream8.cinerama.uz",
+    "streamcache.jpbgdigital.com",
+    "streammix.alsolnet.com",
+    "tv.mediacp.eu",
+    "video1.getstreamhosting.com",
+    "videos-cloudfront-usp.jwpsrv.com",
+    "videostream.jpbgdigital.com",
+    "w6oy7x7jlxrg-hls-live.5centscdn.com",
+    "y3d8v7n3.freeawesometv.com"
+  ]
 }

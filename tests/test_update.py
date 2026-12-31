@@ -45,22 +45,34 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(app.select('vtv1hd',main,{},[])[0],backup)
 
     @patch('update.inspect_stream',side_effect=ValueError('down'))
-    def test_grace_and_recovery(self, check):
+    @patch('update.time.sleep')
+    def test_drop_and_recovery(self, sleep, check):
         url=app.CONFIG['vtv1hd']['urls'][0]
-        prev={}
-        for attempt in (1,2,3):
-            pick,prev=app.select('vtv1hd',url,prev,[])
-            self.assertEqual(pick,url if attempt<3 else '')
+        pick,prev=app.select('vtv1hd',url,{},[])
+        self.assertEqual(pick,'')
+        self.assertEqual(check.call_count,6)
+        self.assertNotIn('height',prev)
         check.side_effect=None
         check.return_value=dict(height=1080,ms=500,failures=0)
         self.assertEqual(app.select('vtv1hd','',prev,[])[0],url)
 
     @patch('builtins.print')
     @patch('update.select',return_value=('',{'failures':3}))
-    def test_runner_outage_keeps_prior_playlist(self,check,output):
+    def test_runner_outage_aborts_instead_of_publishing_empty_file(self,check,output):
         old={k:ch['urls'][0] for k,ch in app.CONFIG.items() if ch['urls']}
-        cur,_=app.refresh_streams(old,{}, {})
-        self.assertEqual(cur,old)
+        with self.assertRaises(RuntimeError):
+            app.refresh_streams(old,{}, {})
+
+    @patch('update.time.sleep')
+    @patch('update.inspect_stream')
+    def test_same_run_retry_and_frozen_marker(self, check, sleep):
+        url=app.CONFIG['htv1']['urls'][0]
+        check.side_effect=[ValueError('down'),dict(height=720,ms=200,failures=0)]
+        self.assertEqual(app.select('htv1',url,{},[])[0],url)
+        check.side_effect=ValueError('stale')
+        _,state=app.select('htv1',url,{'marker':'abc'},[])
+        self.assertFalse(app.select('htv1','',state,[])[0])
+        check.assert_called_with(url,'abc')
 
     def test_guide_fills_gaps_and_avoids_duplicates(self):
         fresh=[event(0,30,'Tin mới'),event(60,100,'Phim'),event(90,120,'Thể thao')]
@@ -72,20 +84,38 @@ class RefreshTests(unittest.TestCase):
         self.assertIn(b'+0700',data)
         self.assertEqual(len(ET.fromstring(data).findall('programme[@channel="vn"]')),4)
 
-    def test_extra_groups_idempotent(self):
-        src=Path('listtv.m3u').read_text(encoding='utf-8')
-        extras=app.keep_extras(src)
-        raw='\n'.join(x for pair in extras.values() for x in pair)
-        self.assertEqual(app.keep_extras(raw),extras)
-        self.assertTrue(extras)
+    def test_legacy_channels_use_the_same_validation(self):
+        with patch.dict(app.CONFIG), patch.object(app,'HOSTS',app.HOSTS.copy()):
+            app.init_international({})
+            key='ArirangTV.kr@World'
+            self.assertTrue(app.CONFIG[key]['legacy'])
+            with patch('update.inspect_stream',side_effect=ValueError('no video')),patch('update.time.sleep'):
+                self.assertFalse(app.select(key,app.CONFIG[key]['urls'][0],{},[])[0])
 
+    @patch('update.time.sleep')
     @patch('update.inspect_stream',side_effect=app.subprocess.CalledProcessError(22,['curl'],stderr=b'error: 403'))
-    def test_restriction_is_not_removal(self,check):
+    def test_no_unverified_stream_when_forbidden(self,check,sleep):
         src=app.CONFIG['vtv2hd']['urls'][0]
-        state=dict(failures=2,height=1080)
-        picked,state=app.select('vtv2hd',src,state,[])
-        self.assertEqual(picked,src)
-        self.assertTrue(state['restricted'])
+        picked,state=app.select('vtv2hd',src,dict(failures=2,height=1080),[])
+        self.assertEqual(picked,'')
+        self.assertNotIn('restricted',state)
+
+    def test_correct_logo_or_default_and_recovery(self):
+        key='Example.us@East'
+        original='https://i.imgur.com/west.png'
+        correct='https://i.imgur.com/east.png'
+        feed=[dict(channel='Example.us',feed='West',url=original,in_use=True)]
+        meta={key:('Example','')}
+        with patch('logos.valid_image',return_value=True) as check:
+            download=lambda *args:app.json.dumps(feed)
+            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download),[key])
+            check.assert_not_called()
+            self.assertEqual(meta[key][1],app.logos.DEFAULT)
+            feed.append(dict(channel='Example.us',feed='East',url=correct,in_use=True))
+            self.assertEqual(app.logos.resolve([key],meta,{key:{}},{},download),[])
+            self.assertEqual(meta[key][1],correct)
+            self.assertFalse(app.logos.trusted('https://i.imgur.com.bad.net/file.png'))
+            self.assertFalse(app.logos.image_header(b'<html>no logo</html>'))
 
     def test_vietnam_wall_time_on_share_export(self):
         data = """<tv><channel id="VTV1.HD.vn"><display-name>VTV1</display-name></channel>
