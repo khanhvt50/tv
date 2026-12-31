@@ -1,0 +1,44 @@
+name: Cập nhật kênh Việt và lịch phát sóng
+
+on:
+  schedule:
+    # 00:23, 06:23, 12:23, 18:23 theo giờ Việt Nam
+    - cron: '23 5,11,17,23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'update.py'
+      - 'channels.json'
+      - 'tests/**'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tv-viet-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Kiểm thử và lấy dữ liệu
+        run: |
+          python3 -m unittest discover -s tests
+          python3 update.py
+      - name: Lưu kết quả nếu có thay đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- tv.m3u listtv.m3u epg.xml status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Cập nhật kênh và lịch phát sóng Việt Nam"
+            git push origin HEAD:main
+          fi
