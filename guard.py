@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -74,10 +75,24 @@ def copy_release(source,destination):
         shutil.copytree(source/'logos',destination/'logos',dirs_exist_ok=True)
 
 
+def normalize_groups(root):
+    # Older releases stored genre names. A recovery must still use the current two groups.
+    path=root/'listtv.m3u'
+    old=path.read_text()
+    def replace(match):
+        line=match[0]
+        group='VN' if ' tvg-chno="' in line else 'QT'
+        return re.sub(r'group-title="[^"]*"',f'group-title="{group}"',line)
+    new=re.sub(r'^#EXTINF:.*$',replace,old,flags=re.M)
+    if old!=new:
+        path.write_text(new,encoding='utf-8')
+
+
 def recover(root):
     """Find a coherent prior release if the checked-out files are incomplete or corrupt."""
     try:
         read_snapshot(root)
+        normalize_groups(root)
         return False
     except (ValueError,KeyError,OSError,ET.ParseError,TypeError,AttributeError,IndexError):
         pass
@@ -97,6 +112,7 @@ def recover(root):
                         name=logos.path_for(key)
                         (directory/'logos'/name).write_bytes(git('show',rev+':logos/'+name))
                 read_snapshot(directory)
+                normalize_groups(directory)
                 copy_release(directory,root)
                 print('::warning::Đã khôi phục bản hợp lệ',rev[:10])
                 return True

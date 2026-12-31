@@ -157,5 +157,6 @@ class RefreshTests(unittest.TestCase):
         self.assertEqual(len(pairs),len({u for a,i,u in pairs}))
         state=app.json.loads(Path('status.json').read_text())['channels']
         for a,info,u in pairs:
-            if a['group-title'].startswith('EN • '):
-                self.assertEqual('[CC ' in info,bool(state[a['tvg-id']].get('cc')))
+            self.assertEqual(a['group-title'],'VN' if 'tvg-chno' in a else 'QT')
+            self.assertEqual('[CC ' in info,bool(state[a['tvg-id']].get('cc')))
+        self.assertEqual({a['group-title'] for a,_,_ in pairs},{'VN','QT'})

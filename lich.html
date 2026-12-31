@@ -36,7 +36,7 @@ img{width:50px;height:30px}.show{grid-template-columns:1fr;gap:4px}input{flex-ba
 </div></header>
 <main>
 <div class="tools"><input id="search" type="search" aria-label="Tìm kênh hoặc chương trình" placeholder="Tìm kênh hoặc chương trình…" autocomplete="off">
-<select id="region" aria-label="Lọc kênh"><option value="all">Tất cả</option><option value="vn">Việt Nam</option><option value="world">Quốc tế</option><option value="cc">Có phụ đề</option></select>
+<select id="region" aria-label="Lọc kênh"><option value="all">Tất cả</option><option value="vn">VN</option><option value="world">QT</option></select>
 <select id="day" aria-label="Chọn ngày"></select><button id="reset">Hôm nay</button></div>
 <div id="summary" aria-live="polite">Đang tải lịch phát sóng…</div><section id="grid"></section>
 <footer>Giờ phát sóng theo múi giờ Việt Nam (UTC+7). Các đài có thể thay đổi lịch. Dữ liệu từ VNEPG, MyTV và EPGShare.</footer>
@@ -57,7 +57,7 @@ function render(){
  grid.replaceChildren();
  for(const [id,c] of channels){
   const selected=byId("region").value;
-  if((selected==="vn"&&c.world)||(selected==="world"&&!c.world)||(selected==="cc"&&!c.cc))continue;
+  if((selected==="vn"&&c.world)||(selected==="world"&&!c.world))continue;
   const schedule=c.list.filter(p=>p.day===day.value || (p.day<day.value&&dateKey(p.end-1)===day.value));
   const results=fold(c.name).includes(q)?schedule:schedule.filter(p=>p.search.includes(q));
   if(!results.length&&(!fold(c.name).includes(q)||!currentDay))continue;
@@ -99,7 +99,7 @@ async function load(){
   const response=await fetch("https://raw.githubusercontent.com/khanhvt50/tv/main/listtv.m3u",{cache:"no-cache"});
   if(response.ok)for(const line of (await response.text()).split("\n")){
    const id=line.match(/tvg-id="([^"]+)"/)?.[1];if(!id)continue;
-   flags.set(id,{world:/group-title="(Quốc Tế|Kids|EN • )/.test(line),cc:line.match(/\[(CC [A-Z/]+)\]/)?.[1]});
+   flags.set(id,{world:/group-title="QT"/.test(line),cc:line.match(/\[(CC [A-Z/]+)\]/)?.[1]});
   }
  }catch(e){/* XMLTV remains usable if M3U is offline. */}
  channels.clear();days.clear();days.add(today);

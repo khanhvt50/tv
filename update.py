@@ -874,8 +874,7 @@ def produce(streams, state, extras, now, english, refs, catalogue):
     missing = []
     for number,(k,url) in enumerate(streams.items(),1):
         name,logo = meta[k]
-        group = CONFIG[k]['group']
-        lines.extend([f'#EXTINF:-1 tvg-id="{k}" tvg-name="{name}" tvg-chno="{number}" tvg-logo="" group-title="{group}",{name}', url])
+        lines.extend([f'#EXTINF:-1 tvg-id="{k}" tvg-name="{name}" tvg-chno="{number}" tvg-logo="" group-title="VN",{name}', url])
         if not any(b>now for a,b,p in programmes[k]):
             missing.append(name)
     today=now.replace(hour=0,minute=0,second=0,microsecond=0)
@@ -890,23 +889,21 @@ def produce(streams, state, extras, now, english, refs, catalogue):
     def has_info(k):
         return any(b>now for a,b,p in programmes[k])
     count_cc=0
-    for k in sorted(english, key=lambda k: (not bool(state[k].get('cc')),not has_info(k),CONFIG[k]['group'],CONFIG[k]['name'])):
+    for k in sorted(english, key=lambda k: (not bool(state[k].get('cc')),not has_info(k),CONFIG[k]['name'].casefold())):
         ch = CONFIG[k]
         name,logo = ch['name'],ch['logo']
-        group = 'EN • '+ch['group']
         cc = state[k].get('cc',[])
         label = ' [CC '+ '/'.join(c.upper() for c in cc)+']' if cc else ''
         count_cc+=bool(cc)
         meta[k]=(name,logo)
-        lines.extend([f'#EXTINF:-1 tvg-id="{k}" tvg-name="{name}" tvg-language="English" tvg-logo="" group-title="{group}",{name}{label}', english[k]])
-    for key,url in extras.items():
+        lines.extend([f'#EXTINF:-1 tvg-id="{k}" tvg-name="{name}" tvg-language="English" tvg-logo="" group-title="QT",{name}{label}', english[k]])
+    for key,url in sorted(extras.items(),key=lambda x:CONFIG[x[0]]['name'].casefold()):
         ch=CONFIG[key]
         name,logo=ch['name'],ch['logo']
-        group=ch['group']
         meta[key]=(name,logo)
         cc=state[key].get('cc',[])
         label = ' [CC '+ '/'.join(c.upper() for c in cc)+']' if cc else ''
-        lines.extend([f'#EXTINF:-1 tvg-id="{key}" tvg-name="{name}" tvg-logo="" group-title="{group}",{name}{label}',url])
+        lines.extend([f'#EXTINF:-1 tvg-id="{key}" tvg-name="{name}" tvg-logo="" group-title="QT",{name}{label}',url])
     previous={a['tvg-id']:a.get('tvg-logo','') for a,_,_ in entries((HERE/'listtv.m3u').read_text())}
     cache=json.loads((HERE/'status.json').read_text()).get('logo_cache',{}) if (HERE/'status.json').exists() else {}
     generic=logos.resolve([*streams,*requested],meta,CONFIG,previous,download,HERE/'logos',cache,int(now.timestamp()))
@@ -922,6 +919,8 @@ def produce(streams, state, extras, now, english, refs, catalogue):
         raise RuntimeError('Mã kênh XMLTV không hợp lệ')
     pairs = list(entries(full))
     count = len(streams)+len(requested)
+    if any(a.get('group-title')!=('VN' if a['tvg-id'] in streams else 'QT') for a,_,_ in pairs):
+        raise RuntimeError('Kênh sai nhóm VN hoặc QT')
     if (len(pairs)!=count or len({u for _,_,u in pairs})!=count
             or len({a['tvg-id'] for a,_,_ in pairs})!=count):
         raise RuntimeError('Trùng hoặc thiếu kênh')
