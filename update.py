@@ -32,6 +32,8 @@ HOSTS = {urlsplit(u).hostname for ch in CONFIG.values() for u in ch['urls']}
 HOSTS.update({'dethich.pw','livefta.malimarcdn.com','amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv',
               's1.canthotv.vn','s2.canthotv.vn','s3.canthotv.vn',
               'liveh12.vtvprime.vn','liveh34.vtvprime.vn','live.baoquangninh.vn'})
+# Only follow these CDNs during a probe. Their temporary paths must never be published.
+MEDIA_HOSTS = {'livecdn-vthcm-bp.vieon.vn'}
 DAYS = 7
 XML_TIME = '%Y%m%d%H%M%S %z'
 
@@ -55,7 +57,8 @@ def download(url, limit=16000000, timeout=35, raw=False):
 def allowed(url, public=False):
     try:
         u = urlsplit(url)
-        return (u.scheme == 'https' and u.hostname in HOSTS and (u.port in (None,443,8443)
+        return (u.scheme == 'https' and (u.hostname in HOSTS or (not public and u.hostname in MEDIA_HOSTS))
+                and (u.port in (None,443,8443)
                 or (u.hostname.endswith('.worldcast.tv') and u.port in (7443,9443))
                 or (u.hostname,u.port) in {('video1.getstreamhosting.com',1936),
                    ('stream.az-multimedia.com',3325), ('tv.mediacp.eu',8081)})
@@ -89,7 +92,13 @@ def read_hls(url, sample=False):
                     continue
                 if len(parts)==3 and re.fullmatch(rb'[45][0-9]{2}',parts[1]):
                     raise subprocess.CalledProcessError(22,['curl'],stderr=parts[1])
-            if not valid_video(data):
+                if len(parts)!=3 or parts[1] not in (b'200', b'206') or proc.returncode:
+                    raise ValueError('Không đọc được phân đoạn')
+                data=parts[0]
+            if sample in ('video-init','audio-init','fragment'):
+                if not valid_mp4(data,sample):
+                    raise ValueError('Thiếu dữ liệu fMP4 công khai')
+            elif not valid_video(data):
                 raise ValueError('Không có gói video MPEG-TS')
             return data
         result = subprocess.run([*cmd, '-w', '\n%{response_code}\n%{redirect_url}', url],
@@ -100,7 +109,7 @@ def read_hls(url, sample=False):
             continue
         text = data.decode('utf-8-sig').strip()
         if (not text.startswith('#EXTM3U') or '#EXT-X-ENDLIST' in text
-                or '#EXT-X-STREAM-DENIED' in text or '#EXT-X-KEY:' in text):
+                or '#EXT-X-STREAM-DENIED' in text or '#EXT-X-KEY:' in text or '#EXT-X-SESSION-KEY:' in text):
             raise ValueError('Không phải luồng trực tiếp công khai')
         return url, text
     raise ValueError('Quá nhiều chuyển hướng')
@@ -109,6 +118,53 @@ def read_hls(url, sample=False):
 def valid_video(data):
     return (len(data) >= 188 * 8 and all(data[i] == 0x47 for i in range(0,188*8,188))
             and re.search(rb'\x00\x00\x01[\xe0-\xef]', data) is not None)
+
+
+def valid_mp4(data, kind):
+    """Inspect complete ISO BMFF headers. Only the final mdat payload may be sampled."""
+    pos=0
+    header=False
+    while pos+8<=len(data):
+        size=int.from_bytes(data[pos:pos+4],'big')
+        box=data[pos+4:pos+8]
+        if size<8:
+            return False
+        end=pos+size
+        if kind=='fragment' and box==b'mdat':
+            return header and min(end,len(data))-pos-8>=1504 and (end<=len(data) or len(data)==196608)
+        if end>len(data):
+            return False
+        payload=data[pos+8:end]
+        if kind=='fragment':
+            if box==b'moof':
+                header=b'traf' in payload and b'trun' in payload and b'senc' not in payload
+        elif box==b'ftyp':
+            header=True
+        elif box==b'moov' and header:
+            if any(tag in payload for tag in (b'pssh',b'sinf',b'encv',b'enca',b'tenc')):
+                return False
+            if kind=='audio-init':
+                return b'soun' in payload and b'mp4a' in payload
+            return b'vide' in payload and any(tag in payload for tag in (b'avc1',b'avc3',b'hvc1',b'hev1',b'av01'))
+        pos=end
+    return False
+
+
+def check_mp4_track(base,body,kind):
+    # Use the map applying to the penultimate segment, even after a discontinuity.
+    init=None
+    segments=[]
+    for line in body.splitlines():
+        if line.startswith('#EXT-X-MAP:'):
+            uri=re.search(r'[:,]URI="([^"]+)"',line)
+            init=uri[1] if uri and 'BYTERANGE=' not in line else None
+        elif line.strip() and not line.startswith('#'):
+            segments.append((init,line.strip()))
+    if len(segments)<2 or not segments[-2][0] or '#EXTINF:' not in body or '#EXT-X-BYTERANGE:' in body:
+        raise ValueError('Thiếu phân đoạn fMP4')
+    init,segment=segments[-2]
+    read_hls(urljoin(base,init),sample=kind+'-init')
+    read_hls(urljoin(base,segment),sample='fragment')
 
 
 def height_from_sps(data):
@@ -180,6 +236,7 @@ def inspect_stream(url, last=''):
     started = time.monotonic()
     captions = set()
     declared = 0
+    audio = None
     if not allowed(url, public=True):
         return None
     for _ in range(3):
@@ -192,8 +249,16 @@ def inspect_stream(url, last=''):
             marker = hashlib.sha256(marker.encode()).hexdigest()[:16]
             if marker == last:
                 raise ValueError('Luồng không tiến')
-            sample = read_hls(urljoin(base, items[-2]), sample=True)
-            return {'marker':marker, 'height':height_from_sps(sample) or declared, 'cc': sorted(captions),
+            if '#EXT-X-MAP:' in body:
+                check_mp4_track(base,body,'video')
+                if audio:
+                    audio_base,audio_body=read_hls(audio)
+                    check_mp4_track(audio_base,audio_body,'audio')
+                height=declared
+            else:
+                sample = read_hls(urljoin(base, items[-2]), sample=True)
+                height=height_from_sps(sample) or declared
+            return {'marker':marker, 'height':height, 'cc': sorted(captions),
                     'ms':round(1000*(time.monotonic()-started)), 'failures':0}
         if '#EXT-X-STREAM-INF:' not in body or not items:
             break
@@ -205,6 +270,14 @@ def inspect_stream(url, last=''):
             return int(m[1]) if m else 0
         best = max(variants, key=quality)
         declared = quality(best)
+        group=re.search(r'(?:^|,)AUDIO="([^"]+)"',best[0])
+        if group:
+            tracks=[line for line in body.splitlines() if line.startswith('#EXT-X-MEDIA:')
+                    and 'TYPE=AUDIO' in line and f'GROUP-ID="{group[1]}"' in line]
+            if tracks:
+                track=max(tracks,key=lambda line:'DEFAULT=YES' in line)
+                uri=re.search(r'[:,]URI="([^"]+)"',track)
+                audio=urljoin(base,uri[1]) if uri else None
         url = urljoin(base, best[1].strip())
     raise ValueError('Thiếu phân đoạn')
 
