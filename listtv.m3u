@@ -52,7 +52,7 @@ https://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3
 #EXTINF:-1 tvg-id="bacninh" tvg-name="Bắc Ninh" tvg-chno="26" tvg-logo="https://r2.epg.io.vn/2026-09-17/82.png" group-title="Miền Bắc",Bắc Ninh
 https://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8
 #EXTINF:-1 tvg-id="caobang" tvg-name="Cao Bằng" tvg-chno="27" tvg-logo="https://r2.epg.io.vn/2026-09-17/87.png" group-title="Miền Bắc",Cao Bằng
-https://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8
+https://vtvgolive-ott4.vtvdigital.vn/live/caobangtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="dienbien" tvg-name="Điện Biên" tvg-chno="28" tvg-logo="https://r2.epg.io.vn/2026-09-17/89.png" group-title="Miền Bắc",Điện Biên
 https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
 #EXTINF:-1 tvg-id="hungyen" tvg-name="Hưng Yên" tvg-chno="29" tvg-logo="https://r2.epg.io.vn/2026-09-17/104.png" group-title="Miền Bắc",Hưng Yên
@@ -78,11 +78,11 @@ https://streaming.thainguyentv.vn/hls/livestream.m3u8
 #EXTINF:-1 tvg-id="tuyenquang" tvg-name="Tuyên Quang" tvg-chno="39" tvg-logo="https://r2.epg.io.vn/2026-09-17/124.png" group-title="Miền Bắc",Tuyên Quang
 https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 #EXTINF:-1 tvg-id="danang1" tvg-name="Đà Nẵng 1" tvg-chno="40" tvg-logo="https://r2.epg.io.vn/2026-09-17/90.png" group-title="Miền Trung và Tây Nguyên",Đà Nẵng 1
-https://1011154949.vnns.net/CDN-FPT02/DANANG1-SD-720p/playlist.m3u8
+https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
 #EXTINF:-1 tvg-id="danang2" tvg-name="Đà Nẵng 2" tvg-chno="41" tvg-logo="https://r2.epg.io.vn/2026-09-17/91.png" group-title="Miền Trung và Tây Nguyên",Đà Nẵng 2
-https://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8
+https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
 #EXTINF:-1 tvg-id="daklak" tvg-name="Đắk Lắk" tvg-chno="42" tvg-logo="https://r2.epg.io.vn/2026-09-17/88.png" group-title="Miền Trung và Tây Nguyên",Đắk Lắk
-https://1011154949.vnns.net/CDN-FPT02/DAKLAK-SD-720p/playlist.m3u8
+https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 tvg-id="gialai" tvg-name="Gia Lai" tvg-chno="43" tvg-logo="https://r2.epg.io.vn/2026-09-17/97.png" group-title="Miền Trung và Tây Nguyên",Gia Lai
 https://vtvgolive-ott3.vtvdigital.vn/live/binhdinhtv/playlist.m3u8
 #EXTINF:-1 tvg-id="hatinh" tvg-name="Hà Tĩnh" tvg-chno="44" tvg-logo="https://r2.epg.io.vn/2026-09-17/100.png" group-title="Miền Trung và Tây Nguyên",Hà Tĩnh
