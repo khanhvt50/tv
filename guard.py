@@ -32,6 +32,12 @@ def read_snapshot(directory):
         rec=state['channels'][key]
         if rec.get('failures') or rec.get('source')!=update.fingerprint(url) or not rec.get('marker'):
             raise ValueError('Thiếu kết quả kiểm tra video')
+        if rec.get('access')=='retained':
+            evidence=rec['history'][rec['source']]
+            if ('tvg-chno' not in attrs or not update.can_retain(key,url,evidence)
+                    or rec['marker']!=evidence['marker'] or rec['last_verified']!=evidence['verified']['checked']
+                    or evidence['samples'][-1][1]!=0):
+                raise ValueError('Chưa xác minh được nguồn bị từ chối truy cập')
         groups['VN' if 'tvg-chno' in attrs else 'QT'].add(key)
         images[key]=attrs['tvg-logo']
         if images[key].startswith(logos.LOCAL):
@@ -155,6 +161,8 @@ if __name__=='__main__':
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
                 out.write('### Truyền hình trực tuyến\n')
                 out.write('Đã kiểm tra và cập nhật.\n' if ok else 'Đang giữ bản tốt gần nhất do lỗi diện rộng.\n')
+                retained=report.get('retained',[])
+                out.write(f"\n{len(retained)} kênh được giữ theo kết quả trước vì máy chủ từ chối truy cập.\n")
                 out.write(f"\n{report.get('published',len(list(update.entries((ROOT/'listtv.m3u').read_text()))))} kênh, "
                           f"{len(report.get('generic_logo',[]))} kênh dùng biểu tượng TV.\n")
     else:
